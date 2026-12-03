@@ -1,0 +1,57 @@
+{
+  "n_arrays": 40,
+  "n_subjects": 20,
+  "n_td": 10,
+  "n_cp": 10,
+  "td_age_mean_sd": [14.75, 1.3697],
+  "cp_age_mean_sd": [10.45, 4.1836],
+  "age_confounding_ttest_p": 0.0104,
+  "gender_fisher_p": 0.3034,
+  "n_probes_total": 22277,
+  "n_probes_empty": 1123,
+  "n_probes_multi": 1223,
+  "n_probes_single": 19931,
+  "n_unique_genes": 12502,
+  "trim63_probes_on_gpl571": 0,
+  "fbxo32_probes_on_gpl571": 0,
+  "consensus_corr": {
+    "rma_unadj": 0.4377,
+    "rma_age_gender": 0.42,
+    "gcrma_unadj": 0.4531
+  },
+  "cross_model_concordance": {
+    "rma_vs_gcrma_logfc_r": 0.9632,
+    "rma_unadj_vs_agesex_logfc_r": 0.8945,
+    "gr_vs_st_logfc_r": 0.9154
+  },
+  "within_cp_severity_exploratory": {
+    "ECM_Fibrosis": {
+      "n_subjects": 10,
+      "spearman_popliteal_rho": 0,
+      "spearman_popliteal_p": 1,
+      "spearman_gmfcs_rho": -0.2611,
+      "spearman_gmfcs_p": 0.4662
+    },
+    "Atrophy_Ubiquitin": {
+      "n_subjects": 10,
+      "spearman_popliteal_rho": 0.0492,
+      "spearman_popliteal_p": 0.8926,
+      "spearman_gmfcs_rho": -0.1741,
+      "spearman_gmfcs_p": 0.6305
+    },
+    "GR_Targets": {
+      "n_subjects": 10,
+      "spearman_popliteal_rho": 0.7632,
+      "spearman_popliteal_p": 0.0102,
+      "spearman_gmfcs_rho": -0.087,
+      "spearman_gmfcs_p": 0.811
+    },
+    "Mito_OXPHOS": {
+      "n_subjects": 10,
+      "spearman_popliteal_rho": -0.4985,
+      "spearman_popliteal_p": 0.1425,
+      "spearman_gmfcs_rho": 0.6093,
+      "spearman_gmfcs_p": 0.0615
+    }
+  }
+}

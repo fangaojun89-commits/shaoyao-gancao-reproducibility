@@ -1,0 +1,338 @@
+{
+  "milestone": "M3_phase1c_spinal_lumbar",
+  "prjna886048": {
+    "n_mice": 12,
+    "groups": {
+      "Saline_solution": 6,
+      "Baclofen": 6
+    },
+    "pipeline": "fastp 0.20.0 + kallisto 0.46.1 (GRCm39 Ensembl 107 k=31) + tximport lengthScaledTPM",
+    "n_total_genes": 53511,
+    "n_tested_genes": 17013,
+    "deg_fdr_lt_05_edger": 0,
+    "deg_fdr_lt_05_voom": 0,
+    "edger_voom_logfc_spearman": 0.969789,
+    "camera_fdr_lt_05": {
+      "Reactome": 65,
+      "Reactome_tested": 1588,
+      "DoRothEA": 4,
+      "DoRothEA_tested": 91,
+      "PROGENy": 0,
+      "PROGENy_tested": 14
+    },
+    "ulm_fdr_lt_05": {
+      "DoRothEA": 0,
+      "DoRothEA_tested": 91,
+      "PROGENy": 0,
+      "PROGENy_tested": 14
+    },
+    "e2f4_camera_vs_ulm": {
+      "camera_dir": "Up",
+      "camera_fdr": 0.039656,
+      "ulm_estimate": 0.490204,
+      "ulm_p": 0.20284,
+      "ulm_fdr": 0.981138
+    },
+    "cold_ulm_contrast_recompute_max_est_diff": 1.1046719095020308e-14,
+    "cold_ulm_contrast_recompute_max_p_diff": 1.6764367671839864e-14,
+    "cold_ulm_contrast_recompute_max_fdr_diff": 1.7430501486614958e-14,
+    "qc_pseudoaligned_range": [
+      0.842178643353929,
+      0.915246783588951
+    ],
+    "boundary_verdict": "PASS_BOUNDARY_PRESERVED_0_DEG_CAMERA_VS_ULM_SEPARATED"
+  },
+  "gse205906": {
+    "n_libraries": 9,
+    "groups": {
+      "JA": 3,
+      "SNI": 3,
+      "PLM": 3
+    },
+    "geo_processed_is_tpm_not_raw_counts": true,
+    "geo_processed_rows": 34890,
+    "ensembl101_gene_overlap": 32883,
+    "strand_mode": "unstranded_s0_verified_by_star_s1_s2_50_50_split",
+    "hisat2_tested_genes": 14217,
+    "star_tested_genes": 14238,
+    "cold_edger_fdr_lt_05": {
+      "local_disease_hisat2": 0,
+      "local_disease_star": 0,
+      "intervention_hisat2": 62,
+      "intervention_star": 79
+    },
+    "cold_voom_fdr_lt_05": {
+      "local_disease_hisat2": 0,
+      "local_disease_star": 0,
+      "intervention_hisat2": 38,
+      "intervention_star": 33
+    },
+    "hisat2_vs_star_edger_logfc_spearman": {
+      "local_disease": 0.9544,
+      "intervention": 0.9651
+    },
+    "hisat2_vs_star_voom_logfc_spearman": {
+      "local_disease": 0.9527,
+      "intervention": 0.9639
+    },
+    "raw_count_hisat2_vs_star_spearman_range": [
+      0.9843,
+      0.9859
+    ],
+    "shared_sni_contrasts_boundary": true,
+    "boundary_verdict": "PASS_HISAT2_STAR_CONCORDANT_AND_TPM_BOUNDARY_VERIFIED"
+  },
+  "gse16710": {
+    "n_total_arrays": 27,
+    "n_primary_arrays": 26,
+    "excluded_qc_sample": "GSM418682",
+    "series_matrix_n_probes": 12919,
+    "series_matrix_n_rep_genes": 10285,
+    "v49_n_rep_genes": 15375,
+    "interaction_hits": {
+      "gene_rep_v49": 0,
+      "gene_series_matrix_probe": 0,
+      "reactome_camera": 0,
+      "progeny_v49": 0,
+      "progeny_series_matrix": 0,
+      "dorothea_v49": 0
+    },
+    "injury_at_day60_hits": {
+      "gene_rep_v49": 2036,
+      "gene_series_matrix_recomputed": 1536,
+      "reactome_camera": 67,
+      "progeny_v49": 5,
+      "progeny_series_matrix": 6,
+      "dorothea_v49": 8
+    },
+    "injury_at_day21_hits": {
+      "gene_rep_v49": 5020,
+      "gene_series_matrix_recomputed": 3175,
+      "reactome_camera": 4,
+      "progeny_v49": 9,
+      "dorothea_v49": 41
+    },
+    "series_matrix_vs_v49_concordance_r": 0.8549,
+    "series_matrix_vs_v49_day60_progeny_r": 0.9332,
+    "spi60_e2f4_ulm_est": -3.3209,
+    "spi60_e2f4_ulm_fdr": 0.0276,
+    "spi60_pi3k_ulm_est": -2.9588,
+    "spi60_pi3k_ulm_fdr": 0.011
+  },
+  "gse277064": {
+    "n_physical_libraries": 63,
+    "n_natural_course": 45,
+    "n_rotarod_trained": 18,
+    "rotarod_shared_d14_controls": [
+      "GSM8513381",
+      "GSM8513382",
+      "GSM8513383",
+      "GSM8513396",
+      "GSM8513397",
+      "GSM8513398"
+    ],
+    "rotarod_microglia_absent": true,
+    "astrocyte_top20_synaptic_k_pathway_count": 8,
+    "natural_course_chronic_edgeR_degs": {
+      "v2a": 6299,
+      "astrocyte": 2395,
+      "microglia": 2862
+    },
+    "chronic_progeny_divergent": {
+      "v2a_MAPK": 0.5561,
+      "astrocyte_MAPK": -0.2363,
+      "microglia_NFkB": 1.9235,
+      "microglia_TNFa": 1.4602,
+      "microglia_JAK_STAT": 1.747
+    }
+  },
+  "gse128623": {
+    "n_primary_all30": 30,
+    "n_complete29": 29,
+    "excluded_outlier_sample": "GSM3681230",
+    "excluded_outlier_run": "SRR8757507",
+    "excluded_outlier_group": "D4",
+    "excluded_outlier_lib_size": 4201684,
+    "excluded_outlier_d4_corr_range": [
+      0.8973,
+      0.9049
+    ],
+    "raw_chronic_edgeR_degs": {
+      "all30": 1236,
+      "complete29": 2581
+    },
+    "adapter_chronic_edgeR_degs": {
+      "all30": 1274,
+      "complete29": 2664
+    },
+    "chronic_spearman_logFC_all30_vs_complete29": 0.9999,
+    "bulk_progeny_masking": {
+      "MAPK_all30_q": 0.0549,
+      "MAPK_complete29_q": 0.0161,
+      "Estrogen_all30_q": 0.0549,
+      "Estrogen_complete29_q": 0.0161,
+      "NFkB_all30_q": 0.7966,
+      "TNFa_all30_q": 0.778
+    }
+  },
+  "gse190442": {
+    "n_donors": 7,
+    "n_nuclei": 55289,
+    "n_genes_total": 22238,
+    "n_strata": 12,
+    "motoneurons_nuclei": 1331,
+    "astrocytes_raw_typo_verified": true,
+    "barcode_bijection_verified": true,
+    "target_genes_tested": 80,
+    "target_genes_found": 80,
+    "extra_phase1b_locked_added": [
+      "COL4A2",
+      "COL4A1"
+    ],
+    "virtual_ko_executed": false,
+    "single_nucleus_pseudoreplication_used": false
+  },
+  "gse222322": {
+    "n_patients": 4,
+    "n_sections": 20,
+    "erratum_donor45_raw_pid": 2,
+    "erratum_donor45_corrected_pid": 15,
+    "erratum_applied": true,
+    "headerless_sections_count": 4,
+    "headered_sections_count": 16,
+    "total_in_tissue_spots": 85100,
+    "target_genes_tested": 80,
+    "target_genes_found": 80,
+    "extra_phase1b_locked_added": [
+      "COL4A2",
+      "COL4A1"
+    ]
+  },
+  "prjna886048_gse205906": {
+    "prjna886048_n_libs": 12,
+    "prjna886048_n_genes": 17013,
+    "prjna886048_deg_fdr05": 0,
+    "prjna886048_camera_reactome_fdr05": 65,
+    "prjna886048_camera_dorothea_fdr05": 4,
+    "prjna886048_ulm_e2f4_fdr": 0.981138,
+    "gse205906_hisat2_vs_star_corr": 0.9651,
+    "boundary_verified": true
+  },
+  "gse16710_dual_estimators": {
+    "spi60_vs_sham60_n_samples": 26,
+    "interaction_n_samples": 26,
+    "spi60_vs_sham60_progeny_fdr05": 5,
+    "interaction_progeny_fdr05": 0,
+    "spi60_e2f4_ulm_est": -3.3209,
+    "spi60_e2f4_ulm_fdr": 0.0276,
+    "spi60_pi3k_ulm_est": -2.9588,
+    "dual_estimators_reconciled": true
+  },
+  "gse277064_vs_gse128623": {
+    "gse277064_natural_libs": 45,
+    "gse277064_trained_libs_shared_d14_boundary": 18,
+    "gse128623_all30_mapk_q": 0.0549,
+    "gse128623_complete29_mapk_q": 0.0161,
+    "composition_masking_verified": true
+  },
+  "gse190442_pseudobulk": {
+    "n_donors": 7,
+    "n_nuclei": 55289,
+    "n_genes_total": 22238,
+    "n_strata": 12,
+    "motoneurons_nuclei": 1331,
+    "astrocytes_raw_typo_verified": true,
+    "barcode_bijection_verified": true,
+    "target_genes_tested": 80,
+    "target_genes_found": 80,
+    "extra_phase1b_locked_added": [
+      "COL4A2",
+      "COL4A1"
+    ],
+    "virtual_ko_executed": false,
+    "single_nucleus_pseudoreplication_used": false
+  },
+  "gse222322_visium": {
+    "n_patients": 4,
+    "n_sections": 20,
+    "erratum_donor45_raw_pid": 2,
+    "erratum_donor45_corrected_pid": 15,
+    "erratum_applied": true,
+    "headerless_sections_count": 4,
+    "headered_sections_count": 16,
+    "total_in_tissue_spots": 85100,
+    "target_genes_tested": 80,
+    "target_genes_found": 80,
+    "extra_phase1b_locked_added": [
+      "COL4A2",
+      "COL4A1"
+    ]
+  },
+  "outputs_verified": {
+    "prjna886048_gse205906_boundary.tsv": {
+      "exists": true,
+      "rows": 54,
+      "bytes": 14906
+    },
+    "gse16710_dual_estimators.tsv": {
+      "exists": true,
+      "rows": 451,
+      "bytes": 113431
+    },
+    "gse277064_vs_gse128623_boundary.tsv": {
+      "exists": true,
+      "rows": 84,
+      "bytes": 26811
+    },
+    "gse190442_donor_pseudobulk.tsv": {
+      "exists": true,
+      "rows": 960,
+      "bytes": 217688
+    },
+    "gse190442_donor_strata_qc.tsv": {
+      "exists": true,
+      "rows": 84,
+      "bytes": 4392
+    },
+    "gse222322_visium_spatial_mapping.tsv": {
+      "exists": true,
+      "rows": 80,
+      "bytes": 24815
+    },
+    "gse222322_section_metadata_erratum.tsv": {
+      "exists": true,
+      "rows": 20,
+      "bytes": 1685
+    }
+  },
+  "blocked_sources": [],
+  "workspace_immutability_verified": true,
+  "workspace_immutability_details": {
+    "Route_B2_v49_reviewer_reproduction.zip": {
+      "exists": true,
+      "bytes": 391103913,
+      "untouched_before_phase1c_staging": true
+    },
+    "Supplementary_Materials.zip": {
+      "exists": true,
+      "bytes": 194042218,
+      "untouched_before_phase1c_staging": true
+    },
+    "Review_Evidence_20261124.zip": {
+      "exists": true,
+      "bytes": 578003,
+      "untouched_before_phase1c_staging": true
+    },
+    "studio.docx": {
+      "exists": true,
+      "bytes": 40968,
+      "untouched_before_phase1c_staging": true
+    },
+    "\u5bf9\u8bdd.docx": {
+      "exists": true,
+      "bytes": 16557,
+      "untouched_before_phase1c_staging": true
+    }
+  },
+  "gate_status": "PASS"
+}

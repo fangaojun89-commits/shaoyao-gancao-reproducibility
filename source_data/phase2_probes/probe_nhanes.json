@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-11-26T13:56:10Z",
+  "endpoint_or_accession": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/ (2011-March 2020)",
+  "cycles_included": [
+    "2011-2012 (_G)",
+    "2013-2014 (_H)",
+    "2015-2016 (_I)",
+    "2017-March 2020 (P_)"
+  ],
+  "cycles_excluded": [
+    "2017-2018 (_J) excluded to avoid unadjusted overlap with 2017-March 2020 (P_)",
+    "2021-2023 (_L) excluded due to post-pandemic weight discontinuity and unavailable RXQ_RX"
+  ],
+  "no_overlap_j_p": true,
+  "serum_k_variable": "LBXSKSI",
+  "stroke_variable": "MCQ160F",
+  "total_years_pooled": 9.2,
+  "unweighted_n": 23216,
+  "weighted_effective_n": 11649.47,
+  "n_stroke_unweighted": 960,
+  "n_stroke_k_depleting_diuretic_unweighted": 294,
+  "stroke_vs_nonstroke_diuretic_prevalence_pct": {
+    "stroke_any_k_depleting_diuretic_pct": 28.56,
+    "nonstroke_any_k_depleting_diuretic_pct": 10.22,
+    "stroke_loop_diuretic_pct": 12.87,
+    "nonstroke_loop_diuretic_pct": 2.29,
+    "stroke_thiazide_diuretic_pct": 16.41,
+    "nonstroke_thiazide_diuretic_pct": 8.29
+  },
+  "stroke_diuretic_k_crosstabs": {
+    "NoStroke_NoKDeplDiuretic": {
+      "unweighted_n": 19560,
+      "weighted_effective_n": 9963.09,
+      "weighted_pop_share_pct": 86.999,
+      "weighted_mean_serum_k_mmol_l": 4.0312,
+      "weighted_sd_serum_k_mmol_l": 0.3364,
+      "unweighted_hypok_lt35_n": 731,
+      "weighted_hypok_lt35_pct": 3.154,
+      "unweighted_lowk_lt38_n": 4248,
+      "weighted_lowk_lt38_pct": 19.772,
+      "weighted_age65_pct": 15.16,
+      "weighted_ckd_egfr60_pct": 3.68,
+      "weighted_ksparing_pct": 0.63,
+      "weighted_raas_pct": 12.47
+    },
+    "NoStroke_KDeplDiuretic": {
+      "unweighted_n": 2696,
+      "weighted_effective_n": 1255.3,
+      "weighted_pop_share_pct": 9.906,
+      "weighted_mean_serum_k_mmol_l": 3.9119,
+      "weighted_sd_serum_k_mmol_l": 0.4165,
+      "unweighted_hypok_lt35_n": 355,
+      "weighted_hypok_lt35_pct": 12.611,
+      "unweighted_lowk_lt38_n": 988,
+      "weighted_lowk_lt38_pct": 36.686,
+      "weighted_age65_pct": 46.64,
+      "weighted_ckd_egfr60_pct": 19.42,
+      "weighted_ksparing_pct": 8.83,
+      "weighted_raas_pct": 69.23
+    },
+    "Stroke_NoKDeplDiuretic": {
+      "unweighted_n": 666,
+      "weighted_effective_n": 311.04,
+      "weighted_pop_share_pct": 2.211,
+      "weighted_mean_serum_k_mmol_l": 4.1116,
+      "weighted_sd_serum_k_mmol_l": 0.4139,
+      "unweighted_hypok_lt35_n": 38,
+      "weighted_hypok_lt35_pct": 4.623,
+      "unweighted_lowk_lt38_n": 122,
+      "weighted_lowk_lt38_pct": 16.133,
+      "weighted_age65_pct": 55.07,
+      "weighted_ckd_egfr60_pct": 20.8,
+      "weighted_ksparing_pct": 2.37,
+      "weighted_raas_pct": 41.08
+    },
+    "Stroke_KDeplDiuretic": {
+      "unweighted_n": 294,
+      "weighted_effective_n": 161.72,
+      "weighted_pop_share_pct": 0.884,
+      "weighted_mean_serum_k_mmol_l": 4.0426,
+      "weighted_sd_serum_k_mmol_l": 0.4527,
+      "unweighted_hypok_lt35_n": 28,
+      "weighted_hypok_lt35_pct": 7.672,
+      "unweighted_lowk_lt38_n": 79,
+      "weighted_lowk_lt38_pct": 26.886,
+      "weighted_age65_pct": 63.04,
+      "weighted_ckd_egfr60_pct": 38.3,
+      "weighted_ksparing_pct": 6.32,
+      "weighted_raas_pct": 64.74
+    }
+  },
+  "adjusted_regression_highlights": {
+    "n_complete_case_with_egfr": 23213,
+    "n_psu_clusters": 140,
+    "stroke_plus_k_depleting_diuretic_vs_ref": {
+      "hypok_lt35_aOR": 3.5628,
+      "hypok_lt35_ci95": [
+        2.1075,
+        6.0233
+      ],
+      "hypok_lt35_p": 2.1093027034463263e-06,
+      "lowk_lt38_aOR": 2.5305,
+      "lowk_lt38_ci95": [
+        1.702,
+        3.7621
+      ],
+      "lowk_lt38_p": 4.469033299483272e-06,
+      "serum_k_delta_mmol_l": -0.12801,
+      "serum_k_delta_ci95": [
+        -0.19365,
+        -0.06237
+      ],
+      "serum_k_delta_p": 0.00013222759114877778
+    },
+    "k_depleting_diuretic_main_hypok_lt35_aOR": 5.8802,
+    "k_depleting_diuretic_main_hypok_lt35_p": 2.11498225040061e-31
+  },
+  "gate_decision": "PASS",
+  "clinical_interpretation": "Quantifies real-world US stroke-survivor background vulnerability to hypokalemia and K-depleting diuretic co-exposure prior to any glycyrrhizin/11beta-HSD2 exposure; does not measure Kampo exposure directly.",
+  "banned_proxies_excluded": [
+    "CHARLS",
+    "NHANES 2021-2023 (_L)"
+  ]
+}

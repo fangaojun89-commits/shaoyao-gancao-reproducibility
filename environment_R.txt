@@ -1,0 +1,11 @@
+# Core R environment used for transcriptomic and genetic colocalization analyses
+R >= 4.4.0 (verified on R 4.6.1)
+Bioconductor packages:
+  - limma
+  - edgeR
+  - decoupleR
+  - affy / gcrma (for GSE31243 RMA/GCRMA verification)
+CRAN packages:
+  - coloc
+  - data.table
+  - jsonlite

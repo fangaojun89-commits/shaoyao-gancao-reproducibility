@@ -1,0 +1,82 @@
+{
+  "study": "GSE227495",
+  "superseries_note": "SubSeries of GSE227496 alongside GSE227494 (C2C12); in vivo oral hot-water extension, NOT external independent replication; contains NO ethanol and NO IEM arms.",
+  "n_libraries": 86,
+  "n_mice": 43,
+  "n_raw_genes": 42807,
+  "n_expressed_genes": 15328,
+  "fractional_entries_count": 293203,
+  "fractional_entries_pct": 7.9644,
+  "n_mgi_synonym_resolved": 3254,
+  "n_1to1_human_orthologs_raw": 18456,
+  "n_1to1_human_orthologs_expressed": 13074,
+  "consensus_corr_unadj": -0.0894,
+  "consensus_corr_adjGR": -0.0853,
+  "lmer_vs_limma_core_r": 0.9992,
+  "lmer_max_abs_logfc_diff": 0.0973,
+  "ratio_2df_x_muscle_sig_fdr05": 479,
+  "ratio_2df_x_muscle_min_fdr": 2.3689e-07,
+  "gr_qc_score_summary": {
+    "GA": {
+      "nontreat_mean": 0.4711,
+      "dex_mean": 0.1788,
+      "jgt_all_mean": -0.0137,
+      "resv_mean": -0.0339,
+      "dex_vs_nontreat_p": 0.0555,
+      "jgt_all_vs_dex_p": 0.0437,
+      "resv_vs_dex_p": 0.0682
+    },
+    "SO": {
+      "nontreat_mean": -0.2207,
+      "dex_mean": -0.4918,
+      "jgt_all_mean": -0.521,
+      "resv_mean": -0.6916,
+      "dex_vs_nontreat_p": 0.172,
+      "jgt_all_vs_dex_p": 0.8189,
+      "resv_vs_dex_p": 0.1997
+    }
+  },
+  "resveratrol_genome_alignment": {
+    "JGT02_400_GA": {
+      "pearson_r": 0.6556,
+      "spearman_rho": 0.6306,
+      "dir_concordance": 0.7413
+    },
+    "JGT03_400_GA": {
+      "pearson_r": 0.6333,
+      "spearman_rho": 0.6224,
+      "dir_concordance": 0.7325
+    },
+    "JGT04_400_GA": {
+      "pearson_r": 0.6857,
+      "spearman_rho": 0.7228,
+      "dir_concordance": 0.7982
+    },
+    "JGT_All_GA": {
+      "pearson_r": 0.7497,
+      "spearman_rho": 0.7196,
+      "dir_concordance": 0.7771
+    },
+    "JGT02_400_SO": {
+      "pearson_r": 0.6777,
+      "spearman_rho": 0.6469,
+      "dir_concordance": 0.7386
+    },
+    "JGT03_400_SO": {
+      "pearson_r": 0.7825,
+      "spearman_rho": 0.7866,
+      "dir_concordance": 0.8177
+    },
+    "JGT04_400_SO": {
+      "pearson_r": 0.8003,
+      "spearman_rho": 0.8208,
+      "dir_concordance": 0.8582
+    },
+    "JGT_All_SO": {
+      "pearson_r": 0.8194,
+      "spearman_rho": 0.7993,
+      "dir_concordance": 0.8192
+    }
+  },
+  "n_4family_rows": 3579
+}

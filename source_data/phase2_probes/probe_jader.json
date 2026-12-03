@@ -1,0 +1,38 @@
+{
+  "status": "BLOCKED",
+  "timestamp_utc": "2026-11-26T13:12:27Z",
+  "endpoint_or_accession": "https://www.info.pmda.go.jp/fukusayoudb/CsvDownload",
+  "endpoint_accessible": false,
+  "captcha_blocked": true,
+  "blocked_reason": "PMDA JADER CsvDownload (https://www.info.pmda.go.jp/fukusayoudb/CsvDownload) is protected by a human-verification CAPTCHA gate (detected in live HTTP 200 HTML response). Automated bypass is strictly prohibited; therefore PMDA JADER deduplicated counts and EPV are set to null and Module A JADER arm is adjudicated BLOCKED.",
+  "kegg_kampo_mapped": "D06979",
+  "kegg_kampo_detail": {
+    "mapped": true,
+    "kegg_drug_id": "D06979",
+    "kegg_name": "Shakuyakukanzoto extract (JP19); Shakuyakukanzoto",
+    "kegg_summary": [
+      "ENTRY       D06979            Formula   Drug",
+      "NAME        Shakuyakukanzoto extract (JP19);",
+      "COMPONENT   Glycyrrhiza [DR:D04365], Peony root [DR:D06739]",
+      "EFFICACY    Analgesic, Anticonvulsant, Hiccup stopper",
+      "INTERACTION"
+    ]
+  },
+  "deduplicated_events": null,
+  "epv": null,
+  "method_applied": "BLOCKED_CAPTCHA_NO_BYPASS_AUDIT_ONLY",
+  "gate_decision": "BLOCKED",
+  "pmda_http_probe": {
+    "url": "https://www.info.pmda.go.jp/fukusayoudb/CsvDownload",
+    "http_status": 200,
+    "endpoint_accessible": false,
+    "captcha_blocked": true,
+    "evidence_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=windows-31j\"> <meta name=\"robots\" content=\"noindex,nofollow,noarch"
+  },
+  "supplementary_openfda_faers_file": "phase2_probes/outputs/faers_shakuyakukanzoto_supplementary.tsv",
+  "supplementary_openfda_note": "Separately from blocked PMDA JADER, open-access OpenFDA FAERS contained 1209 reports listing Shakuyakukanzoto (55 hypokalaemia/pseudoaldosteronism composite reports). Reported strictly as a supplementary open-API sensitivity signal; PMDA JADER itself remains BLOCKED.",
+  "banned_methods_excluded": [
+    "SRS-DML",
+    "DML+SHAP"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "source": "OpenFDA FAERS Public API (https://api.fda.gov/drug/event.json)",
+  "query_scope": "Supplementary open pharmacovigilance sensitivity check (strictly distinct from CAPTCHA-blocked PMDA JADER)",
+  "faers_total_reports": 21054159,
+  "shakuyakukanzoto_reports": 1209,
+  "hypokalaemia_composite_reports": 55,
+  "hypokalaemia_composite_pct": 4.55,
+  "diuretic_coexposure_within_shakuyakukanzoto": {
+    "n_with_k_depleting_diuretic": 162,
+    "n_with_diuretic_and_k_event": 13,
+    "rate_with_diuretic_pct": 8.02,
+    "n_without_diuretic": 1047,
+    "n_without_diuretic_and_k_event": 42,
+    "rate_without_diuretic_pct": 4.01,
+    "within_drug_fisher_or": 2.088,
+    "within_drug_fisher_p": 0.03934342003530088
+  },
+  "top_reactions": [
+    {
+      "term": "PYREXIA",
+      "count": 61
+    },
+    {
+      "term": "INTERSTITIAL LUNG DISEASE",
+      "count": 58
+    },
+    {
+      "term": "HEPATIC FUNCTION ABNORMAL",
+      "count": 53
+    },
+    {
+      "term": "ANAEMIA",
+      "count": 52
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 52
+    },
+    {
+      "term": "PNEUMONIA",
+      "count": 52
+    },
+    {
+      "term": "NAUSEA",
+      "count": 51
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 43
+    },
+    {
+      "term": "MALAISE",
+      "count": 43
+    },
+    {
+      "term": "CARDIAC FAILURE",
+      "count": 42
+    },
+    {
+      "term": "HYPOKALAEMIA",
+      "count": 41
+    },
+    {
+      "term": "PLATELET COUNT DECREASED",
+      "count": 41
+    }
+  ],
+  "top_comedications": [
+    {
+      "term": "SHAKUYAKUKANZOTO",
+      "count": 953
+    },
+    {
+      "term": "REBAMIPIDE",
+      "count": 142
+    },
+    {
+      "term": "LYRICA",
+      "count": 135
+    },
+    {
+      "term": "SHAKUYAKU-KANZO-TO",
+      "count": 132
+    },
+    {
+      "term": "CALONAL",
+      "count": 130
+    },
+    {
+      "term": "MAGNESIUM OXIDE",
+      "count": 111
+    },
+    {
+      "term": "AMLODIPINE",
+      "count": 109
+    },
+    {
+      "term": "BAYASPIRIN",
+      "count": 96
+    },
+    {
+      "term": "LOXONIN",
+      "count": 87
+    },
+    {
+      "term": "LASIX",
+      "count": 85
+    },
+    {
+      "term": "MAGMITT",
+      "count": 82
+    },
+    {
+      "term": "NEXIUM",
+      "count": 82
+    },
+    {
+      "term": "PREDONINE",
+      "count": 79
+    },
+    {
+      "term": "LANSOPRAZOLE.",
+      "count": 78
+    },
+    {
+      "term": "VONOPRAZAN FUMARATE",
+      "count": 77
+    }
+  ],
+  "top_countries": [
+    {
+      "term": "JP",
+      "count": 1057
+    }
+  ],
+  "sex_distribution": [
+    {
+      "term": 1,
+      "count": 606
+    },
+    {
+      "term": 2,
+      "count": 530
+    }
+  ],
+  "age_groups": [
+    {
+      "term": 6,
+      "count": 197
+    },
+    {
+      "term": 5,
+      "count": 72
+    },
+    {
+      "term": 2,
+      "count": 1
+    }
+  ],
+  "caveat": "Spontaneous reporting systems (FAERS) lack exposed denominators and suffer stimulated/notoriety reporting; ROR/PRR/IC reflect disproportionality signals, not causal incidence. SRS-DML is strictly excluded and not used."
+}

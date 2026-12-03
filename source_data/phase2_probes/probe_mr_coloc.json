@@ -1,0 +1,291 @@
+{
+  "status": "DOWNGRADE",
+  "timestamp_utc": "2026-11-26T13:56:42Z",
+  "endpoint_or_accession": "NephQTL2 (Han 2023 Nat Commun MOESM3) + Susztak (Sheng 2021/Liu 2022 Nat Genet) + GTEx v10/FUSION (OpenTargets v4) + EBI GWAS Catalog (GCST90476307, GCST90480654, GCST90476403)",
+  "hsd11b2_eqtl_source": "NephQTL2 (Han 2023, N=311 tubulointerstitium / N=240 glomerulus) + Susztak (Sheng 2021 N=356 tubule; Liu 2022 N=686 kidney meta) + GTEx v10 Kidney Cortex (N=106)",
+  "hsd11b2_cis_iv_count": 0,
+  "hsd11b2_f_stats": [],
+  "hsd11b2_empirical_audit": {
+    "nephqtl2_han2023": {
+      "COL4A2": {
+        "ensembl_id": "ENSG00000134871",
+        "glom_n": 240,
+        "glom_gene_fdr": 0.058213,
+        "glom_is_egene": false,
+        "glom_model_size": 0.695,
+        "tube_n": 311,
+        "tube_gene_fdr": 0.103521,
+        "tube_is_egene": false,
+        "tube_model_size": 0.481
+      },
+      "HSD11B2": {
+        "ensembl_id": "ENSG00000176387",
+        "glom_n": 240,
+        "glom_gene_fdr": 0.587501,
+        "glom_is_egene": false,
+        "glom_model_size": 0.09,
+        "tube_n": 311,
+        "tube_gene_fdr": 0.347867,
+        "tube_is_egene": false,
+        "tube_model_size": 0.195
+      },
+      "COL4A1": {
+        "ensembl_id": "ENSG00000187498",
+        "glom_n": 240,
+        "glom_gene_fdr": 0.145639,
+        "glom_is_egene": false,
+        "glom_model_size": 0.443,
+        "tube_n": 311,
+        "tube_gene_fdr": 0.015685,
+        "tube_is_egene": true,
+        "tube_model_size": 1.171
+      }
+    },
+    "susztak_sheng2021_tubule356_hsd11b2_hits": 0,
+    "susztak_liu2022_meta686_hsd11b2_hits": 0,
+    "gtex_v10_kidney_cortex_credible_sets": 0,
+    "mvp_16q22_locus_gwas": {
+      "GCST90476307_MVP_EUR_SerumK": {
+        "n_samples": 421503,
+        "n_snps_window": 2423,
+        "n_gws_5e8": 1,
+        "lead_rsid": "rs527536692",
+        "lead_pos_b38": 67241117,
+        "lead_beta": -0.07864,
+        "lead_se": 0.01423,
+        "lead_p": 3.29e-08
+      },
+      "GCST90480654_MVP_Multi_SerumK": {
+        "n_samples": 603756,
+        "n_snps_window": 3260,
+        "n_gws_5e8": 0,
+        "lead_rsid": "rs16957489",
+        "lead_pos_b38": 67617976,
+        "lead_beta": 0.0166,
+        "lead_se": 0.003166,
+        "lead_p": 1.6e-07
+      },
+      "GCST90476403_MVP_EUR_SBP": {
+        "n_samples": 425740,
+        "n_snps_window": 2420,
+        "n_gws_5e8": 1,
+        "lead_rsid": "rs545786317",
+        "lead_pos_b38": 67438471,
+        "lead_beta": 0.1015,
+        "lead_se": 0.01839,
+        "lead_p": 3.429e-08
+      }
+    },
+    "biological_interpretation": "HSD11B2 has 0 significant renal-tubule cis-eQTLs across NephQTL2 (TUBE FDR=0.348, GLOM FDR=0.588), Susztak (Sheng 2021 N=356 tubule & Liu 2022 N=686 meta: 0 hits), and GTEx v10 Kidney Cortex (N=106: 0 hits), consistent with strong purifying constraint (Mendelian Apparent Mineralocorticoid Excess, OMIM #218030). Accordingly, HSD11B2 -> Serum K cis-MR is strictly downgraded (NO_STRONG_IV) rather than proxied with non-renal thyroid eQTLs."
+  },
+  "muscle_targets_probed": [
+    {
+      "gene_symbol": "COL4A1",
+      "ensembl_id": "ENSG00000187498",
+      "eqtl_sources": [
+        "GTEx v10 Skeletal Muscle (N=871)",
+        "FUSION Skeletal Muscle (N=288)"
+      ],
+      "n_gtex_v10_independent_cis_ivs": 2,
+      "n_fusion_independent_cis_ivs": 4,
+      "f_stats_gtex_v10": [
+        229.04,
+        97.56
+      ],
+      "f_stats_fusion": [
+        47.8,
+        178.6,
+        29.04,
+        30.75
+      ],
+      "min_f_stat": 29.04,
+      "max_f_stat": 229.04,
+      "status": "PASS",
+      "cis_mr_mvp_eur_sbp_ivw": {
+        "n_iv": 2,
+        "beta_ivw": 0.01037,
+        "se_ivw": 0.00369,
+        "p_ivw": 0.005015246222078345
+      },
+      "cis_mr_mvp_eur_serum_k_negctrl_ivw": {
+        "n_iv": 2,
+        "beta_ivw": 0.00386,
+        "se_ivw": 0.00356,
+        "p_ivw": 0.2782586444171564
+      },
+      "r_coloc_abf_gtex_muscle_vs_mvp_sbp": {
+        "tag": "COL4A1_MVP_EUR_SBP_GCST90476403",
+        "n_snps": 2483,
+        "pp_h0": 0.00519,
+        "pp_h1": 0.00096,
+        "pp_h2": 0.80924,
+        "pp_h3": 0.14972,
+        "pp_h4": 0.03489,
+        "gene_symbol": "COL4A1",
+        "outcome": "MVP_EUR_SBP_GCST90476403"
+      },
+      "r_coloc_abf_gtex_muscle_vs_mvp_serum_k": {
+        "tag": "COL4A1_MVP_EUR_SerumK_GCST90476307",
+        "n_snps": 2483,
+        "pp_h0": 0.24378,
+        "pp_h1": 0.04511,
+        "pp_h2": 0.57588,
+        "pp_h3": 0.10654,
+        "pp_h4": 0.02868,
+        "gene_symbol": "COL4A1",
+        "outcome": "MVP_EUR_SerumK_GCST90476307"
+      },
+      "opentargets_susie_coloc_vascular_top": [
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs11617955",
+          "f_stat": 229.04,
+          "trait": "Angina",
+          "ot_susie_pp_h4": 1.0,
+          "beta_eqtl": 0.8808,
+          "beta_gwas": null,
+          "wald_ratio_gwas_per_sd_eqtl": null
+        },
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs11617955",
+          "f_stat": 229.04,
+          "trait": "Coronary artery disease or plasminogen activator inhibitor 1 levels (pleiotropy)",
+          "ot_susie_pp_h4": 1.0,
+          "beta_eqtl": 0.8808,
+          "beta_gwas": null,
+          "wald_ratio_gwas_per_sd_eqtl": null
+        },
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs11617955",
+          "f_stat": 229.04,
+          "trait": "Coronary atherosclerosis (PheCode 411.4)",
+          "ot_susie_pp_h4": 1.0,
+          "beta_eqtl": 0.8808,
+          "beta_gwas": -0.00768,
+          "wald_ratio_gwas_per_sd_eqtl": -0.00872
+        },
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs11617955",
+          "f_stat": 229.04,
+          "trait": "Coronary artery disease or factor VIII levels (pleiotropy)",
+          "ot_susie_pp_h4": 1.0,
+          "beta_eqtl": 0.8808,
+          "beta_gwas": null,
+          "wald_ratio_gwas_per_sd_eqtl": null
+        },
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs11617955",
+          "f_stat": 229.04,
+          "trait": "Coronary artery disease or factor XI levels (pleiotropy)",
+          "ot_susie_pp_h4": 1.0,
+          "beta_eqtl": 0.8808,
+          "beta_gwas": null,
+          "wald_ratio_gwas_per_sd_eqtl": null
+        },
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs11617955",
+          "f_stat": 229.04,
+          "trait": "Coronary heart disease",
+          "ot_susie_pp_h4": 1.0,
+          "beta_eqtl": 0.8808,
+          "beta_gwas": null,
+          "wald_ratio_gwas_per_sd_eqtl": null
+        }
+      ]
+    },
+    {
+      "gene_symbol": "COL4A2",
+      "ensembl_id": "ENSG00000134871",
+      "eqtl_sources": [
+        "GTEx v10 Skeletal Muscle (N=871)",
+        "FUSION Skeletal Muscle (N=288)"
+      ],
+      "n_gtex_v10_independent_cis_ivs": 5,
+      "n_fusion_independent_cis_ivs": 2,
+      "f_stats_gtex_v10": [
+        59.99,
+        94.24,
+        12.95,
+        170.22,
+        27.83
+      ],
+      "f_stats_fusion": [
+        21.89,
+        46.4
+      ],
+      "min_f_stat": 12.95,
+      "max_f_stat": 170.22,
+      "status": "PASS",
+      "cis_mr_mvp_eur_sbp_ivw": {
+        "n_iv": 5,
+        "beta_ivw": 0.00106,
+        "se_ivw": 0.00399,
+        "p_ivw": 0.7909690826793999
+      },
+      "cis_mr_mvp_eur_serum_k_negctrl_ivw": {
+        "n_iv": 5,
+        "beta_ivw": 0.00636,
+        "se_ivw": 0.00387,
+        "p_ivw": 0.10070292367635612
+      },
+      "r_coloc_abf_gtex_muscle_vs_mvp_sbp": {
+        "tag": "COL4A2_MVP_EUR_SBP_GCST90476403",
+        "n_snps": 2483,
+        "pp_h0": 0.00486,
+        "pp_h1": 0.00133,
+        "pp_h2": 0.75787,
+        "pp_h3": 0.20727,
+        "pp_h4": 0.02866,
+        "gene_symbol": "COL4A2",
+        "outcome": "MVP_EUR_SBP_GCST90476403"
+      },
+      "r_coloc_abf_gtex_muscle_vs_mvp_serum_k": {
+        "tag": "COL4A2_MVP_EUR_SerumK_GCST90476307",
+        "n_snps": 2483,
+        "pp_h0": 0.2259,
+        "pp_h1": 0.06179,
+        "pp_h2": 0.53364,
+        "pp_h3": 0.14594,
+        "pp_h4": 0.03273,
+        "gene_symbol": "COL4A2",
+        "outcome": "MVP_EUR_SerumK_GCST90476307"
+      },
+      "opentargets_susie_coloc_vascular_top": [
+        {
+          "cohort": "GTEx_v10_Skeletal_Muscle_N871",
+          "rsid": "rs56378529",
+          "f_stat": 59.99,
+          "trait": "Coronary artery disease",
+          "ot_susie_pp_h4": 0.8819,
+          "beta_eqtl": 0.4137,
+          "beta_gwas": -0.00742,
+          "wald_ratio_gwas_per_sd_eqtl": -0.01793
+        }
+      ]
+    }
+  ],
+  "serum_k_gwas_sources": [
+    "GCST90476307 (MVP EUR Serum Potassium, mean inv-norm, N=421,503)",
+    "GCST90480654 (MVP Multi-Ancestry Serum Potassium, mean inv-norm, N=603,756)"
+  ],
+  "vascular_bp_gwas_sources": [
+    "GCST90476403 (MVP EUR Systolic Blood Pressure, mean inv-norm, N=425,740)",
+    "OpenTargets v4 SuSiE-coloc Coronary Artery Disease / Coronary Atherosclerosis / Mean Arterial Pressure"
+  ],
+  "susie_coloc_feasible": true,
+  "pp_h4": 1.0,
+  "pp_h4_context": "Maximum SuSiE-coloc PP.H4 observed for Phase 1B-locked skeletal muscle targets (COL4A1 rs11617955 GTEx-v10 muscle eQTL vs Coronary Artery Disease/Atherosclerosis, PP.H4=1.000; COL4A2 rs56378529/rs9521765 muscle eQTL/tuQTL vs CAD/Atherosclerosis, PP.H4=0.882-0.968). HSD11B2 renal-tubule colocalization is not feasible (0 renal cis-IVs).",
+  "gate_decision": "DOWNGRADE",
+  "gate_rationale": "Module B overall adjudicated DOWNGRADE (partial sub-arm pass): HSD11B2 renal-tubule cis-MR fails strong-IV gate (0 cis-IVs in NephQTL2/Susztak/GTEx), whereas COL4A1 and COL4A2 skeletal muscle target-safety cis-MR & SuSiE-coloc pass strongly (F=60.0-229.0 in GTEx v10 N=871; replicated in FUSION N=288; PP.H4=0.882-1.000 vascular safety colocalization).",
+  "banned_items_excluded": [
+    "UKB field 30520 urinary potassium GWAS",
+    "GCST90474443",
+    "unconverged MD",
+    "100 ns MD"
+  ]
+}

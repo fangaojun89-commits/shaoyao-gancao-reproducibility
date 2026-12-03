@@ -1,0 +1,5 @@
+stratum	unweighted_n	weighted_effective_n	weighted_pop_share_pct	weighted_mean_serum_k_mmol_l	weighted_sd_serum_k_mmol_l	unweighted_hypok_lt35_n	weighted_hypok_lt35_pct	unweighted_lowk_lt38_n	weighted_lowk_lt38_pct	weighted_age65_pct	weighted_ckd_egfr60_pct	weighted_ksparing_pct	weighted_raas_pct
+NoStroke_NoKDeplDiuretic	19560	9963.09	86.999	4.0312	0.3364	731	3.154	4248	19.772	15.16	3.68	0.63	12.47
+NoStroke_KDeplDiuretic	2696	1255.3	9.906	3.9119	0.4165	355	12.611	988	36.686	46.64	19.42	8.83	69.23
+Stroke_NoKDeplDiuretic	666	311.04	2.211	4.1116	0.4139	38	4.623	122	16.133	55.07	20.8	2.37	41.08
+Stroke_KDeplDiuretic	294	161.72	0.884	4.0426	0.4527	28	7.672	79	26.886	63.04	38.3	6.32	64.74

@@ -1,0 +1,1296 @@
+{
+  "status": "PASS",
+  "metadata": {
+    "generated_utc": "2026-11-26T13:08:26Z",
+    "phase": "phase1b",
+    "exclusions": [
+      "He_2025_rat_acute_proteome_strictly_excluded"
+    ],
+    "gse227495_superseries_disclosure": "SubSeries of GSE227496 alongside GSE227494 (C2C12); in vivo oral hot-water extension, NOT external independent replication; contains NO ethanol and NO IEM arms."
+  },
+  "gse227495_summary": {
+    "study": "GSE227495",
+    "superseries_note": "SubSeries of GSE227496 alongside GSE227494 (C2C12); in vivo oral hot-water extension, NOT external independent replication; contains NO ethanol and NO IEM arms.",
+    "n_libraries": 86,
+    "n_mice": 43,
+    "n_raw_genes": 42807,
+    "n_expressed_genes": 15328,
+    "fractional_entries_count": 293203,
+    "fractional_entries_pct": 7.9644,
+    "n_mgi_synonym_resolved": 3254,
+    "n_1to1_human_orthologs_raw": 18456,
+    "n_1to1_human_orthologs_expressed": 13074,
+    "consensus_corr_unadj": -0.0894,
+    "consensus_corr_adjGR": -0.0853,
+    "lmer_vs_limma_core_r": 0.9992,
+    "lmer_max_abs_logfc_diff": 0.0973,
+    "ratio_2df_x_muscle_sig_fdr05": 479,
+    "ratio_2df_x_muscle_min_fdr": 2.3689e-07,
+    "gr_qc_score_summary": {
+      "GA": {
+        "nontreat_mean": 0.4711,
+        "dex_mean": 0.1788,
+        "jgt_all_mean": -0.0137,
+        "resv_mean": -0.0339,
+        "dex_vs_nontreat_p": 0.0555,
+        "jgt_all_vs_dex_p": 0.0437,
+        "resv_vs_dex_p": 0.0682
+      },
+      "SO": {
+        "nontreat_mean": -0.2207,
+        "dex_mean": -0.4918,
+        "jgt_all_mean": -0.521,
+        "resv_mean": -0.6916,
+        "dex_vs_nontreat_p": 0.172,
+        "jgt_all_vs_dex_p": 0.8189,
+        "resv_vs_dex_p": 0.1997
+      }
+    },
+    "resveratrol_genome_alignment": {
+      "JGT02_400_GA": {
+        "pearson_r": 0.6556,
+        "spearman_rho": 0.6306,
+        "dir_concordance": 0.7413
+      },
+      "JGT03_400_GA": {
+        "pearson_r": 0.6333,
+        "spearman_rho": 0.6224,
+        "dir_concordance": 0.7325
+      },
+      "JGT04_400_GA": {
+        "pearson_r": 0.6857,
+        "spearman_rho": 0.7228,
+        "dir_concordance": 0.7982
+      },
+      "JGT_All_GA": {
+        "pearson_r": 0.7497,
+        "spearman_rho": 0.7196,
+        "dir_concordance": 0.7771
+      },
+      "JGT02_400_SO": {
+        "pearson_r": 0.6777,
+        "spearman_rho": 0.6469,
+        "dir_concordance": 0.7386
+      },
+      "JGT03_400_SO": {
+        "pearson_r": 0.7825,
+        "spearman_rho": 0.7866,
+        "dir_concordance": 0.8177
+      },
+      "JGT04_400_SO": {
+        "pearson_r": 0.8003,
+        "spearman_rho": 0.8208,
+        "dir_concordance": 0.8582
+      },
+      "JGT_All_SO": {
+        "pearson_r": 0.8194,
+        "spearman_rho": 0.7993,
+        "dir_concordance": 0.8192
+      }
+    },
+    "n_4family_rows": 3579,
+    "four_family_summary": {
+      "ECM_Fibrosis": {
+        "unadj_min_fdr_camera43": 0.249572387821935,
+        "adjGR_min_fdr_vif43": 0.0175,
+        "adjGR_min_fdr_cameraPR": 7.99608099949e-05,
+        "key_contrasts": {
+          "DEX_vs_NonTreat_GA": {
+            "gene_set": "REACTOME_CROSSLINKING_OF_COLLAGEN_FIBRILS",
+            "direction": "Down",
+            "fdr_family_bh": 0.249572387821935
+          },
+          "JGT_All_vs_DEX_SO": {
+            "gene_set": "REACTOME_CROSSLINKING_OF_COLLAGEN_FIBRILS",
+            "direction": "Down",
+            "fdr_family_bh": 0.457506049905989
+          },
+          "Resv_200_vs_DEX_GA": {
+            "gene_set": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "direction": "Down",
+            "fdr_family_bh": 0.796996918680112
+          },
+          "DEX_vs_NonTreat_SO": {
+            "gene_set": "KEGG_ECM_RECEPTOR_INTERACTION_MMU04512",
+            "direction": "Up",
+            "fdr_family_bh": 0.903594090532772
+          },
+          "Ratio21_vs_12_x_Muscle_Avg": {
+            "gene_set": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "direction": "Up",
+            "fdr_family_bh": 0.937558622376528
+          },
+          "JGT_All_vs_DEX_GA": {
+            "gene_set": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "direction": "Up",
+            "fdr_family_bh": 0.995814317020061
+          }
+        }
+      },
+      "Atrophy_Degradation": {
+        "unadj_min_fdr_camera43": 0.266778567408722,
+        "adjGR_min_fdr_vif43": 0.033,
+        "adjGR_min_fdr_cameraPR": 0.108882085976365,
+        "key_contrasts": {
+          "Resv_200_vs_DEX_GA": {
+            "gene_set": "GOBP_MUSCLE_ATROPHY",
+            "direction": "Up",
+            "fdr_family_bh": 0.266778567408722
+          },
+          "DEX_vs_NonTreat_SO": {
+            "gene_set": "ATROGENE_CORE_PANEL",
+            "direction": "Down",
+            "fdr_family_bh": 0.314452185642854
+          },
+          "DEX_vs_NonTreat_GA": {
+            "gene_set": "GOBP_PROTEASOMAL_UBIQUITIN_CATABOLIC",
+            "direction": "Up",
+            "fdr_family_bh": 0.336273886474454
+          },
+          "JGT_All_vs_DEX_SO": {
+            "gene_set": "ATROGENE_CORE_PANEL",
+            "direction": "Up",
+            "fdr_family_bh": 0.380948530615555
+          },
+          "Ratio21_vs_12_x_Muscle_Avg": {
+            "gene_set": "GOBP_MUSCLE_ATROPHY",
+            "direction": "Down",
+            "fdr_family_bh": 0.653252754321208
+          },
+          "JGT_All_vs_DEX_GA": {
+            "gene_set": "GOBP_STRIATED_MUSCLE_ATROPHY",
+            "direction": "Down",
+            "fdr_family_bh": 0.752770149499671
+          }
+        }
+      },
+      "Mitochondrial_OXPHOS": {
+        "unadj_min_fdr_camera43": 0.431052526298307,
+        "adjGR_min_fdr_vif43": 0.729,
+        "adjGR_min_fdr_cameraPR": 2.9733790805e-06,
+        "key_contrasts": {
+          "Ratio21_vs_12_x_Muscle_Avg": {
+            "gene_set": "REACTOME_RESPIRATORY_ELECTRON_TRANSPORT",
+            "direction": "Up",
+            "fdr_family_bh": 0.431052526298307
+          },
+          "DEX_vs_NonTreat_GA": {
+            "gene_set": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "direction": "Down",
+            "fdr_family_bh": 0.605154372981223
+          },
+          "JGT_All_vs_DEX_SO": {
+            "gene_set": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "direction": "Up",
+            "fdr_family_bh": 0.753352282426635
+          },
+          "DEX_vs_NonTreat_SO": {
+            "gene_set": "REACTOME_RESPIRATORY_ELECTRON_TRANSPORT",
+            "direction": "Down",
+            "fdr_family_bh": 0.841750943801182
+          },
+          "JGT_All_vs_DEX_GA": {
+            "gene_set": "KEGG_OXIDATIVE_PHOSPHORYLATION_MMU00190",
+            "direction": "Down",
+            "fdr_family_bh": 0.945852793588989
+          },
+          "Resv_200_vs_DEX_GA": {
+            "gene_set": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "direction": "Up",
+            "fdr_family_bh": 0.975683235992353
+          }
+        }
+      },
+      "GR_QC": {
+        "unadj_min_fdr_camera43": 0.393983989956789,
+        "adjGR_min_fdr_vif43": 0.051,
+        "adjGR_min_fdr_cameraPR": 0.194089450816309,
+        "key_contrasts": {
+          "JGT_All_vs_DEX_GA": {
+            "gene_set": "GOBP_CELLULAR_RESPONSE_TO_GLUCOCORTICOID_STIMULUS",
+            "direction": "Up",
+            "fdr_family_bh": 0.393983989956789
+          },
+          "Resv_200_vs_DEX_GA": {
+            "gene_set": "GOBP_CELLULAR_RESPONSE_TO_GLUCOCORTICOID_STIMULUS",
+            "direction": "Up",
+            "fdr_family_bh": 0.560812047438531
+          },
+          "Ratio21_vs_12_x_Muscle_Avg": {
+            "gene_set": "GR_CANONICAL_QC_CORE",
+            "direction": "Down",
+            "fdr_family_bh": 0.762262794970465
+          },
+          "DEX_vs_NonTreat_SO": {
+            "gene_set": "GR_3GENE_CORE",
+            "direction": "Down",
+            "fdr_family_bh": 0.795769279093628
+          },
+          "DEX_vs_NonTreat_GA": {
+            "gene_set": "GR_3GENE_CORE",
+            "direction": "Down",
+            "fdr_family_bh": 0.813732348827718
+          },
+          "JGT_All_vs_DEX_SO": {
+            "gene_set": "GOBP_CELLULAR_RESPONSE_TO_GLUCOCORTICOID_STIMULUS",
+            "direction": "Down",
+            "fdr_family_bh": 0.825444658688177
+          }
+        }
+      }
+    }
+  },
+  "gse31243_summary": {
+    "qc": {
+      "n_arrays": 40,
+      "n_subjects": 20,
+      "n_td": 10,
+      "n_cp": 10,
+      "td_age_mean_sd": [
+        14.75,
+        1.3697
+      ],
+      "cp_age_mean_sd": [
+        10.45,
+        4.1836
+      ],
+      "age_confounding_ttest_p": 0.0104,
+      "gender_fisher_p": 0.3034,
+      "n_probes_total": 22277,
+      "n_probes_empty": 1123,
+      "n_probes_multi": 1223,
+      "n_probes_single": 19931,
+      "n_unique_genes": 12502,
+      "trim63_probes_on_gpl571": 0,
+      "fbxo32_probes_on_gpl571": 0,
+      "consensus_corr": {
+        "rma_unadj": 0.4377,
+        "rma_age_gender": 0.42,
+        "gcrma_unadj": 0.4531
+      },
+      "cross_model_concordance": {
+        "rma_vs_gcrma_logfc_r": 0.9632,
+        "rma_unadj_vs_agesex_logfc_r": 0.8945,
+        "gr_vs_st_logfc_r": 0.9154
+      },
+      "within_cp_severity_exploratory": {
+        "ECM_Fibrosis": {
+          "n_subjects": 10,
+          "spearman_popliteal_rho": 0,
+          "spearman_popliteal_p": 1,
+          "spearman_gmfcs_rho": -0.2611,
+          "spearman_gmfcs_p": 0.4662
+        },
+        "Atrophy_Ubiquitin": {
+          "n_subjects": 10,
+          "spearman_popliteal_rho": 0.0492,
+          "spearman_popliteal_p": 0.8926,
+          "spearman_gmfcs_rho": -0.1741,
+          "spearman_gmfcs_p": 0.6305
+        },
+        "GR_Targets": {
+          "n_subjects": 10,
+          "spearman_popliteal_rho": 0.7632,
+          "spearman_popliteal_p": 0.0102,
+          "spearman_gmfcs_rho": -0.087,
+          "spearman_gmfcs_p": 0.811
+        },
+        "Mito_OXPHOS": {
+          "n_subjects": 10,
+          "spearman_popliteal_rho": -0.4985,
+          "spearman_popliteal_p": 0.1425,
+          "spearman_gmfcs_rho": 0.6093,
+          "spearman_gmfcs_p": 0.0615
+        }
+      }
+    },
+    "age_confounding_note": "GSE31243 CP subjects are significantly younger than TD controls (mean 10.45 vs 14.75 yrs, subject-level Welch t-test p=0.0104); adding age+gender covariates attenuates single-gene COL4A1/COL4A2 from unadjusted FDR 1.64e-04 / 3.83e-04 to age+gender FDR 0.0564 / 0.0669 (t=2.98 / 2.86, nominal p < 0.015), while axis-level ECM_Fibrosis fry remains significant (FDR = 0.00721).",
+    "ecm_axis": [
+      {
+        "record_type": "axis_summary",
+        "axis": "ECM_Fibrosis",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 19,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_unadj_paired",
+        "consensus_corr": 0.437709,
+        "ave_expr_log2": 8.3065,
+        "logFC": 0.931112,
+        "t_stat": null,
+        "p_value": 8.1723771151e-06,
+        "bh_fdr": 3.26895084605e-05,
+        "fry_p_mixed": 0.0010900356530453,
+        "fry_fdr_mixed": 0.0043601426121813,
+        "direction": "Up",
+        "gse227495_mapping_rule": "Concordant_target_if_JGT_suppresses_ECM",
+        "provenance_note": "GPL571_log2_RMA; limma::fry 4-axis"
+      },
+      {
+        "record_type": "axis_summary",
+        "axis": "ECM_Fibrosis",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 19,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_age_gender_paired",
+        "consensus_corr": 0.419977,
+        "ave_expr_log2": 8.3065,
+        "logFC": 0.714304,
+        "t_stat": null,
+        "p_value": 0.0036052003598757,
+        "bh_fdr": 0.0072104007197513,
+        "fry_p_mixed": 0.0450000375810171,
+        "fry_fdr_mixed": 0.0900000751620341,
+        "direction": "Up",
+        "gse227495_mapping_rule": "Concordant_target_if_JGT_suppresses_ECM",
+        "provenance_note": "GPL571_log2_RMA_age_sex_adj; limma::fry 4-axis"
+      }
+    ],
+    "atrophy_ubiquitin_axis": [
+      {
+        "record_type": "axis_summary",
+        "axis": "Atrophy_Ubiquitin",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 16,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_unadj_paired",
+        "consensus_corr": 0.437709,
+        "ave_expr_log2": 9.509,
+        "logFC": -0.107536,
+        "t_stat": null,
+        "p_value": 0.0282060854026245,
+        "bh_fdr": 0.037608113870166,
+        "fry_p_mixed": 0.0077719257129498,
+        "fry_fdr_mixed": 0.0155438514258997,
+        "direction": "Down",
+        "gse227495_mapping_rule": "Opposite_baseline_to_DEX_do_not_collapse",
+        "provenance_note": "GPL571_log2_RMA; limma::fry 4-axis"
+      },
+      {
+        "record_type": "axis_summary",
+        "axis": "Atrophy_Ubiquitin",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 16,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_age_gender_paired",
+        "consensus_corr": 0.419977,
+        "ave_expr_log2": 9.509,
+        "logFC": -0.04926,
+        "t_stat": null,
+        "p_value": 0.950372240342846,
+        "bh_fdr": 0.950372240342846,
+        "fry_p_mixed": 0.0005875048837971,
+        "fry_fdr_mixed": 0.0023500195351886,
+        "direction": "Mixed",
+        "gse227495_mapping_rule": "Opposite_baseline_to_DEX_do_not_collapse",
+        "provenance_note": "GPL571_log2_RMA_age_sex_adj; limma::fry 4-axis"
+      }
+    ],
+    "gr_targets_axis": [
+      {
+        "record_type": "axis_summary",
+        "axis": "GR_Targets",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 3,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_unadj_paired",
+        "consensus_corr": 0.437709,
+        "ave_expr_log2": 8.6642,
+        "logFC": -0.792067,
+        "t_stat": null,
+        "p_value": 1.65830670708e-05,
+        "bh_fdr": 3.31661341417e-05,
+        "fry_p_mixed": 0.591012123740461,
+        "fry_fdr_mixed": 0.591012123740461,
+        "direction": "Down",
+        "gse227495_mapping_rule": "GR_QC_boundary_check_CP_down_vs_DEX_up",
+        "provenance_note": "GPL571_log2_RMA; limma::fry 4-axis"
+      },
+      {
+        "record_type": "axis_summary",
+        "axis": "GR_Targets",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 3,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_age_gender_paired",
+        "consensus_corr": 0.419977,
+        "ave_expr_log2": 8.6642,
+        "logFC": -0.642908,
+        "t_stat": null,
+        "p_value": 0.0021929256570375,
+        "bh_fdr": 0.0072104007197513,
+        "fry_p_mixed": 0.945317491258719,
+        "fry_fdr_mixed": 0.945317491258719,
+        "direction": "Down",
+        "gse227495_mapping_rule": "GR_QC_boundary_check_CP_down_vs_DEX_up",
+        "provenance_note": "GPL571_log2_RMA_age_sex_adj; limma::fry 4-axis"
+      }
+    ],
+    "mito_oxphos_axis": [
+      {
+        "record_type": "axis_summary",
+        "axis": "Mito_OXPHOS",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 14,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_unadj_paired",
+        "consensus_corr": 0.437709,
+        "ave_expr_log2": 11.2935,
+        "logFC": -0.068785,
+        "t_stat": null,
+        "p_value": 0.228174748299942,
+        "bh_fdr": 0.228174748299942,
+        "fry_p_mixed": 0.465459205562254,
+        "fry_fdr_mixed": 0.591012123740461,
+        "direction": "NS",
+        "gse227495_mapping_rule": "Concordant_target_if_JGT_restores_OXPHOS",
+        "provenance_note": "GPL571_log2_RMA; limma::fry 4-axis"
+      },
+      {
+        "record_type": "axis_summary",
+        "axis": "Mito_OXPHOS",
+        "gene_symbol": "AXIS_SET",
+        "gpl571_symbol_alias": "AXIS_SET",
+        "probe_id": null,
+        "n_probes_single_gene": 14,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "RMA_age_gender_paired",
+        "consensus_corr": 0.419977,
+        "ave_expr_log2": 11.2935,
+        "logFC": -0.142301,
+        "t_stat": null,
+        "p_value": 0.0509614424165257,
+        "bh_fdr": 0.0679485898887009,
+        "fry_p_mixed": 0.267224048484661,
+        "fry_fdr_mixed": 0.356298731312881,
+        "direction": "NS",
+        "gse227495_mapping_rule": "Concordant_target_if_JGT_restores_OXPHOS",
+        "provenance_note": "GPL571_log2_RMA_age_sex_adj; limma::fry 4-axis"
+      }
+    ],
+    "trim63_fbxo32_literature_qpcr": [
+      {
+        "record_type": "literature_qpcr",
+        "axis": "Atrophy_Ubiquitin",
+        "gene_symbol": "TRIM63",
+        "gpl571_symbol_alias": "ABSENT_ON_GPL571",
+        "probe_id": null,
+        "n_probes_single_gene": 0,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "PMC3431909_qRT_PCR",
+        "consensus_corr": null,
+        "ave_expr_log2": null,
+        "logFC": -1.058894,
+        "t_stat": null,
+        "p_value": 0.01,
+        "bh_fdr": null,
+        "fry_p_mixed": null,
+        "fry_fdr_mixed": null,
+        "direction": "Down",
+        "gse227495_mapping_rule": "Opposite_baseline_to_DEX_do_not_collapse",
+        "provenance_note": "Smith_2012_PMC3431909_Fig2GH_qPCR_ratio_0.48_p_lt_0.01"
+      },
+      {
+        "record_type": "literature_qpcr",
+        "axis": "Atrophy_Ubiquitin",
+        "gene_symbol": "FBXO32",
+        "gpl571_symbol_alias": "ABSENT_ON_GPL571",
+        "probe_id": null,
+        "n_probes_single_gene": 0,
+        "contrast": "CP_vs_TD_pooled",
+        "model": "PMC3431909_qRT_PCR",
+        "consensus_corr": null,
+        "ave_expr_log2": null,
+        "logFC": -0.340075,
+        "t_stat": null,
+        "p_value": null,
+        "bh_fdr": null,
+        "fry_p_mixed": null,
+        "fry_fdr_mixed": null,
+        "direction": "NS",
+        "gse227495_mapping_rule": "Opposite_baseline_to_DEX_do_not_collapse",
+        "provenance_note": "Smith_2012_PMC3431909_Fig2GH_qPCR_ratio_0.79_NS"
+      }
+    ],
+    "axis_separated_reversal_vs_gse227495": {
+      "ECM_Fibrosis": {
+        "n_1to1_orthologs_measured": 19,
+        "gse31243_mean_logfc": 0.9311115455986873,
+        "mouse_unadj_camera43_min_fdr": 0.457506049905989,
+        "mouse_adjGR_vif43_min_fdr": 0.0175,
+        "mouse_adjGR_cameraPR_min_fdr": 7.99608099949e-05,
+        "contrasts": {
+          "JGT_All_vs_DEX_GA": {
+            "mouse_mean_logfc": -0.1413434909202625,
+            "spearman_rho_vs_cp": -0.5614035087719299,
+            "spearman_p_vs_cp": 0.012380476816162085,
+            "directional_reversal_frac": 0.6842105263157895,
+            "wilcoxon_reversal_p_unadj_vif": 0.01446533203125,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.995814317020061,
+            "mouse_set_vif_test_scope": "camera_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.93385259896204
+          },
+          "JGT_All_vs_DEX_SO": {
+            "mouse_mean_logfc": -0.4812893823939852,
+            "spearman_rho_vs_cp": -0.08596491228070174,
+            "spearman_p_vs_cp": 0.7263970439793996,
+            "directional_reversal_frac": 0.8421052631578947,
+            "wilcoxon_reversal_p_unadj_vif": 0.0005855560302734375,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.0175,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 6.03987688525e-05
+          },
+          "JGT_All_vs_DEX_Avg": {
+            "mouse_mean_logfc": -0.31131643665712394,
+            "spearman_rho_vs_cp": -0.3473684210526316,
+            "spearman_p_vs_cp": 0.1450660569776147,
+            "directional_reversal_frac": 0.8947368421052632,
+            "wilcoxon_reversal_p_unadj_vif": 0.0003948211669921875,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.056,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.0016832029932833
+          },
+          "JGT_All_vs_DEX_GA_adjGR": {
+            "mouse_mean_logfc": -0.002337541511616087,
+            "spearman_rho_vs_cp": -0.487719298245614,
+            "spearman_p_vs_cp": 0.03415056320296083,
+            "directional_reversal_frac": 0.5789473684210527,
+            "wilcoxon_reversal_p_unadj_vif": 0.25763893127441406,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.941,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.159195102965508,
+            "spearman_bh_fdr": 0.20490337921776497
+          },
+          "JGT_All_vs_DEX_SO_adjGR": {
+            "mouse_mean_logfc": -0.4704071934825861,
+            "spearman_rho_vs_cp": -0.08070175438596491,
+            "spearman_p_vs_cp": 0.7425898686237979,
+            "directional_reversal_frac": 0.8421052631578947,
+            "wilcoxon_reversal_p_unadj_vif": 0.000705718994140625,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.0175,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 7.99608099949e-05,
+            "spearman_bh_fdr": 0.8911078423485576
+          },
+          "JGT_All_vs_DEX_Avg_adjGR": {
+            "mouse_mean_logfc": -0.23637236749710097,
+            "spearman_rho_vs_cp": -0.3666666666666667,
+            "spearman_p_vs_cp": 0.12256059977421577,
+            "directional_reversal_frac": 0.7894736842105263,
+            "wilcoxon_reversal_p_unadj_vif": 0.0026645660400390625,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.098,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.019119405592342,
+            "spearman_bh_fdr": 0.36768179932264733
+          }
+        }
+      },
+      "Atrophy_Ubiquitin": {
+        "n_1to1_orthologs_measured": 15,
+        "gse31243_mean_logfc": -0.11437867668767028,
+        "mouse_unadj_camera43_min_fdr": 0.289592629217666,
+        "mouse_adjGR_vif43_min_fdr": 0.033,
+        "mouse_adjGR_cameraPR_min_fdr": 0.108882085976365,
+        "contrasts": {
+          "JGT_All_vs_DEX_GA": {
+            "mouse_mean_logfc": -0.0382652966574458,
+            "spearman_rho_vs_cp": 0.0964285714285714,
+            "spearman_p_vs_cp": 0.7324528633867309,
+            "directional_reversal_frac": 0.5333333333333333,
+            "wilcoxon_reversal_p_unadj_vif": 0.262237548828125,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.481,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.85916233531784
+          },
+          "JGT_All_vs_DEX_SO": {
+            "mouse_mean_logfc": 0.11837929399094936,
+            "spearman_rho_vs_cp": 0.06071428571428571,
+            "spearman_p_vs_cp": 0.8298120954425187,
+            "directional_reversal_frac": 0.4666666666666667,
+            "wilcoxon_reversal_p_unadj_vif": 0.244354248046875,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.056,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.151055097809087
+          },
+          "JGT_All_vs_DEX_Avg": {
+            "mouse_mean_logfc": 0.040056998666751865,
+            "spearman_rho_vs_cp": 0.0857142857142857,
+            "spearman_p_vs_cp": 0.7613341261907666,
+            "directional_reversal_frac": 0.5333333333333333,
+            "wilcoxon_reversal_p_unadj_vif": 0.1947021484375,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.036,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.118987137205726
+          },
+          "JGT_All_vs_DEX_GA_adjGR": {
+            "mouse_mean_logfc": -0.033247964764079055,
+            "spearman_rho_vs_cp": 0.08214285714285713,
+            "spearman_p_vs_cp": 0.7710285652881773,
+            "directional_reversal_frac": 0.6,
+            "wilcoxon_reversal_p_unadj_vif": 0.151397705078125,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.442,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.686417550476234
+          },
+          "JGT_All_vs_DEX_SO_adjGR": {
+            "mouse_mean_logfc": 0.11999221948711146,
+            "spearman_rho_vs_cp": 0.007142857142857141,
+            "spearman_p_vs_cp": 0.9798442277615982,
+            "directional_reversal_frac": 0.5333333333333333,
+            "wilcoxon_reversal_p_unadj_vif": 0.210601806640625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.033,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.174146910868421
+          },
+          "JGT_All_vs_DEX_Avg_adjGR": {
+            "mouse_mean_logfc": 0.04337212736151649,
+            "spearman_rho_vs_cp": 0.05357142857142857,
+            "spearman_p_vs_cp": 0.8496099367776072,
+            "directional_reversal_frac": 0.4666666666666667,
+            "wilcoxon_reversal_p_unadj_vif": 0.210601806640625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.038,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.108882085976365
+          }
+        }
+      },
+      "GR_Targets": {
+        "n_1to1_orthologs_measured": 3,
+        "gse31243_mean_logfc": -0.7920665737896032,
+        "mouse_unadj_camera43_min_fdr": 0.393983989956789,
+        "mouse_adjGR_vif43_min_fdr": 0.051,
+        "mouse_adjGR_cameraPR_min_fdr": 0.194089450816309,
+        "contrasts": {
+          "JGT_All_vs_DEX_GA": {
+            "mouse_mean_logfc": 0.0060584662385603895,
+            "spearman_rho_vs_cp": 1.0,
+            "spearman_p_vs_cp": 0.0,
+            "directional_reversal_frac": 0.6666666666666666,
+            "wilcoxon_reversal_p_unadj_vif": 0.625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.23625,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.200983198629414
+          },
+          "JGT_All_vs_DEX_SO": {
+            "mouse_mean_logfc": 0.01955864045044566,
+            "spearman_rho_vs_cp": -0.5,
+            "spearman_p_vs_cp": 0.6666666666666666,
+            "directional_reversal_frac": 0.3333333333333333,
+            "wilcoxon_reversal_p_unadj_vif": 0.625,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.42,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.767645042736367
+          },
+          "JGT_All_vs_DEX_Avg": {
+            "mouse_mean_logfc": 0.012808553344503343,
+            "spearman_rho_vs_cp": 0.5,
+            "spearman_p_vs_cp": 0.6666666666666666,
+            "directional_reversal_frac": 0.6666666666666666,
+            "wilcoxon_reversal_p_unadj_vif": 0.625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.930841441245016,
+            "mouse_set_vif_test_scope": "camera_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.805677023770384
+          },
+          "JGT_All_vs_DEX_GA_adjGR": {
+            "mouse_mean_logfc": 0.14365330442495497,
+            "spearman_rho_vs_cp": 1.0,
+            "spearman_p_vs_cp": 0.0,
+            "directional_reversal_frac": 0.6666666666666666,
+            "wilcoxon_reversal_p_unadj_vif": 0.625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.618,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.194089450816309
+          },
+          "JGT_All_vs_DEX_SO_adjGR": {
+            "mouse_mean_logfc": 0.03479039557444835,
+            "spearman_rho_vs_cp": -0.5,
+            "spearman_p_vs_cp": 0.6666666666666666,
+            "directional_reversal_frac": 0.3333333333333333,
+            "wilcoxon_reversal_p_unadj_vif": 0.625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.051,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.743542116520662
+          },
+          "JGT_All_vs_DEX_Avg_adjGR": {
+            "mouse_mean_logfc": 0.089221849999702,
+            "spearman_rho_vs_cp": 1.0,
+            "spearman_p_vs_cp": 0.0,
+            "directional_reversal_frac": 0.6666666666666666,
+            "wilcoxon_reversal_p_unadj_vif": 0.625,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.084,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.858219936834492
+          }
+        }
+      },
+      "Mito_OXPHOS": {
+        "n_1to1_orthologs_measured": 14,
+        "gse31243_mean_logfc": -0.0687846067409967,
+        "mouse_unadj_camera43_min_fdr": 0.753352282426635,
+        "mouse_adjGR_vif43_min_fdr": 0.729,
+        "mouse_adjGR_cameraPR_min_fdr": 2.9733790805e-06,
+        "contrasts": {
+          "JGT_All_vs_DEX_GA": {
+            "mouse_mean_logfc": -0.022880285279881035,
+            "spearman_rho_vs_cp": -0.2879120879120879,
+            "spearman_p_vs_cp": 0.31819287102579996,
+            "directional_reversal_frac": 0.42857142857142855,
+            "wilcoxon_reversal_p_unadj_vif": 0.7684326171875,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.8685,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.315977877239451
+          },
+          "JGT_All_vs_DEX_SO": {
+            "mouse_mean_logfc": 0.1712820804971227,
+            "spearman_rho_vs_cp": 0.1384615384615385,
+            "spearman_p_vs_cp": 0.6368849912650185,
+            "directional_reversal_frac": 0.8571428571428571,
+            "wilcoxon_reversal_p_unadj_vif": 0.00335693359375,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.62625,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 5.930232029e-07
+          },
+          "JGT_All_vs_DEX_Avg": {
+            "mouse_mean_logfc": 0.07420089760862127,
+            "spearman_rho_vs_cp": 0.06813186813186813,
+            "spearman_p_vs_cp": 0.8169838797817922,
+            "directional_reversal_frac": 0.8571428571428571,
+            "wilcoxon_reversal_p_unadj_vif": 0.0067138671875,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.928508997485531,
+            "mouse_set_vif_test_scope": "camera_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.000214757229926
+          },
+          "JGT_All_vs_DEX_GA_adjGR": {
+            "mouse_mean_logfc": -0.06488225369679657,
+            "spearman_rho_vs_cp": -0.3450549450549451,
+            "spearman_p_vs_cp": 0.2269486800417004,
+            "directional_reversal_frac": 0.2857142857142857,
+            "wilcoxon_reversal_p_unadj_vif": 0.96075439453125,
+            "mouse_set_vif_best_direction": "Down",
+            "mouse_set_vif_min_fdr_family": 0.8955,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 9.04482090232e-05,
+            "spearman_bh_fdr": 0.4538973600834008
+          },
+          "JGT_All_vs_DEX_SO_adjGR": {
+            "mouse_mean_logfc": 0.16018096394659967,
+            "spearman_rho_vs_cp": 0.16923076923076924,
+            "spearman_p_vs_cp": 0.5630172739962107,
+            "directional_reversal_frac": 0.8571428571428571,
+            "wilcoxon_reversal_p_unadj_vif": 0.00335693359375,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.729,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 2.9733790805e-06,
+            "spearman_bh_fdr": 0.8445259109943161
+          },
+          "JGT_All_vs_DEX_Avg_adjGR": {
+            "mouse_mean_logfc": 0.04764935512490243,
+            "spearman_rho_vs_cp": -0.006593406593406593,
+            "spearman_p_vs_cp": 0.9821527354577906,
+            "directional_reversal_frac": 0.6428571428571429,
+            "wilcoxon_reversal_p_unadj_vif": 0.02899169921875,
+            "mouse_set_vif_best_direction": "Up",
+            "mouse_set_vif_min_fdr_family": 0.953,
+            "mouse_set_vif_test_scope": "mroast_43mice",
+            "mouse_set_cameraPR_min_fdr_unadj_vif": 0.0309180614539873,
+            "spearman_bh_fdr": 0.9821527354577905
+          }
+        }
+      }
+    }
+  },
+  "mckenzie2008_summary": {
+    "source_pmc": "PMC3024241",
+    "source_appendix_pdf": "Wayback_20090115145527_McKenzie-append.pdf",
+    "total_significant_probes_published": 116,
+    "named_pdf_rows": 93,
+    "unnamed_omitted_probes": 23,
+    "expanded_gene_tokens": 106,
+    "unique_hgnc_resolved": 89,
+    "unresolved_tokens": [
+      "FLJ41484",
+      "LOC285181",
+      "C18orf23",
+      "DKFZP586B0319",
+      "RP13-102H20.1",
+      "LOC649851",
+      "FLJ23185"
+    ],
+    "unique_1to1_mouse_orthologs_expressed": 77,
+    "no_raw_cel_or_geo": true,
+    "concordance_vs_gse227495": {
+      "GA_JGT_vs_DEX_unadj": {
+        "n_orthologs": 77,
+        "n_human_up": 61,
+        "n_human_down": 16,
+        "spearman_rho": 0.13752878963976892,
+        "spearman_p": 0.23296784535127932,
+        "pearson_r": 0.09008555139044223,
+        "pearson_p": 0.4358890400954567,
+        "reversal_fraction_all": 0.4675324675324675,
+        "combined_signed_wilcoxon_p_reversal": 0.5913522119034482,
+        "human_up_mean_mouse_t": -0.00866178849365811,
+        "human_up_reversal_frac": 0.4262295081967213,
+        "human_up_wilcoxon_p_reversal": 0.6362168152229637,
+        "human_down_mean_mouse_t": -0.09504411190572307,
+        "human_down_reversal_frac": 0.625,
+        "human_down_wilcoxon_p_reversal": 0.530059814453125,
+        "fisher_2x2_table": [
+          [
+            35,
+            26
+          ],
+          [
+            10,
+            6
+          ]
+        ],
+        "fisher_odds_ratio": 0.8076923076923077,
+        "fisher_p": 0.7818187389494382,
+        "n_mouse_fdr05": 0,
+        "mouse_fdr05_reversal_frac": null,
+        "mouse_fdr05_fisher_p": null,
+        "spearman_bh_fdr": 0.6989035360538379,
+        "combined_reversal_wilcoxon_bh_fdr_unadj_vif": 0.5913522119034482,
+        "camera_43mice_vif_adj": {
+          "ngenes": 61,
+          "cor": 0.0954,
+          "dir": "Down",
+          "p": 0.9613,
+          "fdr": 0.9613
+        },
+        "camera_43mice_vif_adj_down": {
+          "ngenes": 16,
+          "cor": 0.0117,
+          "dir": "Up",
+          "p": 0.7445,
+          "fdr": 0.9613
+        },
+        "mroast_43mice_up": {
+          "ngenes": 61,
+          "dir": "Down",
+          "p": 0.8435,
+          "fdr": 0.8435,
+          "p_mixed": 0.416,
+          "fdr_mixed": 0.416
+        },
+        "mroast_43mice_down": {
+          "ngenes": 16,
+          "dir": "Up",
+          "p": 0.839,
+          "fdr": 0.8432,
+          "p_mixed": 0.219,
+          "fdr_mixed": 0.4158
+        }
+      },
+      "SO_JGT_vs_DEX_unadj": {
+        "n_orthologs": 77,
+        "n_human_up": 61,
+        "n_human_down": 16,
+        "spearman_rho": -0.032458740827287905,
+        "spearman_p": 0.7792938065914455,
+        "pearson_r": -0.0022675004182032164,
+        "pearson_p": 0.9843849529662291,
+        "reversal_fraction_all": 0.6493506493506493,
+        "combined_signed_wilcoxon_p_reversal": 0.004631366132815934,
+        "human_up_mean_mouse_t": -0.6861790400191388,
+        "human_up_reversal_frac": 0.639344262295082,
+        "human_up_wilcoxon_p_reversal": 0.0050116409534289585,
+        "human_down_mean_mouse_t": 0.2377658709456065,
+        "human_down_reversal_frac": 0.6875,
+        "human_down_wilcoxon_p_reversal": 0.201873779296875,
+        "fisher_2x2_table": [
+          [
+            22,
+            39
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "fisher_odds_ratio": 0.2564102564102564,
+        "fisher_p": 0.024538708948191074,
+        "n_mouse_fdr05": 9,
+        "mouse_fdr05_reversal_frac": 0.7777777777777778,
+        "mouse_fdr05_fisher_p": 1.0,
+        "spearman_bh_fdr": 0.8392233832862144,
+        "combined_reversal_wilcoxon_bh_fdr_unadj_vif": 0.013894098398447803,
+        "camera_43mice_vif_adj": {
+          "ngenes": 61,
+          "cor": 0.1129,
+          "dir": "Down",
+          "p": 0.4627,
+          "fdr": 0.7723
+        },
+        "camera_43mice_vif_adj_down": {
+          "ngenes": 16,
+          "cor": 0.294,
+          "dir": "Up",
+          "p": 0.7723,
+          "fdr": 0.7723
+        },
+        "mroast_43mice_up": {
+          "ngenes": 61,
+          "dir": "Down",
+          "p": 0.1365,
+          "fdr": 0.2725,
+          "p_mixed": 0.023,
+          "fdr_mixed": 0.0455
+        },
+        "mroast_43mice_down": {
+          "ngenes": 16,
+          "dir": "Up",
+          "p": 0.77,
+          "fdr": 0.77,
+          "p_mixed": 0.1645,
+          "fdr_mixed": 0.1645
+        }
+      },
+      "Avg_JGT_vs_DEX_unadj": {
+        "n_orthologs": 77,
+        "n_human_up": 61,
+        "n_human_down": 16,
+        "spearman_rho": 0.02350233786805652,
+        "spearman_p": 0.8392233832862144,
+        "pearson_r": 0.0416669093833849,
+        "pearson_p": 0.7189954633801641,
+        "reversal_fraction_all": 0.5974025974025974,
+        "combined_signed_wilcoxon_p_reversal": 0.016171228994002956,
+        "human_up_mean_mouse_t": -0.4810165762245204,
+        "human_up_reversal_frac": 0.6065573770491803,
+        "human_up_wilcoxon_p_reversal": 0.01689745809798123,
+        "human_down_mean_mouse_t": 0.13977916698626863,
+        "human_down_reversal_frac": 0.5625,
+        "human_down_wilcoxon_p_reversal": 0.28094482421875,
+        "fisher_2x2_table": [
+          [
+            24,
+            37
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "fisher_odds_ratio": 0.5045045045045045,
+        "fisher_p": 0.26429092294040196,
+        "n_mouse_fdr05": 5,
+        "mouse_fdr05_reversal_frac": 0.8,
+        "mouse_fdr05_fisher_p": 1.0,
+        "spearman_bh_fdr": 0.8392233832862144,
+        "combined_reversal_wilcoxon_bh_fdr_unadj_vif": 0.02425684349100443,
+        "camera_43mice_vif_adj": {
+          "ngenes": 61,
+          "cor": 0.0916,
+          "dir": "Down",
+          "p": 0.4762,
+          "fdr": 0.6914
+        },
+        "camera_43mice_vif_adj_down": {
+          "ngenes": 16,
+          "cor": 0.1763,
+          "dir": "Up",
+          "p": 0.6914,
+          "fdr": 0.6914
+        },
+        "mroast_43mice_up": {
+          "ngenes": 61,
+          "dir": "Down",
+          "p": 0.1325,
+          "fdr": 0.2645,
+          "p_mixed": 0.0325,
+          "fdr_mixed": 0.0645
+        },
+        "mroast_43mice_down": {
+          "ngenes": 16,
+          "dir": "Up",
+          "p": 0.675,
+          "fdr": 0.675,
+          "p_mixed": 0.083,
+          "fdr_mixed": 0.083
+        }
+      },
+      "GA_JGT_vs_DEX_adjGR": {
+        "n_orthologs": 77,
+        "n_human_up": 61,
+        "n_human_down": 16,
+        "spearman_rho": 0.3433024764241071,
+        "spearman_p": 0.0022381277324261244,
+        "pearson_r": 0.3582085110669701,
+        "pearson_p": 0.0013804384475170467,
+        "reversal_fraction_all": 0.35064935064935066,
+        "combined_signed_wilcoxon_p_reversal": 0.984631546611056,
+        "human_up_mean_mouse_t": 0.18585148686838746,
+        "human_up_reversal_frac": 0.3442622950819672,
+        "human_up_wilcoxon_p_reversal": 0.957308746583196,
+        "human_down_mean_mouse_t": -0.4087352243469283,
+        "human_down_reversal_frac": 0.375,
+        "human_down_wilcoxon_p_reversal": 0.8843994140625,
+        "fisher_2x2_table": [
+          [
+            40,
+            21
+          ],
+          [
+            6,
+            10
+          ]
+        ],
+        "fisher_odds_ratio": 3.1746031746031744,
+        "fisher_p": 0.05020582242919753,
+        "n_mouse_fdr05": 0,
+        "mouse_fdr05_reversal_frac": null,
+        "mouse_fdr05_fisher_p": null,
+        "spearman_bh_fdr": 0.006714383197278373,
+        "combined_reversal_wilcoxon_bh_fdr_unadj_vif": 0.9846315466110559,
+        "camera_43mice_vif_adj": {
+          "ngenes": 61,
+          "cor": 0.0713,
+          "dir": "Up",
+          "p": 0.7631,
+          "fdr": 0.9485
+        },
+        "camera_43mice_vif_adj_down": {
+          "ngenes": 16,
+          "cor": 0.0106,
+          "dir": "Up",
+          "p": 0.9485,
+          "fdr": 0.9485
+        },
+        "mroast_43mice_up": {
+          "ngenes": 61,
+          "dir": "Up",
+          "p": 0.8375,
+          "fdr": 0.9392,
+          "p_mixed": 0.3605,
+          "fdr_mixed": 0.3605
+        },
+        "mroast_43mice_down": {
+          "ngenes": 16,
+          "dir": "Down",
+          "p": 0.9395,
+          "fdr": 0.9395,
+          "p_mixed": 0.2305,
+          "fdr_mixed": 0.3602
+        }
+      },
+      "SO_JGT_vs_DEX_adjGR": {
+        "n_orthologs": 77,
+        "n_human_up": 61,
+        "n_human_down": 16,
+        "spearman_rho": -0.027395282472950044,
+        "spearman_p": 0.8130407924891822,
+        "pearson_r": 0.006391848502977668,
+        "pearson_p": 0.9560019202287972,
+        "reversal_fraction_all": 0.6363636363636364,
+        "combined_signed_wilcoxon_p_reversal": 0.00619823764243161,
+        "human_up_mean_mouse_t": -0.6647724530180695,
+        "human_up_reversal_frac": 0.639344262295082,
+        "human_up_wilcoxon_p_reversal": 0.0066717719765313115,
+        "human_down_mean_mouse_t": 0.2221174588589045,
+        "human_down_reversal_frac": 0.625,
+        "human_down_wilcoxon_p_reversal": 0.23187255859375,
+        "fisher_2x2_table": [
+          [
+            22,
+            39
+          ],
+          [
+            10,
+            6
+          ]
+        ],
+        "fisher_odds_ratio": 0.3384615384615385,
+        "fisher_p": 0.08622203115333019,
+        "n_mouse_fdr05": 9,
+        "mouse_fdr05_reversal_frac": 0.7777777777777778,
+        "mouse_fdr05_fisher_p": 1.0,
+        "spearman_bh_fdr": 0.8130407924891822,
+        "combined_reversal_wilcoxon_bh_fdr_unadj_vif": 0.01859471292729483,
+        "camera_43mice_vif_adj": {
+          "ngenes": 61,
+          "cor": 0.1033,
+          "dir": "Down",
+          "p": 0.4583,
+          "fdr": 0.797
+        },
+        "camera_43mice_vif_adj_down": {
+          "ngenes": 16,
+          "cor": 0.2681,
+          "dir": "Up",
+          "p": 0.797,
+          "fdr": 0.797
+        },
+        "mroast_43mice_up": {
+          "ngenes": 61,
+          "dir": "Down",
+          "p": 0.107,
+          "fdr": 0.2135,
+          "p_mixed": 0.021,
+          "fdr_mixed": 0.0415
+        },
+        "mroast_43mice_down": {
+          "ngenes": 16,
+          "dir": "Up",
+          "p": 0.8025,
+          "fdr": 0.8025,
+          "p_mixed": 0.1715,
+          "fdr_mixed": 0.1715
+        }
+      },
+      "Avg_JGT_vs_DEX_adjGR": {
+        "n_orthologs": 77,
+        "n_human_up": 61,
+        "n_human_down": 16,
+        "spearman_rho": 0.11778787797779194,
+        "spearman_p": 0.30761676347091,
+        "pearson_r": 0.20071995614868715,
+        "pearson_p": 0.08005571443659806,
+        "reversal_fraction_all": 0.5324675324675324,
+        "combined_signed_wilcoxon_p_reversal": 0.13472087260460314,
+        "human_up_mean_mouse_t": -0.31186157565533756,
+        "human_up_reversal_frac": 0.5409836065573771,
+        "human_up_wilcoxon_p_reversal": 0.09989932003754515,
+        "human_down_mean_mouse_t": -0.12094304610275844,
+        "human_down_reversal_frac": 0.5,
+        "human_down_wilcoxon_p_reversal": 0.5100250244140625,
+        "fisher_2x2_table": [
+          [
+            28,
+            33
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "fisher_odds_ratio": 0.8484848484848485,
+        "fisher_p": 0.7860717325027031,
+        "n_mouse_fdr05": 6,
+        "mouse_fdr05_reversal_frac": 0.6666666666666666,
+        "mouse_fdr05_fisher_p": 1.0,
+        "spearman_bh_fdr": 0.461425145206365,
+        "combined_reversal_wilcoxon_bh_fdr_unadj_vif": 0.2020813089069047,
+        "camera_43mice_vif_adj": {
+          "ngenes": 61,
+          "cor": 0.0843,
+          "dir": "Down",
+          "p": 0.5953,
+          "fdr": 0.936
+        },
+        "camera_43mice_vif_adj_down": {
+          "ngenes": 16,
+          "cor": 0.1684,
+          "dir": "Up",
+          "p": 0.936,
+          "fdr": 0.936
+        },
+        "mroast_43mice_up": {
+          "ngenes": 61,
+          "dir": "Down",
+          "p": 0.253,
+          "fdr": 0.5055,
+          "p_mixed": 0.054,
+          "fdr_mixed": 0.0592
+        },
+        "mroast_43mice_down": {
+          "ngenes": 16,
+          "dir": "Down",
+          "p": 0.953,
+          "fdr": 0.953,
+          "p_mixed": 0.0595,
+          "fdr_mixed": 0.0595
+        }
+      }
+    },
+    "concordance_vs_gse31243_cp": {
+      "n_shared": 67,
+      "spearman_rho": 0.16099827912002268,
+      "spearman_p": 0.19307477779181664,
+      "same_direction_frac": 0.582089552238806
+    }
+  },
+  "title_scope_adjudication": {
+    "criterion_1_post_gr_muscle": {
+      "passed": true,
+      "n_set_hits_fdr05_vif_adj": 4,
+      "n_2gene_family_contrast_hits": 11
+    },
+    "criterion_2_gse31243_axis_reversal": {
+      "passed": true,
+      "evidence": [
+        "ECM_Fibrosis@JGT_All_vs_DEX_SO_adjGR: VIF-adj mroast_43mice Down FDR=1.750e-02"
+      ],
+      "sensitivity_unadj_vif": [
+        "ECM_Fibrosis@JGT_All_vs_DEX_SO_adjGR: cameraPR(unadj_VIF)=7.996e-05",
+        "Mito_OXPHOS@JGT_All_vs_DEX_SO_adjGR: cameraPR(unadj_VIF)=2.973e-06",
+        "ECM_Fibrosis@JGT_All_vs_DEX_Avg_adjGR: cameraPR(unadj_VIF)=1.912e-02",
+        "Mito_OXPHOS@JGT_All_vs_DEX_Avg_adjGR: cameraPR(unadj_VIF)=3.092e-02"
+      ],
+      "note": "Primary gate requires VIF-adjusted 43-mouse camera/mroast or Spearman BH_FDR < 0.05; cameraPR ignores inter-gene correlation (r up to 0.84) and is reported as sensitivity only."
+    },
+    "criterion_3_mckenzie_reversal": {
+      "passed": false,
+      "evidence": [],
+      "sensitivity_unadj_vif": [
+        "SO_JGT_vs_DEX_adjGR: wilcoxon_unadj_vif_FDR=1.859e-02"
+      ],
+      "note": "Primary gate requires VIF-adjusted 43-mouse camera/mroast, Spearman rho < 0 (BH_FDR < 0.05), or Fisher p < 0.05 with reversal > 0.60; Wilcoxon ignores inter-gene correlation and is reported as sensitivity only."
+    },
+    "title_scope_verdict": "FALLBACK_GENERAL_SKELETAL_MUSCLE",
+    "selected_title": "Non-additive extraction chemistry and design-aware multi-lineage transcriptomics define preparation-specific Shaoyao\u2013Gancao signatures across cell models and oral skeletal muscle intervention"
+  },
+  "m4_target_lock_summary": {
+    "n_locked_targets": 2,
+    "locked_human_symbols": [
+      "COL4A2",
+      "COL4A1"
+    ],
+    "locked_human_ensembl_ids": [
+      "ENSG00000134871",
+      "ENSG00000187498"
+    ],
+    "locked_human_entrez_ids": [
+      "1284",
+      "1282"
+    ],
+    "m4_muscle_mr_gate_ready": true,
+    "covariate_sensitivity_note": "GSE31243 CP subjects are significantly younger than TD controls (mean 10.45 vs 14.75 yrs, subject-level Welch t-test p=0.0104); adding age+gender covariates attenuates single-gene COL4A1/COL4A2 from unadjusted FDR 1.64e-04 / 3.83e-04 to age+gender FDR 0.0564 / 0.0669 (t=2.98 / 2.86, nominal p < 0.015), while axis-level ECM_Fibrosis fry remains significant (FDR = 0.00721)."
+  }
+}

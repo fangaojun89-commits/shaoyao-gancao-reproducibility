@@ -1,0 +1,85 @@
+donor	stratum	raw_annotation	annotation_level	n_nuclei	total_umi
+Donor1	Astrocytes	Astrcytes	top_level	617	3713081
+Donor2	Astrocytes	Astrcytes	top_level	1447	7854715
+Donor3	Astrocytes	Astrcytes	top_level	587	6714559
+Donor4	Astrocytes	Astrcytes	top_level	1624	7217807
+Donor5	Astrocytes	Astrcytes	top_level	741	2134716
+Donor6	Astrocytes	Astrcytes	top_level	886	4960278
+Donor7	Astrocytes	Astrcytes	top_level	780	4597763
+Donor1	Endothelial	Endothelial	top_level	76	425738
+Donor2	Endothelial	Endothelial	top_level	44	343596
+Donor3	Endothelial	Endothelial	top_level	17	91068
+Donor4	Endothelial	Endothelial	top_level	131	1036383
+Donor5	Endothelial	Endothelial	top_level	36	199963
+Donor6	Endothelial	Endothelial	top_level	119	737694
+Donor7	Endothelial	Endothelial	top_level	52	363253
+Donor1	Ependymal Cells	Ependymal Cells	top_level	27	160328
+Donor2	Ependymal Cells	Ependymal Cells	top_level	14	91040
+Donor3	Ependymal Cells	Ependymal Cells	top_level	22	212873
+Donor4	Ependymal Cells	Ependymal Cells	top_level	14	68253
+Donor5	Ependymal Cells	Ependymal Cells	top_level	11	40129
+Donor6	Ependymal Cells	Ependymal Cells	top_level	25	133550
+Donor7	Ependymal Cells	Ependymal Cells	top_level	10	78714
+Donor1	Lymphocytes	Lymphocytes	top_level	29	63547
+Donor2	Lymphocytes	Lymphocytes	top_level	14	21828
+Donor3	Lymphocytes	Lymphocytes	top_level	13	33930
+Donor4	Lymphocytes	Lymphocytes	top_level	49	123798
+Donor5	Lymphocytes	Lymphocytes	top_level	15	36929
+Donor6	Lymphocytes	Lymphocytes	top_level	33	71224
+Donor7	Lymphocytes	Lymphocytes	top_level	61	147574
+Donor1	Meninges	Meninges	top_level	37	179079
+Donor2	Meninges	Meninges	top_level	73	306984
+Donor3	Meninges	Meninges	top_level	17	84940
+Donor4	Meninges	Meninges	top_level	275	1849370
+Donor5	Meninges	Meninges	top_level	42	234865
+Donor6	Meninges	Meninges	top_level	581	2902122
+Donor7	Meninges	Meninges	top_level	70	375338
+Donor1	Microglia	Microglia	top_level	1031	3975177
+Donor2	Microglia	Microglia	top_level	1025	2959100
+Donor3	Microglia	Microglia	top_level	1154	5871933
+Donor4	Microglia	Microglia	top_level	2852	8148004
+Donor5	Microglia	Microglia	top_level	1091	2194224
+Donor6	Microglia	Microglia	top_level	1615	5736718
+Donor7	Microglia	Microglia	top_level	1095	3307197
+Donor1	Neurons	Neurons	top_level	583	9930575
+Donor2	Neurons	Neurons	top_level	305	3984119
+Donor3	Neurons	Neurons	top_level	711	6791269
+Donor4	Neurons	Neurons	top_level	774	8439009
+Donor5	Neurons	Neurons	top_level	320	2053371
+Donor6	Neurons	Neurons	top_level	282	3323108
+Donor7	Neurons	Neurons	top_level	178	3307858
+Donor1	Neurons_Motoneurons	Neurons/Motoneurons	subtype	54	350009
+Donor2	Neurons_Motoneurons	Neurons/Motoneurons	subtype	132	231254
+Donor3	Neurons_Motoneurons	Neurons/Motoneurons	subtype	505	984248
+Donor4	Neurons_Motoneurons	Neurons/Motoneurons	subtype	376	589532
+Donor5	Neurons_Motoneurons	Neurons/Motoneurons	subtype	195	330198
+Donor6	Neurons_Motoneurons	Neurons/Motoneurons	subtype	37	151684
+Donor7	Neurons_Motoneurons	Neurons/Motoneurons	subtype	32	116863
+Donor1	OPC	OPC	top_level	312	1912505
+Donor2	OPC	OPC	top_level	361	2123651
+Donor3	OPC	OPC	top_level	296	2700692
+Donor4	OPC	OPC	top_level	700	4572365
+Donor5	OPC	OPC	top_level	210	770997
+Donor6	OPC	OPC	top_level	265	1633575
+Donor7	OPC	OPC	top_level	267	1950152
+Donor1	Oligodendrocytes	Oligodendrocytes	top_level	3571	16036806
+Donor2	Oligodendrocytes	Oligodendrocytes	top_level	4012	19738674
+Donor3	Oligodendrocytes	Oligodendrocytes	top_level	3881	26466975
+Donor4	Oligodendrocytes	Oligodendrocytes	top_level	8546	39705235
+Donor5	Oligodendrocytes	Oligodendrocytes	top_level	2670	9867628
+Donor6	Oligodendrocytes	Oligodendrocytes	top_level	4385	19436527
+Donor7	Oligodendrocytes	Oligodendrocytes	top_level	3842	17912610
+Donor1	Pericytes	Pericytes	top_level	25	102071
+Donor2	Pericytes	Pericytes	top_level	13	48384
+Donor3	Pericytes	Pericytes	top_level	3	18851
+Donor4	Pericytes	Pericytes	top_level	45	242429
+Donor5	Pericytes	Pericytes	top_level	11	74884
+Donor6	Pericytes	Pericytes	top_level	36	178250
+Donor7	Pericytes	Pericytes	top_level	12	75356
+Donor1	Schwann	Schwann	top_level	27	64603
+Donor2	Schwann	Schwann	top_level	16	55315
+Donor3	Schwann	Schwann	top_level	3	9060
+Donor4	Schwann	Schwann	top_level	38	141343
+Donor5	Schwann	Schwann	top_level	8	19825
+Donor6	Schwann	Schwann	top_level	127	399225
+Donor7	Schwann	Schwann	top_level	2	2913

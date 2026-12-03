@@ -1,0 +1,52 @@
+# Unified Reporting Checklists: ConPhyMP, STROBE, and STROBE-MR
+
+**Manuscript Title:** Extraction protocol non-additivity, paired skeletal muscle remodeling, and translational safety boundaries of Shaoyao–Gancao
+
+**Purpose:** This document maps each relevant reporting item from the ConPhyMP botanical characterization guidelines (Heinrich et al., 2022), the STROBE statement for observational survey analyses (CDC NHANES 2011–March 2020), and the STROBE-MR statement for Mendelian randomization and genetic colocalization (`HSD11B2`, `COL4A1`, `COL4A2`) to exact manuscript locations. Items outside this secondary study's scope are explicitly marked "Not applicable" with justification.
+
+---
+
+## Part 1. ConPhyMP Checklist (Botanical Extract Characterization; Heinrich et al., 2022)
+
+| Item | ConPhyMP Reporting Domain | Status | Exact Manuscript Location & Summary |
+|---|---|---|---|
+| C1 | Botanical identity (Latin binomial, authority, plant part) | Reported | Methods / STAR Methods (*Herbal extraction protocols*): *Paeonia lactiflora* Pall. (peony root) and *Glycyrrhiza uralensis* Fisch. ex DC. (licorice root and rhizome). |
+| C2 | Authentication & voucher specimens | Reported | Methods / STAR Methods: Authenticated source vouchers `2-21-0001` (*P. lactiflora*) and `2-21-0002` (*G. uralensis*) from Baek et al. [1]. |
+| C3 | Extract type, solvent, drug-to-extract ratio, temperature, duration, & equipment | Reported | Methods / STAR Methods & Discussion: Full comparison of aqueous reflux (`100 ± 2 °C, 3 h, 1:10 w/v`) vs. 70% ethanol ultrasonication (`two 1-h cycles, 1:4 w/v`), filtration, concentration, and freeze-drying; explicitly attributed to complete protocols rather than solvent polarity alone. |
+| C4 | Extract yield & mass fractions for mixtures | Reported | Methods / STAR Methods: Published dry-extract mass fractions (`0.67/0.51/0.34` water; `0.67/0.50/0.33` ethanol) used for IEM predictions, with unrounded extraction-yield sensitivity verification. |
+| C5 | Chemical profiling method & quantified markers | Reported | Methods / Results & Figure 1 / Table 2: Triplicate HPLC assays of 11 markers (`Figshare 30962618.v4`), primary dimensionless `Gly/Pae` ratio analysis (`4/6` BH `FDR < 0.05`) plus 63 11-analyte contrasts (`32/63` BH `q < 0.05`). |
+| C6 | Analytical unit audit & variance structure | Reported | Methods / STAR Methods & Limitations: Source workbook header (`Content(μg/g)`) vs. paper table (`μg/mL`) vs. calibration back-calculation (`mg/g`) explicitly disclosed; dimensionless ratios used to cancel unit ambiguity; `n = 3` explicitly defined as analytical repeatability of single lots (not batch-to-batch variance). |
+| C7 | Comparison with prior extraction literature | Reported | Introduction & Discussion: Contrasted explicitly with Gan et al. [4] (opposite 1:1 water shift under two 1-h boils), reinforcing measured-ratio reporting. |
+| C8 | Pharmacokinetic relevance of *in vitro* concentrations | Reported | Methods, Results & Discussion: Benchmarked against human oral crossover trial (Sadakane et al. [3]: 5.0 g SKT geometric mean Cmax paeoniflorin `6.30 ng/mL`, albiflorin `2.14 ng/mL`, glycyrrhetic acid `211 ng/mL`, parent glycyrrhizin unmeasured); cross-formulation unit multipliers excluded. |
+| C9 | New physical batch extraction / physically mixed IEM validation | Not applicable (disclosed limitation) | Limitations: Secondary reanalysis only; independent botanical lots and physically mixed single-herb powders identified as required prospective validation. |
+
+---
+
+## Part 2. STROBE Checklist (Cross-Sectional Survey Analysis: CDC NHANES 2011–March 2020)
+
+| Item | STROBE Item | Status | Exact Manuscript Location & Summary |
+|---|---|---|---|
+| S1 | Title & Abstract / Summary | Reported | Title, Abstract / Summary & Table 1: Explicitly identifies secondary cross-sectional survey analysis (`CDC NHANES 2011–March 2020`, *N* = 23,216) segregated from herbal exposure. |
+| S2–S3 | Background & Objectives | Reported | Introduction & Table 1: Quantify baseline population hypokalemia vulnerability among stroke survivors using potassium-depleting diuretics prior to herbal exposure. |
+| S4–S5 | Study design, setting, & survey cycles | Reported | Methods / STAR Methods: Four non-overlapping pre-pandemic US NHANES cycles (`_G`, `_H`, `_I`, `P_`; 9.2 pooled years); `2017–2018 (_J)` excluded to prevent overlap with `P_`; post-pandemic `2021-2023 (_L)` excluded and not used due to weight discontinuity and unavailable `RXQ_RX`. |
+| S6 | Participants & eligibility | Reported | Methods & Results: Adults aged `>=20` years with valid serum potassium (`LBXSKSI`) and stroke history (`MCQ160F`); *N* = 23,216 descriptive, *N* = 23,213 complete-case eGFR across `140` PSU clusters (Kish weighted effective *n* = `11,649.47`). |
+| S7–S8 | Variables, exposures, & outcome definitions | Reported | Methods & Results: Exposures = stroke history (`MCQ160F`) and prescription loop/thiazide potassium-depleting diuretics (`RXQ_RX`); outcomes = hypokalemia (`<3.5 mmol/L`, `<3.8 mmol/L`) and continuous serum potassium (`LBXSKSI`). Exposure explicitly distinguished from herbal intake. |
+| S9 | Bias & confounding control | Reported | Methods: Adjusted for age, sex, race/ethnicity, CKD-EPI 2021 eGFR, RAAS inhibitors, potassium-sparing diuretics, and potassium supplements. |
+| S12 | Statistical methods (complex survey design) | Reported | Methods / Quantification & Statistical Analysis: Scaled examination weights across 9.2 years; survey-weighted PSU-clustered (`140` clusters) logistic and weighted least-squares regressions. |
+| S13–S16 | Main results with precision (95% CIs) | Reported | Results, Table 2 & Figure 5A: Stroke + K-depleting diuretic (`n = 294`) `<3.5 mmol/L` `aOR = 3.56 (95% CI 2.11 to 6.02, P = 2.11e-6)`; `<3.8 mmol/L` `aOR = 2.53 (1.70 to 3.76)`; continuous K `-0.128 mmol/L (-0.194 to -0.062)`. |
+| S19–S21 | Limitations, interpretation, & generalizability | Reported | Discussion & Limitations: Cross-sectional US survey design; does not measure herbal intake and cannot calibrate formulation-specific clinical risk. |
+| S22 | Funding & ethics | Reported | Declarations / Acknowledgments & Experimental model details: Public de-identified CDC survey; IRB exemption stated; funding slot provided. |
+
+---
+
+## Part 3. STROBE-MR Checklist (Human *Cis*-eQTL, *Cis*-MR, and Colocalization: `16q22.1` & `13q34`)
+
+| Item | STROBE-MR Item | Status | Exact Manuscript Location & Summary |
+|---|---|---|---|
+| M1–M3 | Title, Abstract, Background & Objectives | Reported | Title, Abstract / Summary, Introduction & Table 1: Test human *cis*-regulatory genetic proxies for renal `HSD11B2` (`16q22.1`) and skeletal muscle `COL4A1`/`COL4A2` (`13q34`) against electrolyte, blood pressure, and cardiovascular outcomes. |
+| M4 | Study design & data sources | Reported | Methods / STAR Methods & Table 1: Two-sample *cis*-eQTL audit and *cis*-MR/colocalization using `NephQTL2` (*N* = 311/240), `Susztak` kidney (*N* = 356/686), `GTEx v10` kidney (*N* = 106) & skeletal muscle (*N* = 871), `FUSION` muscle (*N* = 288), Million Veteran Program GWAS (`GCST90476307` *N* = 421,503; `GCST90480654` *N* = 603,756; `GCST90476403` *N* = 425,740), and OpenTargets v4 SuSiE fine-mapping. Urinary potassium (`UKB 30520` / `GCST90474443`) was excluded and not used. |
+| M5 | Assumptions & instrument selection | Reported | Methods & Results: Relevance threshold `F > 10` enforced; `HSD11B2` yielded `0` genome-wide significant renal *cis*-eQTL instruments across all four kidney datasets (`NephQTL2` gene `FDR = 0.348 / 0.588`), halting two-sample renal MR rather than forcing weak instruments; `COL4A1` (`F = 229.0` GTEx v10; `178.6` FUSION) and `COL4A2` (`F = 170.2`, `60.0`) satisfied strong-instrument criteria. |
+| M6 | Statistical methods & colocalization | Reported | Methods / Quantification & Statistical Analysis: Inverse-variance weighted (`IVW`) *cis*-MR; single-signal Bayesian colocalization (`coloc::coloc.abf`, `2,483` harmonized SNPs per locus) [27]; multi-signal SuSiE colocalization via OpenTargets v4 [28,29]. |
+| M7 | Sensitivity & multi-cohort replication | Reported | Results, Table 2 & Figure 5C: Skeletal muscle `COL4A1`/`COL4A2` instruments replicated independently across `GTEx v10` and `FUSION`; contrast between null single-signal MVP SBP/serum K colocalization (`PP.H4 = 0.029–0.035`) and multi-signal CAD colocalization (`PP.H4 = 0.882–1.000`, FUSION `0.968`) explicitly reported. |
+| M8 | Interpretation & biological boundaries | Reported | Discussion & Limitations: Germline *cis*-eQTL proxies reflect lifelong systemic regulatory perturbation rather than transient oral herbal dosing; `HSD11B2` instrument absence explained via Mendelian purifying constraint (`OMIM #218030`). |
+| M9 | Software, code, & data sharing | Reported | Data and Code Availability / Key Resources Table: Exact GWAS accession IDs, cohort versions, R/Python versions, and public repository placeholders provided. |

@@ -1,0 +1,73 @@
+{
+  "reference": "Sadakane et al. 2015 (J Pharm Sci 104(11):3952-3959; PMID 26211516) single oral 2.5 g / 5.0 g Shakuyakukanzoto human PK",
+  "n_rows": 108,
+  "jgw03_500ug_mL_C2C12_HepG2": [
+    {
+      "compound": "Albiflorin",
+      "nominal_medium_ng_mL": 74025.11,
+      "nominal_medium_uM": 154.0713,
+      "fold_over_human_cmax_5_0g": 2151.89
+    },
+    {
+      "compound": "Glycyrrhizin",
+      "nominal_medium_ng_mL": 60876.72,
+      "nominal_medium_uM": 73.9756,
+      "fold_over_human_cmax_5_0g": 3689.5
+    },
+    {
+      "compound": "Paeoniflorin",
+      "nominal_medium_ng_mL": 34064.62,
+      "nominal_medium_uM": 70.9,
+      "fold_over_human_cmax_5_0g": 660.17
+    }
+  ],
+  "jge04_100ug_mL_PC12": [
+    {
+      "compound": "Albiflorin",
+      "nominal_medium_ng_mL": 10469.93,
+      "nominal_medium_uM": 21.7915,
+      "fold_over_human_cmax_5_0g": 304.36
+    },
+    {
+      "compound": "Glycyrrhizin",
+      "nominal_medium_ng_mL": 28509.35,
+      "nominal_medium_uM": 34.6437,
+      "fold_over_human_cmax_5_0g": 1727.84
+    },
+    {
+      "compound": "Paeoniflorin",
+      "nominal_medium_ng_mL": 3692.7,
+      "nominal_medium_uM": 7.6858,
+      "fold_over_human_cmax_5_0g": 71.56
+    }
+  ],
+  "jge04_500ug_mL_C2C12_HepG2": [
+    {
+      "compound": "Albiflorin",
+      "nominal_medium_ng_mL": 52349.66,
+      "nominal_medium_uM": 108.9574,
+      "fold_over_human_cmax_5_0g": 1521.79
+    },
+    {
+      "compound": "Glycyrrhizin",
+      "nominal_medium_ng_mL": 142546.74,
+      "nominal_medium_uM": 173.2186,
+      "fold_over_human_cmax_5_0g": 8639.2
+    },
+    {
+      "compound": "Paeoniflorin",
+      "nominal_medium_ng_mL": 18463.5,
+      "nominal_medium_uM": 38.4288,
+      "fold_over_human_cmax_5_0g": 357.82
+    }
+  ],
+  "metabolite_gap": {
+    "compound": "18beta-Glycyrrhetinic acid (colonic metabolite of Glycyrrhizin)",
+    "mw": 470.68,
+    "cmax_2_5g_ng_ml": 81.9,
+    "cmax_5_0g_ng_ml": 172.0,
+    "tmax_h": 9.3,
+    "hsd11b2_ic50_nM_range": "5-50 nM (~2.4-23.5 ng/mL)",
+    "in_vitro_parent_gap_note": "Absent from cell-free extract media lacking gut microbiota beta-glucuronidase; accounts for real-world oral 11beta-HSD2 inhibition."
+  }
+}

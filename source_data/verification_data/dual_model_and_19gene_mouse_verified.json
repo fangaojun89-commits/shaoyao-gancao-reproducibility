@@ -1,0 +1,50 @@
+{
+  "dual_model": {
+    "n_expressed": 15328,
+    "n_voom_paired_fdr05": 479,
+    "n_mouse_diff_fdr05": 452,
+    "n_both_fdr05": 381,
+    "f_stat_spearman_rho": 0.9747,
+    "top_gene": "Cebpb",
+    "top_gene_fdr": 2.2286e-07,
+    "top_gene_21_vs_11": -1.0907,
+    "top_gene_11_vs_12": -0.7213
+  },
+  "mouse_19gene_ecm": {
+    "soleus": {
+      "est": -0.4696,
+      "se": 0.3622,
+      "df": 34,
+      "p": 0.2035,
+      "ci95": [-1.2056, 0.2664],
+      "het_ci95": [-1.145, 0.2058],
+      "lomo_range": [-0.6395, -0.271]
+    },
+    "gastrocnemius": {
+      "est": -0.1318,
+      "se": 0.3025,
+      "df": 34,
+      "p": 0.6657,
+      "ci95": [-0.7465, 0.4829],
+      "het_ci95": [-0.4816, 0.2179],
+      "lomo_range": [-0.2495, -0.0731]
+    },
+    "soleus_minus_gastrocnemius": {
+      "est": -0.3378,
+      "se": 0.534,
+      "df": 34,
+      "p": 0.5313,
+      "ci95": [-1.423, 0.7475],
+      "het_ci95": [-1.1467, 0.4712],
+      "lomo_range": [-0.5664, -0.1544]
+    },
+    "bh_adj_p_3tests": {
+      "soleus": 0.6106,
+      "gastrocnemius": 0.6657,
+      "soleus_minus_gastrocnemius": 0.6657
+    },
+    "ratio_f_2_34": 0.2648,
+    "ratio_p": 0.7689,
+    "opposite_sign_vs_cp_unadj": 16
+  }
+}

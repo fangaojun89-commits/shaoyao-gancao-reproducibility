@@ -1,0 +1,137 @@
+{
+  "dataset": "GSE21497 (Reich et al. 2010; adult human acute SCI paralyzed vastus lateralis muscle)",
+  "platform": "GPL570 (Affymetrix HG-U133 Plus 2.0)",
+  "n_subjects_paired": 10,
+  "n_biopsies": 20,
+  "contrast": "SCI_Day5_vs_SCI_Day2 (paired subject-blocked limma-trend robust + fry)",
+  "n_unique_genes": 20846,
+  "n_deg_fdr05": 128,
+  "axes_fry": [
+    {
+      "axis": "ECM_Fibrosis",
+      "NGenes": 25,
+      "Direction": "Down",
+      "mean_logFC": -0.49747711121624,
+      "PValue": 0.02995246369167,
+      "FDR": 0.0599049273833401,
+      "PValue.Mixed": 0.00227919186221,
+      "FDR.Mixed": 0.00455838372442
+    },
+    {
+      "axis": "Atrophy_Ubiquitin",
+      "NGenes": 18,
+      "Direction": "Down",
+      "mean_logFC": -0.0905665171345847,
+      "PValue": 0.428720006243179,
+      "FDR": 0.428720006243179,
+      "PValue.Mixed": 0.0282334947339636,
+      "FDR.Mixed": 0.0282334947339636
+    },
+    {
+      "axis": "Mito_OXPHOS",
+      "NGenes": 14,
+      "Direction": "Down",
+      "mean_logFC": -0.172376307382096,
+      "PValue": 0.052857195861561,
+      "FDR": 0.0704762611487481,
+      "PValue.Mixed": 0.0003912933312462,
+      "FDR.Mixed": 0.0015651733249849
+    },
+    {
+      "axis": "GR_Targets",
+      "NGenes": 6,
+      "Direction": "Down",
+      "mean_logFC": -0.768930324158075,
+      "PValue": 0.000457279167091,
+      "FDR": 0.0018291166683643,
+      "PValue.Mixed": 0.0222762481744031,
+      "FDR.Mixed": 0.0282334947339636
+    }
+  ],
+  "key_genes": {
+    "COL4A1": {
+      "logFC_Day5_vs_Day2": -1.0259,
+      "t_stat": -5.894,
+      "p_val": 1.26511793207e-05,
+      "bh_fdr": 0.0077566612976608
+    },
+    "COL4A2": {
+      "logFC_Day5_vs_Day2": -0.5355,
+      "t_stat": -2.804,
+      "p_val": 0.0115357870075996,
+      "bh_fdr": 0.296974419336123
+    },
+    "COL1A1": {
+      "logFC_Day5_vs_Day2": 0.0845,
+      "t_stat": 0.166,
+      "p_val": 0.871028964783745,
+      "bh_fdr": 0.984563578870793
+    },
+    "COL3A1": {
+      "logFC_Day5_vs_Day2": -0.6588,
+      "t_stat": -2.337,
+      "p_val": 0.0324215658821513,
+      "bh_fdr": 0.427995192984062
+    },
+    "TRIM63": {
+      "logFC_Day5_vs_Day2": -0.6179,
+      "t_stat": -3.007,
+      "p_val": 0.0079658092638086,
+      "bh_fdr": 0.248958410664699
+    },
+    "FBXO32": {
+      "logFC_Day5_vs_Day2": -0.1632,
+      "t_stat": -1.31,
+      "p_val": 0.206175940169803,
+      "bh_fdr": 0.729608061609866
+    },
+    "FOXO1": {
+      "logFC_Day5_vs_Day2": -0.9448,
+      "t_stat": -2.104,
+      "p_val": 0.0586740100904851,
+      "bh_fdr": 0.524042150509117
+    },
+    "FOXO3": {
+      "logFC_Day5_vs_Day2": -0.6921,
+      "t_stat": -3.103,
+      "p_val": 0.0065527779366504,
+      "bh_fdr": 0.230219362622803
+    },
+    "FKBP5": {
+      "logFC_Day5_vs_Day2": -0.9166,
+      "t_stat": -3.039,
+      "p_val": 0.0100895144482124,
+      "bh_fdr": 0.27966868833048
+    },
+    "TSC22D3": {
+      "logFC_Day5_vs_Day2": -1.1337,
+      "t_stat": -3.787,
+      "p_val": 0.0020338771162319,
+      "bh_fdr": 0.13502612218144
+    },
+    "DDIT4": {
+      "logFC_Day5_vs_Day2": -1.1664,
+      "t_stat": -5.301,
+      "p_val": 4.59637754996e-05,
+      "bh_fdr": 0.0171100154297445
+    },
+    "PPARGC1A": {
+      "logFC_Day5_vs_Day2": -0.969,
+      "t_stat": -5.002,
+      "p_val": 8.59261334851e-05,
+      "bh_fdr": 0.0240771632823466
+    },
+    "COX4I1": {
+      "logFC_Day5_vs_Day2": 0.0405,
+      "t_stat": 0.408,
+      "p_val": 0.687873572870753,
+      "bh_fdr": 0.944405804931017
+    },
+    "NDUFS1": {
+      "logFC_Day5_vs_Day2": -0.2219,
+      "t_stat": -1.458,
+      "p_val": 0.161673415092934,
+      "bh_fdr": 0.691473945635475
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "status": "PASS",
+  "table_s1_s5_summary": {
+    "total_samples": 513,
+    "table_s4_rin_rows": 450,
+    "table_s5_seq_batches": 8
+  },
+  "lineage_counts": {
+    "PC12": 162,
+    "C2C12_unique": 183,
+    "C2C12_gsm": 192,
+    "HepG2": 168
+  },
+  "doses": {
+    "PC12": [
+      4,
+      20,
+      100
+    ],
+    "C2C12": [
+      20,
+      100,
+      500
+    ],
+    "HepG2": [
+      20,
+      100,
+      500
+    ]
+  },
+  "batches": {
+    "PC12": [
+      "A"
+    ],
+    "C2C12": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "HepG2": [
+      "A",
+      "B",
+      "C"
+    ],
+    "HepG2_reruns": [
+      "R1",
+      "R4",
+      "R6"
+    ]
+  },
+  "ic20": {
+    "PC12": {
+      "JGW01": 155.5,
+      "JGW02": 182.8,
+      "JGW03": 264.0,
+      "JGW04": 500.0,
+      "JGW05": 500.0,
+      "JGW06": 363.7,
+      "JGW07": 500.0,
+      "JGW08": 500.0,
+      "JGE01": 207.7,
+      "JGE02": 180.9,
+      "JGE03": 174.3,
+      "JGE04": 158.3,
+      "JGE05": 140.3,
+      "JGE06": 267.2,
+      "JGE07": 228.3,
+      "JGE08": 181.1
+    },
+    "C2C12": {
+      "all_16_preparations": ">500 ug/mL (right-censored)"
+    },
+    "HepG2": {
+      "all_16_preparations": ">500 ug/mL (right-censored)"
+    }
+  },
+  "hepg2_missing_layout9": [
+    "9-2-6",
+    "9-3-2",
+    "9-3-6"
+  ],
+  "tech_plate_pc1_fit_plates": 21,
+  "progeny_pathway_count": 14,
+  "hepg2_jge08_method": "L3-L2",
+  "metadata": {
+    "timestamp_utc": "2026-11-26T13:56:03Z",
+    "total_samples_assembled": 513,
+    "total_geo_union_incl_extra_controls": 522,
+    "lineages": [
+      "PC12",
+      "C2C12",
+      "HepG2"
+    ],
+    "immutable_inputs_untouched": true
+  },
+  "hplc_nonadditivity": {
+    "n_analytes": 11,
+    "jgw_gly_pae_shift_pct": [
+      -39.43,
+      -46.33,
+      -32.04
+    ],
+    "jge_gly_pae_shift_pct": [
+      76.46,
+      23.0,
+      95.56
+    ],
+    "jgw_3_0_pae_mean": 81.9612,
+    "jgw_3_0_pae_sd": 14.2229,
+    "cem_minus_iem_significant_count": 32,
+    "cem_minus_iem_total_tests": 63,
+    "effective_chemical_rank": 9,
+    "identifiable_5d_pc12_cond": 4.627783289336648,
+    "identifiable_4d_c2c12_hepg2_cond": 2.2761261203154244
+  },
+  "plate_l2_audit": {
+    "pc12_v50_neff": 4.632433886604415,
+    "pc12_tech_pc1_oos_welch_t_vs_eth": 6.341498028460668,
+    "pc12_tech_pc1_oos_welch_p_vs_eth": 0.0002314573103894,
+    "pc12_tech_pc1_oos_welch_t": 7.462883882412655,
+    "pc12_tech_pc1_oos_welch_p": 0.0006337411068474,
+    "pc12_l2_mapk_count_pos": 14,
+    "pc12_l2_p53_count_neg": 14,
+    "c2c12_l2_replicated": {
+      "replicated_p53_neg": true,
+      "p53_est": -0.4155710961554104,
+      "p53_t": -9.036212071908468,
+      "p53_p": 1.8632084711153126e-07,
+      "n_neg_of_16": 16
+    },
+    "hepg2_l2_replicated": {
+      "replicated_p53_neg": true,
+      "p53_est": -0.2911801561381722,
+      "p53_t": -4.121097870057498,
+      "p53_p": 0.0009066535271582,
+      "n_neg_of_16": 15
+    },
+    "hepg2_jge08_l1_n": 1,
+    "hepg2_jge08_used_l3_minus_l2": true,
+    "exact_df_did_jge08_vs_jge04_p": 0.0030150596561702,
+    "exact_df_did_1_2_interaction_p": 0.0050952403467389,
+    "rin_ge7_monotonic_pass": {
+      "PC12": true,
+      "C2C12": true,
+      "HepG2": true
+    }
+  },
+  "chem_regression_3to5d": {
+    "covariates_used": [
+      "PR_load_ug_mL",
+      "GR_load_ug_mL",
+      "log_Gly_Pae_mg",
+      "etoh_lipo_frac",
+      "dose_over_IC20(PC12_only)"
+    ],
+    "max_vif": {
+      "PC12_5D": 5.634818239557434,
+      "C2C12_4D": 1.8020262726421854,
+      "HepG2_4D": 1.80182679234096
+    },
+    "top_associations": [
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "PROGENy",
+        "feature_id": "TGFb",
+        "covariate": "GR_load_ug_mL",
+        "beta_std": -0.507557816856933,
+        "t_stat": -26.123630529627665,
+        "p_val": 1.7605141271083423e-55,
+        "bh_q": 2.4647197779516793e-54
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "PROGENy",
+        "feature_id": "Hypoxia",
+        "covariate": "PR_load_ug_mL",
+        "beta_std": 0.6045861217237443,
+        "t_stat": 19.854133479644005,
+        "p_val": 2.0681507838100368e-42,
+        "bh_q": 2.895411097334052e-41
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "PROGENy",
+        "feature_id": "p53",
+        "covariate": "GR_load_ug_mL",
+        "beta_std": 0.45673392560762865,
+        "t_stat": 18.730295797837535,
+        "p_val": 7.632389075789427e-40,
+        "bh_q": 5.342672353052599e-39
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "MarkerGene",
+        "feature_id": "NQO1",
+        "covariate": "GR_load_ug_mL",
+        "beta_std": 1.1378344340307218,
+        "t_stat": 18.726425964264063,
+        "p_val": 7.791459980923737e-40,
+        "bh_q": 2.571181793704833e-38
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "PROGENy",
+        "feature_id": "p53",
+        "covariate": "PR_load_ug_mL",
+        "beta_std": 0.4515660430106436,
+        "t_stat": 18.225386620881295,
+        "p_val": 1.1436766140406996e-38,
+        "bh_q": 8.005736298284898e-38
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "DoRothEA",
+        "feature_id": "NFE2L2",
+        "covariate": "GR_load_ug_mL",
+        "beta_std": 0.28371119060056976,
+        "t_stat": 17.828378898857956,
+        "p_val": 9.823795021381988e-38,
+        "bh_q": 1.1788554025658386e-36
+      },
+      {
+        "lineage": "HepG2",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "PROGENy",
+        "feature_id": "Hypoxia",
+        "covariate": "PR_load_ug_mL",
+        "beta_std": 1.0843561375084394,
+        "t_stat": 17.75593493569351,
+        "p_val": 3.0878517769017034e-37,
+        "bh_q": 4.322992487662385e-36
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "MarkerGene",
+        "feature_id": "TXNRD1",
+        "covariate": "GR_load_ug_mL",
+        "beta_std": 0.2785189976174002,
+        "t_stat": 17.193849884055517,
+        "p_val": 3.178457815974881e-36,
+        "bh_q": 5.244455396358554e-35
+      },
+      {
+        "lineage": "C2C12",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "MarkerGene",
+        "feature_id": "FBXO32",
+        "covariate": "PR_load_ug_mL",
+        "beta_std": 0.29983621539526006,
+        "t_stat": 17.018484955518883,
+        "p_val": 8.378727991549609e-36,
+        "bh_q": 2.764980237211371e-34
+      },
+      {
+        "lineage": "HepG2",
+        "model_spec": "4D_no_IC20",
+        "outcome_type": "MarkerGene",
+        "feature_id": "GCLM",
+        "covariate": "GR_load_ug_mL",
+        "beta_std": 0.5078070880636345,
+        "t_stat": 16.146832488915887,
+        "p_val": 2.030546367766029e-33,
+        "bh_q": 6.903857650404498e-32
+      }
+    ]
+  },
+  "stress_and_controls": {
+    "c2c12_500_p53_t": 41.8667910250773,
+    "c2c12_500_p53_q": 5.50420127419803e-75,
+    "hepg2_jgw03_p53_t": 0.590814484219202,
+    "hepg2_jgw03_p53_q": 0.598624065750452,
+    "hepg2_jgw03_tgfb_t": -2.68218158849554,
+    "hepg2_jgw03_tgfb_q": 0.0394347823581528,
+    "hepg2_jgw03_collagen_q": 0.279071105826904,
+    "c2c12_dex_concordance_top_prep": {
+      "prep": "JGE08_L3_vs_Veh",
+      "r": 0.5321752522763981
+    },
+    "c2c12_resv_concordance_top_prep": {
+      "prep": "JGE07_L3_vs_Veh",
+      "r": 0.6744603763454736
+    },
+    "c2c12_pa_concordance_top_prep": {
+      "prep": "JGE07_L3_vs_Veh",
+      "r": 0.5852853236392793
+    },
+    "adverse_markers_summary": {
+      "CHAC1": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": 0.603278825999396,
+          "bh_q": 3.20159621e-08
+        },
+        "C2C12": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 0.0579792898743868,
+          "bh_q": 0.250916461232526
+        },
+        "HepG2": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 1.33154782738446,
+          "bh_q": 0.0034686264026139
+        }
+      },
+      "TRIB3": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": 0.575499718616948,
+          "bh_q": 1.799668106e-07
+        },
+        "C2C12": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 0.60808122610503,
+          "bh_q": 1.0836487807e-06
+        },
+        "HepG2": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 0.533230169448029,
+          "bh_q": 1.122070619e-06
+        }
+      },
+      "TSC22D3": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": 0.531387245988066,
+          "bh_q": 5.494e-13
+        },
+        "C2C12": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 0.194078359307933,
+          "bh_q": 1.38314704911e-05
+        },
+        "HepG2": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 0.498579610074967,
+          "bh_q": 0.0042788591119663
+        }
+      },
+      "KCNQ2": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": -0.353582309387802,
+          "bh_q": 0.0334542492904927
+        },
+        "HepG2": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": 0.201130653673595,
+          "bh_q": 0.697448492739162
+        }
+      },
+      "KCNQ3": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": -1.14718460882221,
+          "bh_q": 9.27649893e-08
+        },
+        "HepG2": {
+          "contrast": "ALL16_500_vs_Veh",
+          "logFC": -0.0327597543778839,
+          "bh_q": 0.943931226939613
+        }
+      },
+      "KCNQ5": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": -0.405453159324598,
+          "bh_q": 0.0073816818272532
+        }
+      },
+      "KCNA3": {
+        "PC12": {
+          "contrast": "JGE04_L3_vs_Veh",
+          "logFC": -0.992968296003443,
+          "bh_q": 3.7913880146e-06
+        }
+      }
+    }
+  },
+  "blocked_or_caveats": [
+    "JGW06-08 and JGE06-08 were not directly assayed in Figshare 30962618.v4; their chemical covariates use PMC12988177 Table 3 mass-weighted IEM expectations.",
+    "C2C12 and HepG2 IC20 values are right-censored (>500 ug/mL) for all 16 preparations; dose_over_IC20 is omitted in C2C12/HepG2 4D regressions to avoid VIF=23.18 collinearity.",
+    "HepG2 Layout 9 lacks 3 wells (9-2-6, 9-3-2, 9-3-6), leaving JGE08_L1 n=1; all HepG2 JGE08 DiD contrasts use L3-L2.",
+    "Table S4 omits baseline/control RIN for 6 PC12, 18 HepG2 (+4 reruns), and 39 C2C12 controls; monotonic dose checks restrict to within-treated RIN>=7.0.",
+    "C2C12 GSE227494 uses 0.1% DMSO vehicle whereas GSE297726/GSE295069 use 0.02% DMSO; BatchC Vehicle (C1-1-4..6) resides in GSE295069."
+  ]
+}
