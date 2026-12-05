@@ -1,5 +1,8 @@
 # Shaoyao-Gancao Extraction Chemistry, Paired Skeletal Muscle Remodeling, and Translational Safety Boundaries
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788498.svg)](https://doi.org/10.5281/zenodo.24788498)
+
+
 Reproducible R and Python analysis code, derived verification tables, publication figures, and reporting checklists accompanying the manuscript:
 
 > **Extraction protocol non-additivity, paired skeletal muscle remodeling, and translational safety boundaries of Shaoyao–Gancao**  
@@ -42,7 +45,7 @@ This study performed secondary analyses exclusively on publicly available, de-id
 - **Paired mouse skeletal muscle RNA-seq (`n = 43` mice, `86` libraries):** NCBI GEO `GSE227495` (Kim et al., *Phytomedicine* 2024;123:155057)
 - **Pediatric cerebral palsy hamstring microarrays (`n = 20`):** NCBI GEO `GSE31243` (Smith et al., *PLoS One* 2012)
 - **Adult acute spinal cord injury muscle microarrays (`n = 10` paired):** NCBI GEO `GSE21497` (Reich et al., *J Appl Physiol* 2010)
-- **US clinical survey (`N = 23,216`):** CDC NHANES pre-pandemic cycles `_G`, `_H`, `_I`, `P_` (2011–March 2020)
+- **US clinical survey (`N = 23,216`):** CDC NHANES four pre-pandemic survey cycles (2011–2012, 2013–2014, 2015–2016, and 2017–March 2020)
 - **Spontaneous adverse event reports (`n = 1,209` Shakuyakukanzoto records):** US FDA OpenFDA FAERS Public API
 - **Human *cis*-eQTL & GWAS:** NephQTL2, Susztak Kidney eQTL, GTEx v10, FUSION (via OpenTargets Genetics v4), and Million Veteran Program GWAS (`GCST90476307`, `GCST90480654`, `GCST90476403`)
 

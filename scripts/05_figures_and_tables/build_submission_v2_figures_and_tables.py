@@ -18,7 +18,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 
-ROOT = Path(os.environ.get("SHAOYAO_DATA_ROOT", Path(__file__).resolve().parents[1]))
+ROOT = Path(os.environ.get("SHAOYAO_DATA_ROOT", Path(__file__).resolve().parents[2]))
 P1A = ROOT / "phase1a" / "outputs"
 P2 = ROOT / "phase2_probes" / "outputs"
 VER = ROOT / "gate_report" / "manuscript" / "verification_data"
@@ -102,7 +102,7 @@ def build_tables() -> None:
         },
         {
             "Study Component": "US population electrolyte survey (CDC NHANES 2011-March 2020)",
-            "Experimental Units": "23,216 adults descriptive / 23,213 adjusted regression (140 PSU clusters; Kish N_eff=11,649.5)",
+            "Experimental Units": "23,216 adults descriptive / 23,213 adjusted regression (140 PSU clusters; Kish effective n=11,649.5)",
             "Exposure / Sampling Frame": "Clinical stroke history (MCQ160F) & K-depleting diuretics -> serum K (LBXSKSI); non-Kampo baseline",
             "Analytical Question": "What is the baseline hypokalemia vulnerability in stroke survivors taking K-depleting diuretics?",
         },
@@ -331,7 +331,11 @@ def build_fig2() -> None:
     # Panel C: Low-collinearity 4D-5D chemical-load regressions (standardized beta)
     ax = fig.add_subplot(gs[1, 0])
     top_c = chem[chem["model_spec"].isin(["5D_full", "4D_no_IC20"])].nsmallest(8, "p_val").copy()
-    lbls_c = [f"{r['lineage']} {r['feature_id']} ~ {r['covariate'].replace('_ug_mL', '')}" for _, r in top_c.iterrows()]
+    lbls_c = [
+        f"{r['lineage']} {r['feature_id']} ~ "
+        f"{r['covariate'].replace('_ug_mL', '').replace('GR_load', 'licorice load').replace('PR_load', 'peony load')}"
+        for _, r in top_c.iterrows()
+    ]
     betas = top_c["estimate"].to_numpy(dtype=float)
     yc = np.arange(len(lbls_c))
     cols_c = [C_WATER if b < 0 else C_ETOH for b in betas]

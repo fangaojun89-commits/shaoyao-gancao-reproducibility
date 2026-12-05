@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these analysis scripts or derived source-data tables, please cite this repository and the associated article."
 title: "Analysis scripts and verification tables for: Extraction protocol non-additivity, paired skeletal muscle remodeling, and translational safety boundaries of Shaoyao-Gancao"
 type: software
-version: "1.0.0"
-date-released: "2026-12-03"
+version: "1.0.1"
+date-released: "2026-12-05"
 license: MIT
 authors:
   - family-names: "Fan"
@@ -22,11 +22,9 @@ authors:
     affiliation: "Wuhan No.1 Hospital, Wuhan 430300, China"
     orcid: "https://orcid.org/0009-0009-9677-4433"
 keywords:
-  - "Shaoyao-Gancao"
   - "Jakyakgamcho-tang"
   - "Shakuyakukanzoto"
-  - "extraction chemistry"
-  - "skeletal muscle"
+  - "skeletal muscle transcriptomics"
   - "extracellular matrix"
   - "hypokalemia"
-  - "cis-Mendelian randomization"
+  - "genetic colocalization"
