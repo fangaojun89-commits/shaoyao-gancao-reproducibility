@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these analysis scripts or derived source-data tables, please cite this repository and the associated article."
 title: "Analysis scripts and verification tables for: Extraction protocol non-additivity, paired skeletal muscle remodeling, and translational safety boundaries of Shaoyao-Gancao"
 type: software
-version: "1.0.1"
-date-released: "2026-12-05"
+version: "1.0.2"
+date-released: "2026-12-07"
 license: MIT
 authors:
   - family-names: "Fan"

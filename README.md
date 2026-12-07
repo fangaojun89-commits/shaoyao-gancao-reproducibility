@@ -1,6 +1,7 @@
 # Shaoyao-Gancao Extraction Chemistry, Paired Skeletal Muscle Remodeling, and Translational Safety Boundaries
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788498.svg)](https://doi.org/10.5281/zenodo.24788498)
+[![Release](https://img.shields.io/badge/release-v1.0.2-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.0.2)
 
 
 Reproducible R and Python analysis code, derived verification tables, publication figures, and reporting checklists accompanying the manuscript:
@@ -44,10 +45,10 @@ This study performed secondary analyses exclusively on publicly available, de-id
 - **Multi-lineage cell RNA-seq (513 catalogue / 429 extract-exposed libraries):** NCBI GEO `GSE298414`, `GSE289929` (PC12); `GSE297726`, `GSE295069`, `GSE227494` (C2C12); `GSE299063` (HepG2)
 - **Paired mouse skeletal muscle RNA-seq (`n = 43` mice, `86` libraries):** NCBI GEO `GSE227495` (Kim et al., *Phytomedicine* 2024;123:155057)
 - **Pediatric cerebral palsy hamstring microarrays (`n = 20`):** NCBI GEO `GSE31243` (Smith et al., *PLoS One* 2012)
-- **Adult acute spinal cord injury muscle microarrays (`n = 10` paired):** NCBI GEO `GSE21497` (Reich et al., *J Appl Physiol* 2010)
+- **Adult acute spinal cord injury muscle microarrays (`n = 10` paired):** NCBI GEO `GSE21497` (Urso et al., *J Physiol* 2007; Reich et al., *J Appl Physiol* 2010)
 - **US clinical survey (`N = 23,216`):** CDC NHANES four pre-pandemic survey cycles (2011–2012, 2013–2014, 2015–2016, and 2017–March 2020)
 - **Spontaneous adverse event reports (`n = 1,209` Shakuyakukanzoto records):** US FDA OpenFDA FAERS Public API
-- **Human *cis*-eQTL & GWAS:** NephQTL2, Susztak Kidney eQTL, GTEx v10, FUSION (via OpenTargets Genetics v4), and Million Veteran Program GWAS (`GCST90476307`, `GCST90480654`, `GCST90476403`)
+- **Human *cis*-QTL & GWAS:** NephQTL2, Susztak Kidney eQTL, GTEx v10, FUSION (via OpenTargets Genetics v4), and Million Veteran Program GWAS (`GCST90476307`, `GCST90480654`, `GCST90476403`)
 
 ## Reproducing Key Analyses and Figures
 
