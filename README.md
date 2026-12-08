@@ -1,12 +1,12 @@
-# Shaoyao-Gancao Extraction Chemistry, Paired Skeletal Muscle Remodeling, and Translational Safety Boundaries
+# Shaoyao-Gancao Extraction Chemistry, Paired Skeletal Muscle Transcription, and Translational Safety Boundaries
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788498.svg)](https://doi.org/10.5281/zenodo.24788498)
-[![Release](https://img.shields.io/badge/release-v1.0.2-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.0.2)
+[![Release](https://img.shields.io/badge/release-v1.0.3-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.0.3)
 
 
 Reproducible R and Python analysis code, derived verification tables, publication figures, and reporting checklists accompanying the manuscript:
 
-> **Extraction protocol non-additivity, paired skeletal muscle remodeling, and translational safety boundaries of Shaoyao–Gancao**  
+> **Extraction protocol non-additivity, paired skeletal muscle transcription, and translational safety boundaries of Shaoyao–Gancao**  
 > Gaojun Fan, Yan Ma, and Xiaoyun Wang*  
 > *Wuhan No.1 Hospital, Wuhan 430300, China* (`*Correspondence: 527068584@qq.com`)
 
