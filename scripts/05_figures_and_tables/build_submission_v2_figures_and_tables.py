@@ -87,16 +87,30 @@ HALO_BBOX = dict(
 )
 
 
-def add_callout(ax: plt.Axes, x: float, y: float, text: str, ha: str = "left", va: str = "bottom", fontsize: float = 9.0) -> None:
+def add_callout(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    text: str,
+    ha: str = "left",
+    va: str = "bottom",
+    fontsize: float = 9.0,
+    linespacing: float = 1.18,
+    pad: float | None = None,
+) -> None:
+    bbox = dict(CALLOUT_BBOX)
+    if pad is not None:
+        bbox["boxstyle"] = f"round,pad={pad},rounding_size=0.15"
     ax.text(
         x, y, text,
         transform=ax.transAxes,
         ha=ha, va=va,
         fontsize=fontsize,
+        linespacing=linespacing,
         color=C_BLACK,
         multialignment="left",
         zorder=10,
-        bbox=CALLOUT_BBOX,
+        bbox=bbox,
     )
 
 
@@ -346,10 +360,10 @@ def build_fig2() -> None:
     chem = pd.read_csv(P1A / "chem_regression_3to5d.tsv", sep="\t")
     gm1a = json.loads((P1A / "phase1a_gate_metrics.json").read_text(encoding="utf-8"))
 
-    fig = plt.figure(figsize=(8.9, 7.3))
-    gs = gridspec.GridSpec(2, 2, hspace=0.46, wspace=0.46)
+    fig = plt.figure(figsize=(10.2, 7.6))
+    gs = gridspec.GridSpec(2, 2, hspace=0.44, wspace=0.42)
 
-    # Panel A: All 48 preparation-by-cell-line middle-concentration p53 contrasts
+    # Panel A: All 48 preparation-by-cell-line middle-concentration p53 contrasts (offset-summary strip: 0/48 occlusion)
     ax = fig.add_subplot(gs[0, 0])
     lins = ["PC12", "C2C12", "HepG2"]
     cols_lin = [C_WATER, C_TEAL, C_ETOH]
@@ -357,22 +371,23 @@ def build_fig2() -> None:
     ax.axvline(0.0, color=C_SLATE, ls="--", lw=1.0, zorder=1)
     for idx, (lin, col) in enumerate(zip(lins, cols_lin)):
         vals = df48[df48["lineage"] == lin]["p53_mid_minus_endpoint_mean"].to_numpy(dtype=float)
-        jitter = rng.uniform(-0.14, 0.14, size=len(vals))
-        ax.scatter(vals, np.full_like(vals, idx) + jitter, s=30, facecolors="none", edgecolors=col, lw=1.3, alpha=0.9, zorder=3)
+        jitter = rng.uniform(-0.11, 0.11, size=len(vals))
+        ax.scatter(vals, np.full_like(vals, idx - 0.08) + jitter, s=22, facecolors="none", edgecolors=col, lw=1.15, alpha=0.92, zorder=4)
         mv = float(vals.mean())
-        ax.scatter([mv], [idx], s=74, marker="D", facecolors=col, edgecolors="white", lw=0.8, zorder=5)
+        ax.plot([mv, mv], [idx - 0.20, idx + 0.22], color=col, ls=":", lw=0.9, alpha=0.75, zorder=2)
+        ax.scatter([mv], [idx + 0.22], s=38, marker="D", facecolors=col, edgecolors=C_BLACK, lw=0.5, zorder=5)
         n_neg = int((vals < 0).sum())
-        ax.text(0.08, idx, f"mean = −{abs(mv):.3f}\n({n_neg}/{len(vals)} < 0)", va="center", ha="left", fontsize=9.2, color=C_BLACK)
+        ax.text(0.06, idx, f"mean = −{abs(mv):.3f}\n({n_neg}/{len(vals)} < 0)", va="center", ha="left", fontsize=9.4, color=C_BLACK)
     ax.set_yticks([0, 1, 2])
     ax.set_yticklabels(["PC12\n(n=144)", "C2C12\n(n=144)", "HepG2\n(n=141)"])
     ax.invert_yaxis()
-    ax.set_xlim(-1.18, 0.78)
-    ax.set_ylim(2.55, -0.55)
+    ax.set_xlim(-1.16, 0.72)
+    ax.set_ylim(2.58, -0.58)
     ax.set_xlabel("Middle-conc. p53 − endpoint mean (PROGENy)")
     ax.set_title("A  Middle-conc. p53 pattern (47/48 preps)", loc="left", pad=8)
-    h1 = ax.scatter([], [], s=32, facecolors="none", edgecolors=C_BLACK, lw=1.3, label="Preparation")
-    h2 = ax.scatter([], [], s=56, marker="D", facecolors=C_BLACK, label="Lineage mean")
-    ax.legend(handles=[h1, h2], frameon=False, labelcolor=C_BLACK, loc="upper left", fontsize=9.2)
+    h1 = ax.scatter([], [], s=24, facecolors="none", edgecolors=C_BLACK, lw=1.15, label="Preparation")
+    h2 = ax.scatter([], [], s=38, marker="D", facecolors=C_BLACK, edgecolors=C_BLACK, lw=0.5, label="Lineage mean")
+    ax.legend(handles=[h1, h2], frameon=False, labelcolor=C_BLACK, loc="upper left", fontsize=9.4)
 
     # Panel B: 1:2 Ethanol MAPK DiD (JGE08 - JGE04) with nominal 95% CIs & BH q
     ax = fig.add_subplot(gs[0, 1])
@@ -380,13 +395,13 @@ def build_fig2() -> None:
     for idx, (lin, col) in enumerate(zip(lins, cols_lin)):
         r = did[did["lineage"] == lin].iloc[0]
         est, lo, hi, pv, qv = float(r["estimate"]), float(r["ci95_lo"]), float(r["ci95_hi"]), float(r["p_val"]), float(r["bh_q_55"])
-        ax.errorbar([est], [idx], xerr=[[est - lo], [hi - est]], fmt="D", color=col, ecolor=col, elinewidth=1.8, capsize=3.8, ms=6.2, zorder=4)
+        ax.errorbar([est], [idx], xerr=[[est - lo], [hi - est]], fmt="D", color=col, ecolor=col, elinewidth=1.8, capsize=3.8, ms=5.8, zorder=4)
         s_est = f"−{abs(est):.3f}" if est < 0 else f"+{est:.3f}"
         ax.text(
             est, idx - 0.25,
             rf"{s_est} ($\mathit{{p}}$={pv:.3f}, $\mathit{{q}}$={qv:.3f})",
             ha="center", va="bottom",
-            fontsize=9.2,
+            fontsize=9.5,
             color=C_BLACK,
             fontweight="bold" if pv < 0.05 else "normal",
             zorder=6,
@@ -395,7 +410,7 @@ def build_fig2() -> None:
     ax.set_yticks([0, 1, 2])
     ax.set_yticklabels(["PC12\n(4 vs. 100 µg/mL)", "C2C12\n(20 vs. 500 µg/mL)", "HepG2\n(100 vs. 500 µg/mL)"])
     ax.invert_yaxis()
-    ax.set_xlim(-0.88, 0.72)
+    ax.set_xlim(-0.98, 0.72)
     ax.set_ylim(2.45, -0.64)
     ax.set_xlabel("MAPK endpoint DiD (Separate − Co-extract, 95% CI)")
     ax.set_title("B  1:2 ethanol extraction MAPK contrast", loc="left", pad=8)
@@ -418,11 +433,11 @@ def build_fig2() -> None:
         ha = "right" if bv < 0 else "left"
         off = -0.05 if bv < 0 else 0.05
         sb = f"−{abs(bv):.2f}" if bv < 0 else f"+{bv:.2f}"
-        ax.text(bv + off, i, f"{sb} (q={r['bh_q']:.1e})", va="center", ha=ha, fontsize=9.1, color=C_BLACK)
+        ax.text(bv + off, i, f"{sb} (q={r['bh_q']:.1e})", va="center", ha=ha, fontsize=9.5, color=C_BLACK)
     ax.set_yticks(yc)
-    ax.set_yticklabels(lbls_c, fontsize=9.2)
+    ax.set_yticklabels(lbls_c, fontsize=9.5)
     ax.invert_yaxis()
-    ax.set_xlim(-2.55, 2.75)
+    ax.set_xlim(-2.45, 3.05)
     ax.set_xlabel("Standardized slope (4D/5D; max VIF = 1.80)")
     ax.set_title("C  Chemical-load transcriptional associations", loc="left", pad=8)
 
@@ -440,14 +455,14 @@ def build_fig2() -> None:
         off = -0.06 if v < 0 else 0.06
         sv = f"−{abs(v):.2f}" if v < 0 else f"+{v:.2f}"
         lbl = f"{sv} (q={qv:.1e})" if qv < 0.01 else f"{sv} (q={qv:.3f})"
-        ax.text(v + off, i, lbl, va="center", ha=ha, fontsize=9.1, fontweight="bold", color=C_BLACK)
+        ax.text(v + off, i, lbl, va="center", ha=ha, fontsize=9.5, fontweight="bold", color=C_BLACK)
     ax.set_yticks(yd)
-    ax.set_yticklabels(genes_d, fontweight="bold", fontsize=9.4)
+    ax.set_yticklabels(genes_d, fontweight="bold", fontsize=9.6)
     ax.invert_yaxis()
-    ax.set_xlim(-4.85, 4.95)
+    ax.set_xlim(-3.85, 3.45)
     ax.set_xlabel(r"$\log_2$ fold change vs. vehicle (PC12 JGE04, 100 µg/mL)")
     ax.set_title("D  PC12 JGE04 ion-channel & stress shifts", loc="left", pad=8)
-    add_callout(ax, 0.99, 0.98, "Transcriptional shifts\nonly; no functional assay", ha="right", va="top", fontsize=9.1)
+    add_callout(ax, 0.98, 0.97, "Transcriptional\nshifts only;\nno functional assay", ha="right", va="top", fontsize=9.4)
 
     save_fig(fig, "Submission_Fig2_Cell_Design_and_Chemical_Axes")
 
@@ -485,10 +500,11 @@ def build_fig3() -> None:
             fontsize=9.6, fontweight="bold", fontstyle="italic", color=C_BLACK,
             arrowprops=dict(arrowstyle="-", color=C_BLACK, lw=0.9),
         )
+    ax1.set_ylim(-0.08, 1.82)
     ax1.set_xlabel(r"Paired voom model, $\log_{10}(1 + \mathit{F})$")
     ax1.set_ylabel(r"Within-mouse difference model, $\log_{10}(1 + \mathit{F})$")
     ax1.set_title("A  Herb ratio × muscle interaction (n = 43 mice)", loc="left", pad=8)
-    ax1.legend(handles=leg_h, frameon=False, labelcolor=C_BLACK, loc="upper left", fontsize=9.0, handletextpad=0.4)
+    ax1.legend(handles=leg_h, frameon=False, labelcolor=C_BLACK, loc="upper left", fontsize=8.9, handletextpad=0.4)
     add_callout(
         ax1, 0.97, 0.04,
         f"15,328 expressed genes\nF-statistic Spearman ρ = {dm['dual_model']['f_stat_spearman_rho']:.3f}",
@@ -519,7 +535,7 @@ def build_fig3() -> None:
     add_callout(
         ax2, 0.97, 0.04,
         "Paired voom FDR = $2.23\\times 10^{-7}$\n2:1 vs. 1:1 = −1.09 $\\log_2$\n1:1 vs. 1:2 = −0.72 $\\log_2$",
-        ha="right", va="bottom", fontsize=9.0,
+        ha="right", va="bottom", fontsize=9.0, linespacing=1.28, pad=0.35,
     )
 
     save_fig(fig, "Submission_Fig3_Mouse_Paired_Muscle_Interaction")
@@ -629,8 +645,8 @@ def build_fig5() -> None:
     fa_df = pd.read_csv(P2 / "faers_shakuyakukanzoto_supplementary.tsv", sep="\t")
     mr = json.loads((P2 / "probe_mr_coloc.json").read_text(encoding="utf-8"))
 
-    fig = plt.figure(figsize=(8.8, 7.6))
-    gs = gridspec.GridSpec(2, 2, height_ratios=[1.0, 1.18], width_ratios=[1.05, 1.0], hspace=0.48, wspace=0.72)
+    fig = plt.figure(figsize=(9.6, 7.6))
+    gs = gridspec.GridSpec(2, 2, height_ratios=[1.0, 1.15], width_ratios=[1.12, 1.0], hspace=0.46, wspace=0.56)
     ax1 = fig.add_subplot(gs[0, 0])
     ax2 = fig.add_subplot(gs[0, 1])
     ax3 = fig.add_subplot(gs[1, :])
@@ -642,22 +658,24 @@ def build_fig5() -> None:
     k35 = [xt[s]["weighted_hypok_lt35_pct"] for s in strata]
     k38 = [xt[s]["weighted_lowk_lt38_pct"] for s in strata]
     xa = np.arange(len(strata))
-    ax1.bar(xa - 0.19, k35, 0.36, color=C_ETOH, label=r"$\mathrm{K}^+$<3.5")
-    ax1.bar(xa + 0.19, k38, 0.36, color=C_WATER, label=r"$\mathrm{K}^+$<3.8 mmol/L")
+    bw, off = 0.32, 0.21
+    ax1.bar(xa - off, k35, bw, color=C_ETOH, label=r"$\mathrm{K}^+$<3.5")
+    ax1.bar(xa + off, k38, bw, color=C_WATER, label=r"$\mathrm{K}^+$<3.8 mmol/L")
     for i, (v35, v38) in enumerate(zip(k35, k38)):
-        ax1.text(i - 0.19, v35 + 1.1, f"{v35:.1f}%", ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_BLACK)
-        ax1.text(i + 0.19, v38 + 1.1, f"{v38:.1f}%", ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_BLACK)
+        ax1.text(i - off - 0.03, v35 + 1.2, f"{v35:.1f}%", ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_BLACK)
+        ax1.text(i + off + 0.02, v38 + 1.2, f"{v38:.1f}%", ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_BLACK)
     ax1.set_xticks(xa)
-    ax1.set_xticklabels(slbls, fontsize=9.0)
-    ax1.set_ylim(0, 78)
+    ax1.set_xticklabels(slbls, fontsize=9.1)
+    ax1.set_xlim(-0.58, 3.58)
+    ax1.set_ylim(0, 84)
     ax1.set_ylabel("Survey-weighted prevalence (%)")
-    ax1.set_title("A  NHANES baseline risk (N = 23,216)\n[Exposure: stroke & diuretics]", loc="left", fontsize=10.8, pad=7)
-    ax1.legend(frameon=False, labelcolor=C_BLACK, loc="upper left", ncol=2, fontsize=9.0, handlelength=1.1, columnspacing=0.9, bbox_to_anchor=(-0.02, 1.01))
+    ax1.set_title("A  NHANES baseline risk (N = 23,216)\n[Exposure: stroke & diuretics]", loc="left", fontsize=11.0, pad=7)
+    ax1.legend(frameon=False, labelcolor=C_BLACK, loc="upper left", ncol=2, fontsize=9.1, handlelength=1.1, columnspacing=0.9, bbox_to_anchor=(-0.02, 1.02))
     adj = nh["adjusted_regression_highlights"]["stroke_plus_k_depleting_diuretic_vs_ref"]
     add_callout(
-        ax1, 0.02, 0.86,
+        ax1, 0.02, 0.81,
         f"Stroke + diuretic (adj.):\nK < 3.5 aOR = {adj['hypok_lt35_aOR']:.2f} (2.11–6.02)\nMean K = −{abs(adj['serum_k_delta_mmol_l']):.3f} mmol/L\nCKD 38.3% | Age ≥65: 63.0%",
-        ha="left", va="top", fontsize=8.9,
+        ha="left", va="top", fontsize=9.0,
     )
 
     # Panel B: OpenFDA FAERS spontaneous disproportionality
@@ -677,25 +695,25 @@ def build_fig5() -> None:
     ax2.errorbar(rors, yb, xerr=[rors - lo, hi - rors], fmt="o", color=C_ETOH, ecolor=C_BLACK, elinewidth=1.4, capsize=2.8, ms=5.4, zorder=4)
     ax2.set_xscale("log")
     ax2.set_xticks([1, 10, 100, 1000, 10000])
-    ax2.set_xticklabels(["1", "10", "100", "1,000", "10,000"], fontsize=9.0)
+    ax2.set_xticklabels(["1", "10", "100", "1,000", "10,000"], fontsize=9.1)
     lbl_map = {
-        "Hypokalaemia_OR_Pseudoaldosteronism_composite": "K+/Pseudoaldo.",
-        "Blood potassium decreased": "Blood K+ decreased",
+        "Hypokalaemia_OR_Pseudoaldosteronism_composite": r"$\mathrm{K}^+$/Pseudoaldo.",
+        "Blood potassium decreased": r"Blood $\mathrm{K}^+$ decreased",
         "Electrocardiogram QT prolonged": "ECG QT prolonged",
     }
     ax2.set_yticks(yb)
-    ax2.set_yticklabels([f"{lbl_map.get(r['adverse_event'], r['adverse_event'])} (n={int(r['a_drug_ae'])})" for _, r in fsub.iterrows()], fontsize=9.0)
+    ax2.set_yticklabels([f"{lbl_map.get(r['adverse_event'], r['adverse_event'])} (n={int(r['a_drug_ae'])})" for _, r in fsub.iterrows()], fontsize=9.1)
     ax2.invert_yaxis()
     for i, (_, r) in enumerate(fsub.iterrows()):
-        ax2.text(float(r["ror_ci_hi"]) * 1.18, i, f"{r['ror']:.1f}", va="center", fontsize=9.0, fontweight="bold", color=C_BLACK)
+        ax2.text(float(r["ror_ci_hi"]) * 1.18, i, f"{r['ror']:.1f}", va="center", fontsize=9.1, fontweight="bold", color=C_BLACK)
     ax2.set_xlim(0.7, 15000)
     ax2.set_xlabel("Reporting odds ratio (95% CI, log scale)")
-    ax2.set_title("B  OpenFDA FAERS (n = 1,209 reports)\n[Reporting imbalance; not incidence]", loc="left", fontsize=10.8, pad=7)
+    ax2.set_title("B  OpenFDA FAERS (n = 1,209 reports)\n[Reporting imbalance; not incidence]", loc="left", fontsize=11.0, pad=7)
     dc = fa["diuretic_coexposure_within_shakuyakukanzoto"]
     add_callout(
         ax2, 0.99, 0.03,
         f"Concomitant K-depl. diuretic:\n{dc['rate_with_diuretic_pct']:.1f}% vs. {dc['rate_without_diuretic_pct']:.1f}%\nOR = {dc['within_drug_fisher_or']:.2f}, p = {dc['within_drug_fisher_p']:.3f}",
-        ha="right", va="bottom", fontsize=8.9,
+        ha="right", va="bottom", fontsize=9.0,
     )
 
     # Panel C (Full width): Human cis-regulatory architecture reconciled 100% against raw JSON
@@ -742,27 +760,27 @@ def build_fig5() -> None:
     yc = np.arange(len(items_c))
     ax3.barh(yc, [it[1] for it in items_c], color=[it[3] for it in items_c], height=0.60, zorder=3)
     ax3.axvline(10.0, color="#991B1B", ls="--", lw=1.0, zorder=2)
-    ax3.text(13.5, -0.55, "F = 10", color="#991B1B", fontsize=9.0, fontweight="bold", va="bottom", ha="left")
+    ax3.text(13.5, -0.55, "F = 10", color="#991B1B", fontsize=9.2, fontweight="bold", va="bottom", ha="left")
     for i, (_, fv, txt, _) in enumerate(items_c):
         x_t = 15.0 if fv < 10.0 else fv + 7.0
-        ax3.text(x_t, i, txt, va="center", ha="left", fontsize=9.1, fontweight="bold" if fv > 10 else "normal", color=C_BLACK)
+        ax3.text(x_t, i, txt, va="center", ha="left", fontsize=9.2, fontweight="bold" if fv > 10 else "normal", color=C_BLACK)
     ax3.set_yticks(yc)
-    ax3.set_yticklabels([it[0] for it in items_c], fontsize=9.0)
+    ax3.set_yticklabels([it[0] for it in items_c], fontsize=9.2)
     ax3.invert_yaxis()
-    ax3.set_xlim(0, 455)
+    ax3.set_xlim(0, 460)
     ax3.set_ylim(6.65, -0.78)
     ax3.set_xlabel("Cis-QTL instrument F-statistic")
-    ax3.set_title("C  Human cis-regulatory architecture [Exposure: germline proxies]", loc="left", fontsize=10.8, pad=7)
+    ax3.set_title("C  Human cis-regulatory architecture [Exposure: germline proxies]", loc="left", fontsize=11.0, pad=7)
     add_callout(
         ax3, 0.99, 0.97,
         "Single-signal MVP SBP/K:\ncoloc.abf PP.H4 = 0.029–0.035",
-        ha="right", va="top", fontsize=9.0,
+        ha="right", va="top", fontsize=9.1,
     )
     sem_handles = [
         Patch(facecolor=C_ETOH, label="CAD SuSiE PP.H4 ≥ 0.88"),
         Patch(facecolor=C_SLATE, label="MVP SBP/K null (non-CAD)"),
     ]
-    ax3.legend(handles=sem_handles, frameon=False, labelcolor=C_BLACK, loc="lower right", fontsize=9.0, handlelength=1.2)
+    ax3.legend(handles=sem_handles, frameon=False, labelcolor=C_BLACK, loc="lower right", fontsize=9.1, handlelength=1.2)
 
     save_fig(fig, "Submission_Fig5_Translational_Safety_Context")
 
