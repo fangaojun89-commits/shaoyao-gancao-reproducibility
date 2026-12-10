@@ -41,6 +41,7 @@ plt.rcParams.update({
     "mathtext.rm": "Arial",
     "mathtext.it": "Arial:italic",
     "mathtext.bf": "Arial:bold",
+    "mathtext.bfit": "Arial:bold:italic",
     "mathtext.sf": "Arial",
     "mathtext.default": "regular",
     "text.color": "#000000",
@@ -171,12 +172,12 @@ def build_tables() -> None:
         {
             "Study Component": "US population electrolyte survey (CDC NHANES 2011–March 2020)",
             "Experimental Units": "23,216 adults descriptive / 23,213 adjusted regression (140 PSU clusters; Kish effective n = 11,649.5)",
-            "Exposure / Sampling Frame": "Clinical stroke history (MCQ160F) & K-depleting diuretics → serum K (LBXSKSI); non-Kampo baseline",
+            "Exposure / Sampling Frame": "Clinical stroke history & K-depleting diuretics → serum K; non-Kampo baseline",
             "Analytical Question": "What is the baseline hypokalemia vulnerability in stroke survivors taking K-depleting diuretics?",
         },
         {
-            "Study Component": "Spontaneous adverse event reports (OpenFDA FAERS; PMDA JADER audited)",
-            "Experimental Units": "1,209 Shakuyakukanzoto reports among 21,054,159 FAERS records (JADER CAPTCHA-restricted)",
+            "Study Component": "Spontaneous adverse event reports (OpenFDA FAERS)",
+            "Experimental Units": "1,209 Shakuyakukanzoto reports among 21,054,159 FAERS records (1,057 from Japan)",
             "Exposure / Sampling Frame": "Spontaneous post-marketing reports (disproportionality only; no exposed denominator)",
             "Analytical Question": "Are hypokalemia/pseudoaldosteronism signals enriched and amplified with concomitant diuretics?",
         },
@@ -299,7 +300,7 @@ def build_fig1() -> None:
         ax1.scatter([m_v], [y], s=58, facecolors=col, edgecolors=col, lw=1.2, zorder=5)
         off = -0.26 if m_v < p_v else 0.26
         ha = "right" if m_v < p_v else "left"
-        ax1.text(m_v + off, y, f"{m_v:.2f}", va="center", ha=ha, fontsize=9.2, fontweight="bold", color=C_BLACK)
+        ax1.text(m_v + off, y, f"{m_v:.2f}", va="center", ha=ha, fontsize=9.2, color=C_BLACK)
 
     ax1.text(0.05, 6.08, "Water reflux (100 °C, 3 h, 1:10 w/v)", fontsize=9.4, fontweight="bold", color=C_WATER)
     ax1.text(0.05, 2.66, "70% ethanol ultrasound (2 × 1 h, 1:4 w/v)", fontsize=9.4, fontweight="bold", color=C_ETOH)
@@ -327,7 +328,6 @@ def build_fig1() -> None:
             rf"{gf:.2f}× ($\mathit{{q}}$={qv:.3f})",
             va="center", ha="left",
             fontsize=9.0,
-            fontweight="bold" if qv < 0.05 else "normal",
             color=C_BLACK,
             zorder=6,
             bbox=HALO_BBOX,
@@ -342,7 +342,7 @@ def build_fig1() -> None:
     ax2.set_yticklabels(labels)
     ax2.set_xlabel("Geometric fold difference (Co-extract / Pred., 95% CI)")
     ax2.set_title("B  Co-extract deviation relative to prediction", loc="left", pad=8)
-    ax2.text(0.30, 6.08, r"Water reflux (4/6 total ratio tests $\mathit{q}$<0.05)", fontsize=9.2, fontweight="bold", color=C_WATER)
+    ax2.text(0.30, 6.08, r"Water reflux (4/6 total ratio tests $\mathbfit{q}$<0.05)", fontsize=9.2, fontweight="bold", color=C_WATER)
     ax2.text(0.30, 2.66, "70% ethanol ultrasound", fontsize=9.2, fontweight="bold", color=C_ETOH)
     add_callout(
         ax2, 0.02, 0.03,
@@ -403,7 +403,6 @@ def build_fig2() -> None:
             ha="center", va="bottom",
             fontsize=9.5,
             color=C_BLACK,
-            fontweight="bold" if pv < 0.05 else "normal",
             zorder=6,
             bbox=HALO_BBOX,
         )
@@ -455,9 +454,9 @@ def build_fig2() -> None:
         off = -0.06 if v < 0 else 0.06
         sv = f"−{abs(v):.2f}" if v < 0 else f"+{v:.2f}"
         lbl = f"{sv} (q={qv:.1e})" if qv < 0.01 else f"{sv} (q={qv:.3f})"
-        ax.text(v + off, i, lbl, va="center", ha=ha, fontsize=9.5, fontweight="bold", color=C_BLACK)
+        ax.text(v + off, i, lbl, va="center", ha=ha, fontsize=9.5, color=C_BLACK)
     ax.set_yticks(yd)
-    ax.set_yticklabels(genes_d, fontweight="bold", fontsize=9.6)
+    ax.set_yticklabels(genes_d, fontsize=9.6)
     ax.invert_yaxis()
     ax.set_xlim(-3.85, 3.45)
     ax.set_xlabel(r"$\log_2$ fold change vs. vehicle (PC12 JGE04, 100 µg/mL)")
@@ -528,7 +527,7 @@ def build_fig3() -> None:
     ax2.set_ylim(-2.60, 1.35)
     ax2.set_xlabel("Crude-herb ratio (Peony : Licorice; n = 29 mice)")
     ax2.set_ylabel(r"Gastrocnemius − soleus $\mathit{Cebpb}$ ($\log_2$ CPM)")
-    ax2.set_title(r"B  Paired within-mouse $\mathit{Cebpb}$ response", loc="left", pad=8)
+    ax2.set_title(r"B  Paired within-mouse $\mathbfit{Cebpb}$ response", loc="left", pad=8)
     h100 = ax2.scatter([], [], s=46, marker="o", facecolors="none", edgecolors=C_WATER, lw=1.5, label="100 mg/kg/day")
     h400 = ax2.scatter([], [], s=46, marker="^", facecolors="none", edgecolors=C_ETOH, lw=1.5, label="400 mg/kg/day")
     ax2.legend(handles=[h100, h400], frameon=False, labelcolor=C_BLACK, loc="upper left", fontsize=9.2)
@@ -562,7 +561,7 @@ def build_fig4_and_s1() -> None:
         s_est = f"−{abs(est):.2f}" if est < 0 else f"+{est:.2f}"
         s_lo  = f"−{abs(lo):.2f}" if lo < 0 else f"+{lo:.2f}"
         s_hi  = f"−{abs(hi):.2f}" if hi < 0 else f"+{hi:.2f}"
-        ax1.text(est, i - 0.25, f"{s_est} ({s_lo} to {s_hi})", ha="center", va="bottom", fontsize=9.2, color=C_BLACK, fontweight="bold", zorder=6, bbox=HALO_BBOX)
+        ax1.text(est, i - 0.25, f"{s_est} ({s_lo} to {s_hi})", ha="center", va="bottom", fontsize=9.2, color=C_BLACK, zorder=6, bbox=HALO_BBOX)
     ax1.set_yticks([0, 1, 2])
     ax1.set_yticklabels([x[0] for x in m_items])
     ax1.invert_yaxis()
@@ -590,7 +589,7 @@ def build_fig4_and_s1() -> None:
         s_est = f"−{abs(est):.2f}" if est < 0 else f"+{est:.2f}"
         s_lo  = f"−{abs(lo):.2f}" if lo < 0 else f"+{lo:.2f}"
         s_hi  = f"−{abs(hi):.2f}" if hi < 0 else f"+{hi:.2f}"
-        ax2.text(est, i - 0.26, f"{s_est} ({s_lo} to {s_hi})", ha="center", va="bottom", fontsize=9.2, color=C_BLACK, fontweight="bold", zorder=6, bbox=HALO_BBOX)
+        ax2.text(est, i - 0.26, f"{s_est} ({s_lo} to {s_hi})", ha="center", va="bottom", fontsize=9.2, color=C_BLACK, zorder=6, bbox=HALO_BBOX)
     ax2.set_yticks([0, 1, 2, 3])
     ax2.set_yticklabels([x[0] for x in h_items])
     ax2.invert_yaxis()
@@ -621,9 +620,9 @@ def build_fig4_and_s1() -> None:
     fig_s, ax_s = plt.subplots(figsize=(7.6, 6.8))
     im = ax_s.imshow(mat, aspect="auto", cmap="RdBu_r", vmin=-1.5, vmax=1.5)
     ax_s.set_xticks(np.arange(len(col_lbls)))
-    ax_s.set_xticklabels(col_lbls, fontsize=9.2, fontweight="bold", color=C_BLACK)
+    ax_s.set_xticklabels(col_lbls, fontsize=9.2, color=C_BLACK)
     ax_s.set_yticks(np.arange(len(g19_s)))
-    ax_s.set_yticklabels(g19_s["gene_symbol"].tolist(), fontsize=9.2, fontweight="bold", color=C_BLACK)
+    ax_s.set_yticklabels(g19_s["gene_symbol"].tolist(), fontsize=9.2, color=C_BLACK)
     for i in range(mat.shape[0]):
         for j in range(mat.shape[1]):
             v = mat[i, j]
@@ -662,8 +661,8 @@ def build_fig5() -> None:
     ax1.bar(xa - off, k35, bw, color=C_ETOH, label=r"$\mathrm{K}^+$<3.5")
     ax1.bar(xa + off, k38, bw, color=C_WATER, label=r"$\mathrm{K}^+$<3.8 mmol/L")
     for i, (v35, v38) in enumerate(zip(k35, k38)):
-        ax1.text(i - off - 0.03, v35 + 1.2, f"{v35:.1f}%", ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_BLACK)
-        ax1.text(i + off + 0.02, v38 + 1.2, f"{v38:.1f}%", ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_BLACK)
+        ax1.text(i - off - 0.03, v35 + 1.2, f"{v35:.1f}%", ha="center", va="bottom", fontsize=9.0, color=C_BLACK)
+        ax1.text(i + off + 0.02, v38 + 1.2, f"{v38:.1f}%", ha="center", va="bottom", fontsize=9.0, color=C_BLACK)
     ax1.set_xticks(xa)
     ax1.set_xticklabels(slbls, fontsize=9.1)
     ax1.set_xlim(-0.58, 3.58)
@@ -705,7 +704,7 @@ def build_fig5() -> None:
     ax2.set_yticklabels([f"{lbl_map.get(r['adverse_event'], r['adverse_event'])} (n={int(r['a_drug_ae'])})" for _, r in fsub.iterrows()], fontsize=9.1)
     ax2.invert_yaxis()
     for i, (_, r) in enumerate(fsub.iterrows()):
-        ax2.text(float(r["ror_ci_hi"]) * 1.18, i, f"{r['ror']:.1f}", va="center", fontsize=9.1, fontweight="bold", color=C_BLACK)
+        ax2.text(float(r["ror_ci_hi"]) * 1.18, i, f"{r['ror']:.1f}", va="center", fontsize=9.1, color=C_BLACK)
     ax2.set_xlim(0.7, 15000)
     ax2.set_xlabel("Reporting odds ratio (95% CI, log scale)")
     ax2.set_title("B  OpenFDA FAERS (n = 1,209 reports)\n[Reporting imbalance; not incidence]", loc="left", fontsize=11.0, pad=7)
@@ -763,7 +762,7 @@ def build_fig5() -> None:
     ax3.text(13.5, -0.55, "F = 10", color="#991B1B", fontsize=9.2, fontweight="bold", va="bottom", ha="left")
     for i, (_, fv, txt, _) in enumerate(items_c):
         x_t = 15.0 if fv < 10.0 else fv + 7.0
-        ax3.text(x_t, i, txt, va="center", ha="left", fontsize=9.2, fontweight="bold" if fv > 10 else "normal", color=C_BLACK)
+        ax3.text(x_t, i, txt, va="center", ha="left", fontsize=9.2, color=C_BLACK)
     ax3.set_yticks(yc)
     ax3.set_yticklabels([it[0] for it in items_c], fontsize=9.2)
     ax3.invert_yaxis()

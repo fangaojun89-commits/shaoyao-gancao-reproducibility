@@ -1,7 +1,7 @@
 # Shaoyao-Gancao Extraction Chemistry, Paired Skeletal Muscle Transcription, and Translational Safety Boundaries
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788498.svg)](https://doi.org/10.5281/zenodo.24788498)
-[![Release](https://img.shields.io/badge/release-v1.0.4-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.0.4)
+[![Release](https://img.shields.io/badge/release-v1.0.5-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.0.5)
 
 
 Reproducible R and Python analysis code, derived verification tables, publication figures, and reporting checklists accompanying the manuscript:
@@ -22,18 +22,18 @@ Reproducible R and Python analysis code, derived verification tables, publicatio
 ├── scripts/
 │   ├── 01_chemistry_and_cells/              # Triplicate HPLC log(Gly/Pae) non-additivity, 429-library plate audit, 4D-5D chemical-load regressions
 │   ├── 02_mouse_and_human_muscle/           # Dual-model GSE227495 interaction (paired voom & mouse-diff limma-trend) + unified 19-gene ECM score (GSE227495, GSE31243, GSE21497)
-│   ├── 03_translational_safety_and_genetics/# Segregated CDC NHANES (2011-March 2020), OpenFDA FAERS, Sadakane 2015 PK, and cis-eQTL / coloc / SuSiE analyses
-│   ├── 04_spinal_boundary_audit_supplement/ # Methodological boundary audit across 7 public spinal cord datasets (Supplemental Note 1)
+│   ├── 03_translational_safety_and_genetics/# Segregated CDC NHANES (2011-March 2020), OpenFDA FAERS, Sadakane 2015 PK, and cis-QTL / coloc / SuSiE analyses
+│   ├── 04_spinal_boundary_audit_supplement/ # Archival exploratory boundary audit across 7 public spinal cord datasets (repository-only)
 │   └── 05_figures_and_tables/               # Publication Figures 1-5, Figure S1, and Tables 1-2 generator
 ├── source_data/
 │   ├── verification_data/                   # Primary verified quantitative tables & JSON summaries backing Figures 1-5 & S1
 │   ├── phase1a/                             # HPLC 63-test contrasts, plate audit, and chemical-load regression summaries
 │   ├── phase1b/                             # GSE227495 gene-set families, GSE31243 RMA/GCRMA outputs, McKenzie 2008 mapping
-│   ├── phase1c/                             # Spinal cord boundary audit outputs (Supplemental Note 1)
-│   └── phase2_probes/                       # NHANES PSU-clustered regressions, OpenFDA FAERS tables, cis-eQTL/coloc outputs, GSE21497 outputs
+│   ├── phase1c/                             # Archival exploratory spinal cord boundary audit outputs (repository-only)
+│   └── phase2_probes/                       # NHANES PSU-clustered regressions, OpenFDA FAERS tables, cis-QTL/coloc outputs, GSE21497 outputs
 ├── figures_and_tables/                      # Vector PDFs (Figures 1-5 & S1) and Tables 1-2 (TSV/Markdown)
 └── supplement/
-    ├── Supplemental_Note_1.md               # Central spinal cord boundary audit summary
+    ├── Supplemental_Note_1.md               # Archival central spinal cord boundary audit summary (repository-only)
     └── Reporting_Checklists_ConPhyMP_STROBE_STROBE_MR.md
 ```
 
