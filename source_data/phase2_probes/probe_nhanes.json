@@ -1,7 +1,9 @@
 {
   "status": "PASS",
-  "timestamp_utc": "2026-11-26T13:56:10Z",
+  "version": "v1.1.0",
+  "timestamp_utc": "2026-12-16T14:29:12Z",
   "endpoint_or_accession": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/ (2011-March 2020)",
+  "statistical_engine": "R survey::svyglm v4.5 (exact stratified Taylor linearization, strata=SDMVSTRA [68], PSU=SDMVPSU [140], degf=72)",
   "cycles_included": [
     "2011-2012 (_G)",
     "2013-2014 (_H)",
@@ -23,6 +25,7 @@
   "stroke_vs_nonstroke_diuretic_prevalence_pct": {
     "stroke_any_k_depleting_diuretic_pct": 28.56,
     "nonstroke_any_k_depleting_diuretic_pct": 10.22,
+    "diuretic_rao_scott_p": 1.87738384e-22,
     "stroke_loop_diuretic_pct": 12.87,
     "nonstroke_loop_diuretic_pct": 2.29,
     "stroke_thiazide_diuretic_pct": 16.41,
@@ -33,91 +36,370 @@
       "unweighted_n": 19560,
       "weighted_effective_n": 9963.09,
       "weighted_pop_share_pct": 86.999,
-      "weighted_mean_serum_k_mmol_l": 4.0312,
-      "weighted_sd_serum_k_mmol_l": 0.3364,
+      "weighted_mean_serum_k": 4.0312,
+      "weighted_mean_serum_k_se": 0.0096,
+      "weighted_mean_serum_k_ci95_lo": 4.0123,
+      "weighted_mean_serum_k_ci95_hi": 4.0501,
+      "weighted_sd_serum_k": 0.3364,
       "unweighted_hypok_lt35_n": 731,
       "weighted_hypok_lt35_pct": 3.154,
+      "weighted_hypok_lt35_ci95_lo": 2.741,
+      "weighted_hypok_lt35_ci95_hi": 3.566,
       "unweighted_lowk_lt38_n": 4248,
       "weighted_lowk_lt38_pct": 19.772,
+      "weighted_lowk_lt38_ci95_lo": 18.333,
+      "weighted_lowk_lt38_ci95_hi": 21.21,
       "weighted_age65_pct": 15.16,
       "weighted_ckd_egfr60_pct": 3.68,
+      "weighted_diabetes_pct": 8.04,
+      "weighted_hypertension_pct": 24.73,
+      "weighted_raas_pct": 12.47,
       "weighted_ksparing_pct": 0.63,
-      "weighted_raas_pct": 12.47
+      "weighted_ksup_pct": 0.31
     },
     "NoStroke_KDeplDiuretic": {
       "unweighted_n": 2696,
       "weighted_effective_n": 1255.3,
       "weighted_pop_share_pct": 9.906,
-      "weighted_mean_serum_k_mmol_l": 3.9119,
-      "weighted_sd_serum_k_mmol_l": 0.4165,
+      "weighted_mean_serum_k": 3.9119,
+      "weighted_mean_serum_k_se": 0.0149,
+      "weighted_mean_serum_k_ci95_lo": 3.8827,
+      "weighted_mean_serum_k_ci95_hi": 3.9411,
+      "weighted_sd_serum_k": 0.4165,
       "unweighted_hypok_lt35_n": 355,
       "weighted_hypok_lt35_pct": 12.611,
+      "weighted_hypok_lt35_ci95_lo": 10.701,
+      "weighted_hypok_lt35_ci95_hi": 14.521,
       "unweighted_lowk_lt38_n": 988,
       "weighted_lowk_lt38_pct": 36.686,
+      "weighted_lowk_lt38_ci95_lo": 33.542,
+      "weighted_lowk_lt38_ci95_hi": 39.829,
       "weighted_age65_pct": 46.64,
       "weighted_ckd_egfr60_pct": 19.42,
+      "weighted_diabetes_pct": 27.15,
+      "weighted_hypertension_pct": 91.61,
+      "weighted_raas_pct": 69.23,
       "weighted_ksparing_pct": 8.83,
-      "weighted_raas_pct": 69.23
+      "weighted_ksup_pct": 12.1
     },
     "Stroke_NoKDeplDiuretic": {
       "unweighted_n": 666,
       "weighted_effective_n": 311.04,
       "weighted_pop_share_pct": 2.211,
-      "weighted_mean_serum_k_mmol_l": 4.1116,
-      "weighted_sd_serum_k_mmol_l": 0.4139,
+      "weighted_mean_serum_k": 4.1116,
+      "weighted_mean_serum_k_se": 0.0321,
+      "weighted_mean_serum_k_ci95_lo": 4.0487,
+      "weighted_mean_serum_k_ci95_hi": 4.1745,
+      "weighted_sd_serum_k": 0.4139,
       "unweighted_hypok_lt35_n": 38,
       "weighted_hypok_lt35_pct": 4.623,
+      "weighted_hypok_lt35_ci95_lo": 2.594,
+      "weighted_hypok_lt35_ci95_hi": 6.652,
       "unweighted_lowk_lt38_n": 122,
       "weighted_lowk_lt38_pct": 16.133,
+      "weighted_lowk_lt38_ci95_lo": 12.104,
+      "weighted_lowk_lt38_ci95_hi": 20.161,
       "weighted_age65_pct": 55.07,
       "weighted_ckd_egfr60_pct": 20.8,
+      "weighted_diabetes_pct": 26.97,
+      "weighted_hypertension_pct": 66,
+      "weighted_raas_pct": 41.08,
       "weighted_ksparing_pct": 2.37,
-      "weighted_raas_pct": 41.08
+      "weighted_ksup_pct": 1.73
     },
     "Stroke_KDeplDiuretic": {
       "unweighted_n": 294,
       "weighted_effective_n": 161.72,
       "weighted_pop_share_pct": 0.884,
-      "weighted_mean_serum_k_mmol_l": 4.0426,
-      "weighted_sd_serum_k_mmol_l": 0.4527,
+      "weighted_mean_serum_k": 4.0426,
+      "weighted_mean_serum_k_se": 0.0354,
+      "weighted_mean_serum_k_ci95_lo": 3.9733,
+      "weighted_mean_serum_k_ci95_hi": 4.112,
+      "weighted_sd_serum_k": 0.4527,
       "unweighted_hypok_lt35_n": 28,
       "weighted_hypok_lt35_pct": 7.672,
+      "weighted_hypok_lt35_ci95_lo": 4.776,
+      "weighted_hypok_lt35_ci95_hi": 10.568,
       "unweighted_lowk_lt38_n": 79,
       "weighted_lowk_lt38_pct": 26.886,
+      "weighted_lowk_lt38_ci95_lo": 19.613,
+      "weighted_lowk_lt38_ci95_hi": 34.16,
       "weighted_age65_pct": 63.04,
       "weighted_ckd_egfr60_pct": 38.3,
+      "weighted_diabetes_pct": 40.02,
+      "weighted_hypertension_pct": 92.02,
+      "weighted_raas_pct": 64.74,
       "weighted_ksparing_pct": 6.32,
-      "weighted_raas_pct": 64.74
+      "weighted_ksup_pct": 17.54
     }
   },
-  "adjusted_regression_highlights": {
-    "n_complete_case_with_egfr": 23213,
-    "n_psu_clusters": 140,
-    "stroke_plus_k_depleting_diuretic_vs_ref": {
-      "hypok_lt35_aOR": 3.5628,
-      "hypok_lt35_ci95": [
-        2.1075,
-        6.0233
-      ],
-      "hypok_lt35_p": 2.1093027034463263e-06,
-      "lowk_lt38_aOR": 2.5305,
-      "lowk_lt38_ci95": [
-        1.702,
-        3.7621
-      ],
-      "lowk_lt38_p": 4.469033299483272e-06,
-      "serum_k_delta_mmol_l": -0.12801,
-      "serum_k_delta_ci95": [
-        -0.19365,
-        -0.06237
-      ],
-      "serum_k_delta_p": 0.00013222759114877778
+  "adjusted_regression_highlights_primary_no_kmeds": {
+    "n_complete_case": 23172,
+    "design_degf": 72,
+    "covariates": "age, sex, race/ethnicity, CKD-EPI 2021 eGFR, diabetes (DIQ010), hypertension (BPQ020), RASi (ACEi/ARB), survey cycle (excludes reverse-causality covariates is_ksup & is_ksparing)",
+    "hypok_lt35_joint4": {
+      "NoStroke_KDeplDiuretic": {
+        "or_or_beta": 4.61947,
+        "ci95": [
+          3.37077,
+          6.33074
+        ],
+        "p_val": 1.46616616e-13,
+        "se_taylor": 0.157251,
+        "df_resid": 55,
+        "n_obs": 23172
+      },
+      "Stroke_NoKDeplDiuretic": {
+        "or_or_beta": 1.75299,
+        "ci95": [
+          1.02734,
+          2.9912
+        ],
+        "p_val": 0.03985498,
+        "se_taylor": 0.266637,
+        "df_resid": 55,
+        "n_obs": 23172
+      },
+      "Stroke_KDeplDiuretic": {
+        "or_or_beta": 3.02627,
+        "ci95": [
+          1.80355,
+          5.07794
+        ],
+        "p_val": 7.344e-05,
+        "se_taylor": 0.258265,
+        "df_resid": 55,
+        "n_obs": 23172
+      }
     },
-    "k_depleting_diuretic_main_hypok_lt35_aOR": 5.8802,
-    "k_depleting_diuretic_main_hypok_lt35_p": 2.11498225040061e-31
+    "hypok_lt35_stroke_x_diuretic_interaction": {
+      "or_or_beta": 0.37371,
+      "ci95": [
+        0.19324,
+        0.72273
+      ],
+      "p_val": 0.00415842,
+      "se_taylor": 0.329111,
+      "df_resid": 55,
+      "n_obs": 23172
+    },
+    "lowk_lt38_joint4": {
+      "NoStroke_KDeplDiuretic": {
+        "or_or_beta": 3.45623,
+        "ci95": [
+          2.89048,
+          4.13271
+        ],
+        "p_val": 1.20094287e-19,
+        "se_taylor": 0.089198,
+        "df_resid": 55,
+        "n_obs": 23172
+      },
+      "Stroke_NoKDeplDiuretic": {
+        "or_or_beta": 1.16129,
+        "ci95": [
+          0.84636,
+          1.5934
+        ],
+        "p_val": 0.34763819,
+        "se_taylor": 0.157852,
+        "df_resid": 55,
+        "n_obs": 23172
+      },
+      "Stroke_KDeplDiuretic": {
+        "or_or_beta": 2.60196,
+        "ci95": [
+          1.7565,
+          3.85438
+        ],
+        "p_val": 9.58080431e-06,
+        "se_taylor": 0.196075,
+        "df_resid": 55,
+        "n_obs": 23172
+      }
+    },
+    "lowk_lt38_stroke_x_diuretic_interaction": {
+      "or_or_beta": 0.64827,
+      "ci95": [
+        0.38971,
+        1.07839
+      ],
+      "p_val": 0.0934918,
+      "se_taylor": 0.253944,
+      "df_resid": 55,
+      "n_obs": 23172
+    },
+    "serum_k_mmolL_joint4": {
+      "NoStroke_KDeplDiuretic": {
+        "or_or_beta": -0.21355,
+        "ci95": [
+          -0.2389,
+          -0.1882
+        ],
+        "p_val": 2.04377405e-23,
+        "se_taylor": 0.012649,
+        "df_resid": 55,
+        "n_obs": 23172
+      },
+      "Stroke_NoKDeplDiuretic": {
+        "or_or_beta": -0.02438,
+        "ci95": [
+          -0.07784,
+          0.02907
+        ],
+        "p_val": 0.36462764,
+        "se_taylor": 0.026673,
+        "df_resid": 55,
+        "n_obs": 23172
+      },
+      "Stroke_KDeplDiuretic": {
+        "or_or_beta": -0.13373,
+        "ci95": [
+          -0.20088,
+          -0.06658
+        ],
+        "p_val": 0.00019641,
+        "se_taylor": 0.033507,
+        "df_resid": 55,
+        "n_obs": 23172
+      }
+    },
+    "serum_k_mmolL_stroke_x_diuretic_interaction": {
+      "or_or_beta": 0.10421,
+      "ci95": [
+        0.00418,
+        0.20423
+      ],
+      "p_val": 0.04146226,
+      "se_taylor": 0.049912,
+      "df_resid": 55,
+      "n_obs": 23172
+    }
+  },
+  "adjusted_regression_sensitivity_with_kmeds": {
+    "covariates_added": [
+      "is_ksup",
+      "is_ksparing"
+    ],
+    "hypok_lt35_joint4": {
+      "NoStroke_KDeplDiuretic": {
+        "or_or_beta": 4.36079,
+        "ci95": [
+          3.16409,
+          6.01009
+        ],
+        "p_val": 1.3893984e-12,
+        "se_taylor": 0.159934,
+        "df_resid": 53,
+        "n_obs": 23172
+      },
+      "Stroke_NoKDeplDiuretic": {
+        "or_or_beta": 1.75203,
+        "ci95": [
+          1.026,
+          2.9918
+        ],
+        "p_val": 0.04032447,
+        "se_taylor": 0.266784,
+        "df_resid": 53,
+        "n_obs": 23172
+      },
+      "Stroke_KDeplDiuretic": {
+        "or_or_beta": 2.78933,
+        "ci95": [
+          1.60679,
+          4.84219
+        ],
+        "p_val": 0.0004672,
+        "se_taylor": 0.274993,
+        "df_resid": 53,
+        "n_obs": 23172
+      }
+    },
+    "hypok_lt35_stroke_x_diuretic_interaction": {
+      "or_or_beta": 0.36509,
+      "ci95": [
+        0.18747,
+        0.71097
+      ],
+      "p_val": 0.00375142,
+      "se_taylor": 0.332298,
+      "df_resid": 53,
+      "n_obs": 23172
+    },
+    "lowk_lt38_joint4": {
+      "NoStroke_KDeplDiuretic": {
+        "or_or_beta": 3.35851,
+        "ci95": [
+          2.80693,
+          4.01848
+        ],
+        "p_val": 7.58174072e-19,
+        "se_taylor": 0.089446,
+        "df_resid": 53,
+        "n_obs": 23172
+      },
+      "Stroke_NoKDeplDiuretic": {
+        "or_or_beta": 1.15769,
+        "ci95": [
+          0.84236,
+          1.59106
+        ],
+        "p_val": 0.3598726,
+        "se_taylor": 0.158532,
+        "df_resid": 53,
+        "n_obs": 23172
+      },
+      "Stroke_KDeplDiuretic": {
+        "or_or_beta": 2.53689,
+        "ci95": [
+          1.68679,
+          3.81541
+        ],
+        "p_val": 2.902e-05,
+        "se_taylor": 0.20347,
+        "df_resid": 53,
+        "n_obs": 23172
+      }
+    },
+    "serum_k_mmolL_joint4": {
+      "NoStroke_KDeplDiuretic": {
+        "or_or_beta": -0.21509,
+        "ci95": [
+          -0.24097,
+          -0.1892
+        ],
+        "p_val": 1.00075384e-22,
+        "se_taylor": 0.012906,
+        "df_resid": 53,
+        "n_obs": 23172
+      },
+      "Stroke_NoKDeplDiuretic": {
+        "or_or_beta": -0.02467,
+        "ci95": [
+          -0.07796,
+          0.02862
+        ],
+        "p_val": 0.35735373,
+        "se_taylor": 0.026568,
+        "df_resid": 53,
+        "n_obs": 23172
+      },
+      "Stroke_KDeplDiuretic": {
+        "or_or_beta": -0.13289,
+        "ci95": [
+          -0.20008,
+          -0.0657
+        ],
+        "p_val": 0.00021987,
+        "se_taylor": 0.0335,
+        "df_resid": 53,
+        "n_obs": 23172
+      }
+    }
   },
   "gate_decision": "PASS",
-  "clinical_interpretation": "Quantifies real-world US stroke-survivor background vulnerability to hypokalemia and K-depleting diuretic co-exposure prior to any glycyrrhizin/11beta-HSD2 exposure; does not measure Kampo exposure directly.",
+  "clinical_interpretation": "Quantifies real-world US stroke-survivor background vulnerability to hypokalemia and K-depleting diuretic co-exposure prior to any glycyrrhizin/11beta-HSD2 exposure; does not measure Kampo exposure directly. Stroke x K-depleting diuretic interaction is sub-multiplicative (OR=0.374, p=0.0042), reflecting competing K-retaining comorbidity/management (38.3% CKD, 64.7% RASi, 17.5% prescription K supplementation); the primary clinical hazard is 2.8-fold higher diuretic exposure prevalence (28.56% vs 10.22%) combined with aOR=3.03 (95% CI 1.80-5.08) hypokalemia odds.",
   "banned_proxies_excluded": [
     "CHARLS",
     "NHANES 2021-2023 (_L)"

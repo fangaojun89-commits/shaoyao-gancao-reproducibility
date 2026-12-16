@@ -1,6 +1,6 @@
 {
   "status": "BLOCKED",
-  "timestamp_utc": "2026-11-26T13:12:27Z",
+  "timestamp_utc": "2026-12-16T14:25:50Z",
   "endpoint_or_accession": "https://www.info.pmda.go.jp/fukusayoudb/CsvDownload",
   "endpoint_accessible": false,
   "captcha_blocked": true,
@@ -30,7 +30,7 @@
     "evidence_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=windows-31j\"> <meta name=\"robots\" content=\"noindex,nofollow,noarch"
   },
   "supplementary_openfda_faers_file": "phase2_probes/outputs/faers_shakuyakukanzoto_supplementary.tsv",
-  "supplementary_openfda_note": "Separately from blocked PMDA JADER, open-access OpenFDA FAERS contained 1209 reports listing Shakuyakukanzoto (55 hypokalaemia/pseudoaldosteronism composite reports). Reported strictly as a supplementary open-API sensitivity signal; PMDA JADER itself remains BLOCKED.",
+  "supplementary_openfda_note": "Separately from blocked PMDA JADER, READUS-PV compliant OpenFDA FAERS contained 1057 Japan-restricted reports (39 K/pseudoaldosteronism composite; Global 1209 reports, 55 composite) using exact Nor\u00e9n (2013) BCPNN IC025. Reported strictly as a supplementary open-API sensitivity signal; PMDA JADER itself remains BLOCKED.",
   "banned_methods_excluded": [
     "SRS-DML",
     "DML+SHAP"

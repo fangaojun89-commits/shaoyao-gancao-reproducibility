@@ -1,0 +1,25 @@
+{
+  "pca_variance_pct": {
+    "GA_all15328_PC1": 36.275,
+    "GA_all15328_PC2": 8.408,
+    "GA_top500_PC1": 37.322,
+    "GA_clean42_all15328_PC1": 13.938,
+    "SO_all15328_PC1": 33.517,
+    "SO_all15328_PC2": 10.932,
+    "SO_top500_PC1": 36.445,
+    "SO_clean40_all15328_PC1": 17.255,
+    "Pooled86_all15328_PC1": 50.297,
+    "Pooled86_all15328_PC2": 16.922
+  },
+  "clock6_pc1_var_pct": {
+    "GA": 75.1,
+    "SO": 85.01,
+    "cor_ga_so": 0.7881
+  },
+  "g8_vs_g9_resv_on_naive381": {
+    "n_381_sig_Resv_vs_JGT02_fdr05": 305,
+    "n_381_sig_Resv_vs_G8_fdr05": 0,
+    "n_381_nom_Resv_vs_G8_p05": 18,
+    "n_genome_sig_Resv_vs_G8_fdr05": 0
+  }
+}

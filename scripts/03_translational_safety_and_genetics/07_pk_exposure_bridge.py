@@ -1,4 +1,3 @@
-import os
 #!/usr/bin/env python3
 """
 07_pk_exposure_bridge.py
@@ -11,6 +10,8 @@ Outputs:
   - phase2_probes/outputs/pk_exposure_bridge_sadakane2015.json
 """
 from __future__ import annotations
+
+import os
 
 import json
 from pathlib import Path

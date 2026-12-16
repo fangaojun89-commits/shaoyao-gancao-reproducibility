@@ -1,161 +1,125 @@
 {
+  "version": "v1.1.0",
   "source": "OpenFDA FAERS Public API (https://api.fda.gov/drug/event.json)",
-  "query_scope": "Supplementary open pharmacovigilance sensitivity check (strictly distinct from CAPTCHA-blocked PMDA JADER)",
-  "faers_total_reports": 21054159,
-  "shakuyakukanzoto_reports": 1209,
-  "hypokalaemia_composite_reports": 55,
-  "hypokalaemia_composite_pct": 4.55,
-  "diuretic_coexposure_within_shakuyakukanzoto": {
-    "n_with_k_depleting_diuretic": 162,
-    "n_with_diuretic_and_k_event": 13,
-    "rate_with_diuretic_pct": 8.02,
-    "n_without_diuretic": 1047,
-    "n_without_diuretic_and_k_event": 42,
-    "rate_without_diuretic_pct": 4.01,
-    "within_drug_fisher_or": 2.088,
-    "within_drug_fisher_p": 0.03934342003530088
+  "reporting_guideline": "READUS-PV (Fusaroli et al., Drug Saf 2024;47(6):575-584)",
+  "bcpnn_formula": "Nor\u00e9n et al., Stat Methods Med Res 2013;22(1):57-69 Eq.(12)-(13): IC025 = IC - 3.3*(a+0.5)^(-0.5) - 2.0*(a+0.5)^(-1.5)",
+  "faers_total_reports_global": 21054159,
+  "faers_total_reports_japan_jp": 538436,
+  "shakuyakukanzoto_reports_global": 1209,
+  "shakuyakukanzoto_reports_japan_jp": 1057,
+  "hypokalaemia_composite_reports_global": 55,
+  "hypokalaemia_composite_reports_japan_jp": 39,
+  "drug_role_distribution_global": {
+    "Concomitant_2": 1102,
+    "Suspect_1": 104,
+    "Interacting_3": 3
   },
-  "top_reactions": [
+  "drug_role_distribution_japan_jp": {
+    "Concomitant_2": 976,
+    "Suspect_1": 78,
+    "Interacting_3": 3
+  },
+  "diuretic_coexposure_japan_primary": {
+    "n_total": 1057,
+    "n_with_k_depleting_diuretic": 248,
+    "n_with_diuretic_and_k_event": 16,
+    "rate_with_diuretic_pct": 6.45,
+    "n_without_diuretic": 809,
+    "n_without_diuretic_and_k_event": 23,
+    "rate_without_diuretic_pct": 2.84,
+    "within_drug_fisher_or": 2.357,
+    "exact_ci95": [
+      1.142,
+      4.744
+    ],
+    "within_drug_fisher_p": 0.011985773871970515
+  },
+  "diuretic_coexposure_global": {
+    "n_total": 1209,
+    "n_with_k_depleting_diuretic": 285,
+    "n_with_diuretic_and_k_event": 27,
+    "rate_with_diuretic_pct": 9.47,
+    "n_without_diuretic": 924,
+    "n_without_diuretic_and_k_event": 28,
+    "rate_without_diuretic_pct": 3.03,
+    "within_drug_fisher_or": 3.349,
+    "exact_ci95": [
+      1.86,
+      6.005
+    ],
+    "within_drug_fisher_p": 2.5819145495159772e-05
+  },
+  "diuretic_coexposure_japan_suspect_only": {
+    "n_total": 78,
+    "n_with_k_depleting_diuretic": 25,
+    "n_with_diuretic_and_k_event": 6,
+    "rate_with_diuretic_pct": 24.0,
+    "n_without_diuretic": 53,
+    "n_without_diuretic_and_k_event": 13,
+    "rate_without_diuretic_pct": 24.53,
+    "within_drug_fisher_or": 0.972,
+    "exact_ci95": [
+      0.261,
+      3.286
+    ],
+    "within_drug_fisher_p": 1.0
+  },
+  "diuretic_coexposure_global_suspect_only": {
+    "n_total": 104,
+    "n_with_k_depleting_diuretic": 38,
+    "n_with_diuretic_and_k_event": 16,
+    "rate_with_diuretic_pct": 42.11,
+    "n_without_diuretic": 66,
+    "n_without_diuretic_and_k_event": 18,
+    "rate_without_diuretic_pct": 27.27,
+    "within_drug_fisher_or": 1.939,
+    "exact_ci95": [
+      0.765,
+      4.878
+    ],
+    "within_drug_fisher_p": 0.13399437595030447
+  },
+  "top_10_other_suspect_comedications": [
     {
-      "term": "PYREXIA",
-      "count": 61
+      "product": "PREDONINE",
+      "n_reports": 140
     },
     {
-      "term": "INTERSTITIAL LUNG DISEASE",
-      "count": 58
+      "product": "REVLIMID",
+      "n_reports": 121
     },
     {
-      "term": "HEPATIC FUNCTION ABNORMAL",
-      "count": 53
+      "product": "MEPOLIZUMAB",
+      "n_reports": 101
     },
     {
-      "term": "ANAEMIA",
-      "count": 52
+      "product": "LEUPROLIDE ACETATE",
+      "n_reports": 82
     },
     {
-      "term": "DIARRHOEA",
-      "count": 52
+      "product": "PREDNISOLONE.",
+      "n_reports": 77
     },
     {
-      "term": "PNEUMONIA",
-      "count": 52
+      "product": "LYRICA",
+      "n_reports": 72
     },
     {
-      "term": "NAUSEA",
-      "count": 51
+      "product": "LENVIMA",
+      "n_reports": 71
     },
     {
-      "term": "DECREASED APPETITE",
-      "count": 43
+      "product": "ROMIPLOSTIM",
+      "n_reports": 69
     },
     {
-      "term": "MALAISE",
-      "count": 43
+      "product": "DARBEPOETIN ALFA",
+      "n_reports": 68
     },
     {
-      "term": "CARDIAC FAILURE",
-      "count": 42
-    },
-    {
-      "term": "HYPOKALAEMIA",
-      "count": 41
-    },
-    {
-      "term": "PLATELET COUNT DECREASED",
-      "count": 41
+      "product": "LENADEX",
+      "n_reports": 67
     }
   ],
-  "top_comedications": [
-    {
-      "term": "SHAKUYAKUKANZOTO",
-      "count": 953
-    },
-    {
-      "term": "REBAMIPIDE",
-      "count": 142
-    },
-    {
-      "term": "LYRICA",
-      "count": 135
-    },
-    {
-      "term": "SHAKUYAKU-KANZO-TO",
-      "count": 132
-    },
-    {
-      "term": "CALONAL",
-      "count": 130
-    },
-    {
-      "term": "MAGNESIUM OXIDE",
-      "count": 111
-    },
-    {
-      "term": "AMLODIPINE",
-      "count": 109
-    },
-    {
-      "term": "BAYASPIRIN",
-      "count": 96
-    },
-    {
-      "term": "LOXONIN",
-      "count": 87
-    },
-    {
-      "term": "LASIX",
-      "count": 85
-    },
-    {
-      "term": "MAGMITT",
-      "count": 82
-    },
-    {
-      "term": "NEXIUM",
-      "count": 82
-    },
-    {
-      "term": "PREDONINE",
-      "count": 79
-    },
-    {
-      "term": "LANSOPRAZOLE.",
-      "count": 78
-    },
-    {
-      "term": "VONOPRAZAN FUMARATE",
-      "count": 77
-    }
-  ],
-  "top_countries": [
-    {
-      "term": "JP",
-      "count": 1057
-    }
-  ],
-  "sex_distribution": [
-    {
-      "term": 1,
-      "count": 606
-    },
-    {
-      "term": 2,
-      "count": 530
-    }
-  ],
-  "age_groups": [
-    {
-      "term": 6,
-      "count": 197
-    },
-    {
-      "term": 5,
-      "count": 72
-    },
-    {
-      "term": 2,
-      "count": 1
-    }
-  ],
-  "caveat": "Spontaneous reporting systems (FAERS) lack exposed denominators and suffer stimulated/notoriety reporting; ROR/PRR/IC reflect disproportionality signals, not causal incidence. SRS-DML is strictly excluded and not used."
+  "caveat": "Spontaneous reporting systems (FAERS) lack exposed denominators and suffer notoriety/co-medication confounding (91.2% of SKT FAERS reports list SKT as Concomitant). ROR/PRR/IC reflect disproportionality, not causal incidence. SRS-DML is strictly excluded and not used."
 }

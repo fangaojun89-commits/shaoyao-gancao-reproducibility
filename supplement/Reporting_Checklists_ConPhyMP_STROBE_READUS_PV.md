@@ -1,0 +1,64 @@
+# Unified Reporting Checklists: ConPhyMP, STROBE, and READUS-PV
+
+**Manuscript Title:** Extraction non-additivity, preclinical transcriptomic confounding, and clinical electrolyte safety boundaries of Shaoyao–Gancao
+
+**Purpose:** This document maps each applicable reporting item from the ConPhyMP botanical characterization guidelines (Heinrich et al., 2022), the STROBE statement for complex cross-sectional survey analyses (CDC NHANES 2011–March 2020), and the READUS-PV statement for pharmacovigilance disproportionality analyses (Fusaroli et al., 2024; OpenFDA FAERS) to exact manuscript sections, followed by a formal renal *HSD11B2* genetic-instrument abstention note explaining why two-sample renal Mendelian randomization was withheld. Items outside this secondary study's scope are explicitly marked "Not applicable" with justification.
+
+---
+
+## Part 1. ConPhyMP Checklist (Botanical Extract Characterization; Heinrich et al., 2022)
+
+| Item | ConPhyMP Reporting Domain | Status | Exact Manuscript Location & Summary |
+|---|---|---|---|
+| C1 | Botanical identity (Latin binomial, authority, plant part) | Reported | Methods (*Herbal extraction protocols and chromatographic precision audit*): *Paeonia lactiflora* Pall. (peony root) and *Glycyrrhiza uralensis* Fisch. ex DC. (licorice root and rhizome). |
+| C2 | Authentication & voucher specimens | Reported | Methods: Authenticated source vouchers 2-21-0001 (*P. lactiflora*) and 2-21-0002 (*G. uralensis*) from Baek et al. [1]. |
+| C3 | Extract type, solvent, drug-to-extract ratio, temperature, duration, & equipment | Reported | Methods, Table 1 & Discussion: Full comparison of hot-water reflux (100 ± 2 °C, 3 h, 1:10 w/v) vs. 70% ethanol ultrasonication (two 1-h cycles, 1:4 w/v), filtration, concentration, and freeze-drying; explicitly attributed to complete protocols rather than solvent polarity alone. |
+| C4 | Extract yield & mass fractions for mixtures | Reported | Methods: Published dry-extract mass fractions (0.67/0.51/0.34 water; 0.67/0.50/0.33 ethanol) used for IEM predictions, with unrounded extraction-yield sensitivity verification. |
+| C5 | Chemical profiling method & quantified markers | Reported | Methods, Results, Figure 1 & Table 2: Triplicate HPLC assays of 11 markers (Figshare 30962618.v4) [13], primary dimensionless Gly/Pae ratio analysis (4/6 BH FDR < 0.05) plus 63 11-analyte contrasts (32/63 BH *q* < 0.05). |
+| C6 | Analytical unit audit & triplicate precision (CV) | Reported | Methods, Results, Figure 1 & Discussion: Source workbook header (Content(µg/g)) vs. paper table (µg/mL) vs. calibration back-calculation (mg/g; JGW05 glycyrrhizin mean 284.06 ± 8.25, CV = 2.90%) explicitly disclosed; dimensionless ratios cancel unit scaling; single-herb peony paeoniflorin CVs >15% (JGW01 CV = 17.35%, JGE01 CV = 15.51%; 17/84 series >10% CV) explicitly propagated and reported as single-lot analytical repeatability. |
+| C7 | Comparison with prior extraction literature | Reported | Background & Discussion: Contrasted explicitly with Gan et al. [4] (opposite 1:1 water shift under two 1-h boils), reinforcing measured-ratio and precision reporting. |
+| C8 | Pharmacokinetic relevance of *in vitro* concentrations | Reported | Discussion (anchored from Results): Benchmarked against human oral crossover trial (Sadakane et al. [3]: 5.0 g SKT geometric mean C<sub>max</sub> paeoniflorin 6.30 ng/mL [95% CI 5.28–7.51], albiflorin 2.14 ng/mL [1.79–2.56], glycyrrhetic acid 211 ng/mL [169–263], parent glycyrrhizin unmeasured); cross-formulation unit multipliers excluded. |
+| C9 | New physical batch extraction / physically mixed IEM validation | Not applicable (disclosed limitation) | Limitations: Secondary reanalysis only; independent botanical lots and physically mixed single-herb powders identified as required prospective validation. |
+
+---
+
+## Part 2. STROBE Checklist (Complex Cross-Sectional Survey Analysis: CDC NHANES 2011–March 2020)
+
+| Item | STROBE Item | Status | Exact Manuscript Location & Summary |
+|---|---|---|---|
+| S1 | Title & Abstract | Reported | Title, Abstract & Table 1: Explicitly identifies secondary complex-survey analysis (CDC NHANES 2011–March 2020, *N* = 23,216) segregated from herbal exposure. |
+| S2–S3 | Background & Objectives | Reported | Background & Table 1: Quantify four-stratum baseline hypokalemia vulnerability and stroke-by-diuretic interaction prior to herbal exposure. |
+| S4–S5 | Study design, setting, & survey cycles | Reported | Methods: Four non-overlapping pre-pandemic US NHANES cycles (2011–2012, 2013–2014, 2015–2016, 2017–March 2020; 9.2 pooled years); standalone 2017–2018 release omitted to prevent overlap, stopping before post-pandemic cycles lacking prescription medication files. |
+| S6 | Participants & eligibility | Reported | Methods & Results: Adults aged ≥20 years with valid serum potassium (LBXSKSI) and stroke history (MCQ160F); *N* = 23,216 descriptive, *N* = 23,172 complete cases for primary adjusted regression across 68 strata and 140 PSUs (design df = 72; Kish effective *n* = 11,649.5). |
+| S7–S8 | Variables, exposures, & outcome definitions | Reported | Methods & Results: Exposures = clinical stroke history (MCQ160F) and prescription potassium-depleting diuretics (loop/thiazide); outcomes = hypokalemia (<3.5 and <3.8 mmol/L) and continuous serum potassium (LBXSKSI). Explicitly distinguished from herbal intake. |
+| S9 | Bias, confounding, & reverse-causality sensitivity | Reported | Methods, Results & Discussion: Primary models adjust for age, sex, race/ethnicity, CKD-EPI 2021 eGFR, diabetes, hypertension, RAAS inhibitors, and survey cycle while excluding potassium supplements and potassium-sparing diuretics to prevent confounding by indication; sensitivity models add both classes explicitly and document reverse causality for potassium supplementation (aOR = 1.56, *p* = 0.043). |
+| S12 | Statistical methods (complex survey design) | Reported | Methods: Rescaled 9.2-year examination weights analyzed with exact stratified Taylor linearization in R survey::svyglm (v4.5; SDMVSTRA, SDMVPSU, nested PSU specification, domain subsetting) [23]. |
+| S13–S16 | Main results with precision (all 4 strata + interaction) | Reported | Results, Table 2 & Figure 5A: All 4 strata reported transparently; primary K < 3.5 aOR = 4.62 (3.37–6.33) for no stroke + diuretic, 1.75 (1.03–2.99) for stroke without diuretic, and 3.03 (1.80–5.08) for stroke + diuretic; stroke × diuretic interaction OR = 0.374 (0.193–0.723, *p* = 0.0042); continuous serum K -0.134 mmol/L (-0.201 to -0.067). |
+| S19–S21 | Limitations, interpretation, & generalizability | Reported | Discussion & Limitations: Cross-sectional US survey; does not capture herbal intake and cannot calibrate formulation-specific clinical risk. |
+| S22 | Funding & ethics | Reported | Declarations: Public de-identified CDC survey; IRB exemption and no external funding explicitly stated. |
+
+---
+
+## Part 3. READUS-PV Checklist (Disproportionality Analysis in Pharmacovigilance; Fusaroli et al., 2024)
+
+| Item | READUS-PV Reporting Domain | Status | Exact Manuscript Location & Summary |
+|---|---|---|---|
+| R1–R2 | Title, Abstract, & explicit pharmacovigilance scope | Reported | Title, Abstract & Table 1: Clearly identifies OpenFDA FAERS spontaneous disproportionality analysis (*n* = 1,057 Japan; 1,209 global) and explicitly states reporting imbalance does not measure incidence. |
+| R3–R4 | Rationale & specific safety objectives | Reported | Background & Methods: Test mineralocorticoid–electrolyte disproportionality for Shakuyakukanzoto (glycyrrhizin-containing) under geographic background control, drug-role stratification, and concomitant diuretic evaluation. |
+| R5 | Database description & data-cut date | Reported | Methods & Availability of data and materials: US FDA OpenFDA Drug Event Public API (data cut October 28, 2026; *N* = 21,054,159 global reports; *N* = 538,436 Japan reports, occurrence country Japan). Domestic Japanese PMDA JADER archives lack programmatic API access and were not included. |
+| R6 | Case & exposure definition (generic + brand matching) | Reported | Methods & Results: All 1,209 Shakuyakukanzoto reports retrieved in full; concomitant potassium-depleting diuretics matched across active substances, generic names, and brand names (furosemide/Lasix, azosemide/Diart, torasemide/Luprac, trichlormethiazide/Fluitran, indapamide/Natrix, and fixed-dose thiazide combinations; *n* = 248 Japan, 285 global). |
+| R7 | Outcome coding (MedDRA preferred terms & contextual controls) | Reported | Methods, Results & Figure 5B: Pre-specified MedDRA preferred terms (Pseudoaldosteronism, Hypokalaemia, Blood potassium decreased, K/Pseudoaldosteronism composite, Oedema peripheral, Muscular weakness, Rhabdomyolysis, Electrocardiogram QT prolonged, Hypertension) plus two contextual oncology-confounded terms (Interstitial lung disease, Hepatic function abnormal). |
+| R8 | Deduplication & unit of analysis | Reported | Methods & Results: Individual case safety report (safetyreportid) unit of analysis audited: 1,209 unique report IDs (0 version duplicates) and 1,208 unique demographic–date–reaction fingerprints (1 probable duplicate pair; Japan diuretic sensitivity OR = 2.46 vs. 2.36). |
+| R9 | Comparator background selection (confounding by geography) | Reported | Methods, Results & Figure 5B: Primary comparator restricted to Japan reports (occurrence country Japan, *N* = 538,436) because 87.4% of Shakuyakukanzoto reports originated in Japan; global FAERS (*N* = 21,054,159) retained as sensitivity comparator, revealing >13-fold geographic inflation on oncology-linked ILD/hepatic terms. |
+| R10 | Statistical disproportionality estimators & thresholds | Reported | Methods & Table 2: Reporting odds ratios (ROR, Woolf 95% CI), two-sided Fisher's exact tests, and exact Norén et al. (2013) [25] BCPNN shrinkage IC<sub>025</sub> (IC<sub>025</sub> > 0 threshold, cross-verified against exact Gamma posterior quantiles). |
+| R11 | Subgroup & drug-role stratification (ICH E2B) | Reported | Methods, Results & Discussion: Stratified by official ICH E2B drug role (Suspect 8.6% global / 7.4% Japan vs. Concomitant 91.2% / 92.3% vs. Interacting 0.25% / 0.28%); 100% of pseudoaldosteronism reports listed SKT as Suspect; composite K-event rate 24.4% vs. 2.0% in Japan (OR = 16.22, *p* = 4.31 × 10<sup>-13</sup>). |
+| R12 | Concomitant medication & notoriety bias evaluation | Reported | Results & Discussion: Top suspect co-medications audited (bevacizumab, prednisolone, paclitaxel, nivolumab, pembrolizumab), explaining 81%–85% concomitant listing in ILD/hepatic reports; K-depleting diuretic co-exposure odds verified in Japan (OR = 2.36, *p* = 0.012), global (OR = 3.35, *p* = 2.58 × 10<sup>-5</sup>), and Concomitant strata (OR = 3.16, *p* = 0.022). |
+| R13–R14 | Interpretation boundaries, limitations, & code sharing | Reported | Discussion, Limitations & Availability of data and materials: Explicit separation from causal incidence, denominator absence, notoriety bias, and full script/output archival on GitHub (https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility) and Zenodo (concept DOI https://doi.org/10.5281/zenodo.24788498, resolving to the latest release including v1.1.0). |
+
+---
+
+## Part 4. Formal Renal *HSD11B2* Genetic-Instrument Abstention Note (Why Two-Sample MR Was Withheld)
+
+- **Audit Scope**: Renal *cis*-eQTL availability for *HSD11B2* (ENSG00000176387, 16q22.1) was systematically audited across four independent human kidney cohorts: NephQTL2 (Han et al., 2023 [26]; *N* = 311 tubule, gene FDR = 0.348; *N* = 240 glomerulus, FDR = 0.588), Susztak microdissected kidney (Sheng et al., 2021 [27]; *N* = 659: 0 hits across 6,594 tubule and 7,243 glomerular eGenes), Susztak four-cohort kidney meta-analysis (Liu et al., 2022 [28]; *N* = 686: 0 hits across 10,430 meta-eGenes in Table S4 and 3,046 kidney-specific eGenes in Table S5), and GTEx v8/v10 Kidney Cortex (*N* = 73/103: 0 significant renal eQTLs) [29].
+- **Epigenetic & Mendelian Context**: Although Liu et al. [28] identified 8 kidney meQTL CpGs (Table S11) and 37 methylation–expression eQTMs (Table S12) at *HSD11B2*, gnomAD v4 [30] confirms heterozygous loss-of-function tolerance (pLI = 1.24 × 10<sup>-5</sup>, LOEUF = 1.22, missense *Z* = 1.50), matching the autosomal-recessive inheritance of apparent mineralocorticoid excess (OMIM \*614232 / #218030).
+- **Methodological Decision**: Because **0 genome-wide significant renal *cis*-eQTL instruments** exist across all four kidney cohorts—and substituting non-renal tissue eQTLs (e.g., thyroid) or sub-threshold SNPs would violate Mendelian randomization relevance and tissue-specificity assumptions—two-sample renal *HSD11B2* Mendelian randomization was formally withheld rather than forced.

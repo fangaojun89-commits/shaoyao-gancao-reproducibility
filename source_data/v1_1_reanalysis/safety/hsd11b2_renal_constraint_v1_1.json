@@ -1,0 +1,239 @@
+{
+  "version": "v1.1.0",
+  "timestamp_utc": "2026-12-16T14:27:17Z",
+  "gene": {
+    "symbol": "HSD11B2",
+    "ensembl_id": "ENSG00000176387",
+    "omim_gene": "*614232",
+    "omim_phenotype": "#218030 (Apparent Mineralocorticoid Excess, autosomal recessive)"
+  },
+  "hsd11b2_renal_cis_iv_count": 0,
+  "gate_decision": "DOWNGRADE",
+  "gate_code": "NO_STRONG_IV",
+  "resources": {
+    "nephqtl2_han2023": {
+      "ensembl_id": "ENSG00000176387",
+      "gene_symbol": "HSD11B2",
+      "glom_n": 240,
+      "glom_gene_fdr": 0.587501,
+      "glom_is_egene": false,
+      "glom_model_size": 0.09,
+      "tube_n": 311,
+      "tube_gene_fdr": 0.347867,
+      "tube_is_egene": false,
+      "tube_model_size": 0.195,
+      "cis_iv_count": 0,
+      "total_genes_in_sup_data_4": 24475
+    },
+    "susztak_sheng2021": {
+      "n_total_microdissected": 659,
+      "n_tubule": 356,
+      "n_glomerulus": 303,
+      "sheets": {
+        "Table S5": {
+          "data_rows": 303,
+          "hsd11b2_hits": 0
+        },
+        "Table S6": {
+          "data_rows": 6594,
+          "hsd11b2_hits": 0
+        },
+        "Table S7": {
+          "data_rows": 7243,
+          "hsd11b2_hits": 0
+        },
+        "Table S10": {
+          "data_rows": 1613,
+          "hsd11b2_hits": 0
+        },
+        "Table S11": {
+          "data_rows": 713,
+          "hsd11b2_hits": 0
+        }
+      },
+      "total_hsd11b2_eqtl_hits": 0,
+      "cis_iv_count": 0
+    },
+    "susztak_liu2022_true": {
+      "doi": "10.1038/s41588-022-01097-w",
+      "workbook_file": "Liu2022_NatGenet_1097_MOESM4_ESM.xlsx",
+      "meta_eqtl_n": 686,
+      "meta_cohorts": "Sheng 2021 tubule (356) + Ko 2017 cortex (91) + GTEx v8 cortex (73) + NephQTL v1 tubulointerstitium (166)",
+      "table_s4_meta_egenes_total": 10430,
+      "table_s4_hsd11b2_eqtl_hits": 0,
+      "table_s5_kidney_specific_egenes_total": 3046,
+      "table_s5_hsd11b2_eqtl_hits": 0,
+      "cis_iv_count": 0,
+      "epigenetic_nuance": {
+        "meqtl_sample_n": 443,
+        "table_s11_total_rows": 139313,
+        "table_s11_hsd11b2_meqtl_count": 8,
+        "table_s11_hsd11b2_meqtl_with_eqtm_fdr_lt_0_05": 3,
+        "table_s11_hits": [
+          {
+            "cpg": "cg09807841",
+            "cpg_pos_hg19": 67469936,
+            "top_snp": "rs79631436",
+            "meqtl_beta": -0.7577,
+            "meqtl_p": 3.051e-34,
+            "hmm_state": "Enhancer",
+            "eqtm_beta": -0.2842,
+            "eqtm_p": 2.556e-06,
+            "eqtm_global_fdr": 0.00175219108050617
+          },
+          {
+            "cpg": "cg26919100",
+            "cpg_pos_hg19": 67695515,
+            "top_snp": "rs6499143",
+            "meqtl_beta": 0.3104,
+            "meqtl_p": 1.235e-09,
+            "hmm_state": "Promoter",
+            "eqtm_beta": 0.1267,
+            "eqtm_p": 0.01048,
+            "eqtm_global_fdr": 0.353083736397906
+          },
+          {
+            "cpg": "cg10493052",
+            "cpg_pos_hg19": 67320947,
+            "top_snp": "rs1471142",
+            "meqtl_beta": 0.7466,
+            "meqtl_p": 1.596e-09,
+            "hmm_state": "RepressedPlycomb",
+            "eqtm_beta": -0.0993,
+            "eqtm_p": 0.01747,
+            "eqtm_global_fdr": 0.421459561747654
+          },
+          {
+            "cpg": "cg27052629",
+            "cpg_pos_hg19": 67765875,
+            "top_snp": "rs140797503",
+            "meqtl_beta": 0.6448,
+            "meqtl_p": 2.359e-09,
+            "hmm_state": "Transcript",
+            "eqtm_beta": -0.1092,
+            "eqtm_p": 0.007708,
+            "eqtm_global_fdr": 0.315302676864351
+          },
+          {
+            "cpg": "cg23545005",
+            "cpg_pos_hg19": 67286673,
+            "top_snp": "rs8050745",
+            "meqtl_beta": 0.4173,
+            "meqtl_p": 3.7e-08,
+            "hmm_state": "RepressedPlycomb",
+            "eqtm_beta": 0.1039,
+            "eqtm_p": 0.003732,
+            "eqtm_global_fdr": 0.234036988494972
+          },
+          {
+            "cpg": "cg11698099",
+            "cpg_pos_hg19": 67695461,
+            "top_snp": "rs111721260",
+            "meqtl_beta": 0.4229,
+            "meqtl_p": 2.24e-07,
+            "hmm_state": "Promoter",
+            "eqtm_beta": 0.1626,
+            "eqtm_p": 0.000158,
+            "eqtm_global_fdr": 0.0397960663471961
+          },
+          {
+            "cpg": "cg05362168",
+            "cpg_pos_hg19": 67562127,
+            "top_snp": "rs13332075",
+            "meqtl_beta": -0.3547,
+            "meqtl_p": 3.986e-07,
+            "hmm_state": "Enhancer",
+            "eqtm_beta": -0.186,
+            "eqtm_p": 0.000438,
+            "eqtm_global_fdr": 0.0761343412204724
+          },
+          {
+            "cpg": "cg23429481",
+            "cpg_pos_hg19": 67477442,
+            "top_snp": "rs71649607",
+            "meqtl_beta": 0.2074,
+            "meqtl_p": 2.201e-06,
+            "hmm_state": "Enhancer",
+            "eqtm_beta": -0.2893,
+            "eqtm_p": 2.278e-12,
+            "eqtm_global_fdr": 7.21750256691783e-09
+          }
+        ],
+        "table_s12_total_rows": 39545,
+        "table_s12_hsd11b2_eqtm_count_chr16_verified": 37,
+        "table_s12_top_eqtm": {
+          "cpg": "cg20958098",
+          "cpg_pos_hg19": 67472478,
+          "tss_hg19": 67464555,
+          "distance_bp": 7923,
+          "beta": -0.4813,
+          "p_val": 8.882e-22,
+          "global_fdr": 1.03469359137203e-17,
+          "target_type": "Neg.Nearby",
+          "hmm_state": "6_EnhG"
+        },
+        "table_s12_audit_note": "Published Liu et al. 2022 Table S12 exhibits an Ensembl-ID column misalignment across chromosomes; all 37 Gene Symbol == HSD11B2 rows map accurately to chr16 (TSS=67,464,555, hg19)."
+      }
+    },
+    "gtex_v8_v10": {
+      "gtex_v8": {
+        "gencode_id": "ENSG00000176387.6",
+        "kidney_cortex_eqtl_n": 73,
+        "kidney_cortex_rnaseq_n": 85,
+        "kidney_cortex_sig_eqtls": 0,
+        "non_renal_tissues_with_sig_eqtl": [
+          "Thyroid"
+        ]
+      },
+      "gtex_v10": {
+        "gencode_id": "ENSG00000176387.7",
+        "kidney_cortex_eqtl_n": 103,
+        "kidney_cortex_rnaseq_n": 104,
+        "kidney_cortex_sig_eqtls": 0,
+        "non_renal_tissues_with_sig_eqtl": [
+          "Esophagus_Gastroesophageal_Junction",
+          "Nerve_Tibial",
+          "Small_Intestine_Terminal_Ileum",
+          "Thyroid"
+        ]
+      }
+    },
+    "gnomad_v4": {
+      "source": "gnomAD v4 GraphQL API (https://gnomad.broadinstitute.org/api, GRCh38)",
+      "gene_id": "ENSG00000176387",
+      "symbol": "HSD11B2",
+      "canonical_transcript_id": "ENST00000326152",
+      "pLI": 1.241e-05,
+      "LOEUF_oe_lof_upper": 1.2222,
+      "oe_lof": 0.8148,
+      "oe_lof_ci90": [
+        0.5576,
+        1.2222
+      ],
+      "obs_lof": 17,
+      "exp_lof": 20.86,
+      "lof_z": 0.7176,
+      "mis_z": 1.5021,
+      "oe_mis": 0.8516,
+      "oe_mis_ci90": [
+        0.7904,
+        0.9184
+      ],
+      "obs_mis": 480,
+      "exp_mis": 563.61,
+      "oe_syn": 0.9907,
+      "syn_z": 0.0882,
+      "flags": []
+    }
+  },
+  "retired_v1_0_modules": {
+    "13q34_COL4A1_COL4A2_CAD_cisMR_coloc": "Cleanly retired in v1.1.0 (Sub-option 1) to eliminate cross-isoform IVW MR and QTD000281 pseudo-control issues; Module B focuses strictly on the 4-resource renal HSD11B2 genetic-instrument audit and Mendelian/constraint benchmark."
+  },
+  "scientific_interpretation": "Across 4 independent human kidney eQTL resources (NephQTL2 N=311 tubule/240 glom; Sheng 2021 N=659; true Liu 2022 meta-analysis N=686; GTEx v8 N=73 & v10 N=103 kidney cortex), HSD11B2 exhibits 0 significant cis-eQTL instruments (despite 8 kidney meQTL CpGs and 37 methylation-expression eQTMs in Liu 2022 Tables S11-S12). In gnomAD v4, HSD11B2 shows pLI=1.24e-5, LOEUF=1.222, and mis_z=1.502\u2014fully consistent with autosomal recessive inheritance of Apparent Mineralocorticoid Excess (OMIM #218030) where heterozygous LoF carriers are tolerated. Accordingly, absence of common renal cis-eQTLs reflects lack of common transcriptional instruments (tight/epigenetic distal-nephron regulation and bulk-tissue dilution) rather than dominant haploinsufficiency, requiring strict DOWNGRADE (NO_STRONG_IV) of renal HSD11B2 cis-MR without substituting non-renal thyroid eQTLs.",
+  "banned_items_excluded": [
+    "UKB field 30520 urinary potassium GWAS",
+    "GCST90474443",
+    "unconverged MD",
+    "100 ns MD"
+  ]
+}

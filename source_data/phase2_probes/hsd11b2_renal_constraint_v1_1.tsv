@@ -1,0 +1,5 @@
+resource	sample_n	hsd11b2_cis_eqtls	metric
+NephQTL2 (Han 2023)	311 tubule / 240 glom	0	TUBE FDR=0.347867, GLOM FDR=0.587501
+Susztak (Sheng 2021)	659 (356 tubule / 303 glom)	0	0 hits in Tables S5 (303), S6 (6594), S7 (7243), S10-S11
+Susztak Meta (Liu 2022, 10.1038/s41588-022-01097-w)	686 meta / 443 meQTL	0	0 eQTLs in S4 (10430) & S5 (3046); epigenetic: 8 meQTLs (S11), 37 chr16 eQTMs (S12)
+GTEx v8 & v10 Kidney Cortex	v8: 73 (85 RNA-seq); v10: 103 (104 RNA-seq)	0	0 Kidney_Cortex eQTLs; non-renal thyroid proxies rejected

@@ -1,4 +1,4 @@
-# Core R environment used for transcriptomic and genetic colocalization analyses
+# Core R environment used for transcriptomic, complex-survey, and QC confounding analyses
 R >= 4.4.0 (verified on R 4.6.1)
 Bioconductor packages:
   - limma
@@ -6,6 +6,9 @@ Bioconductor packages:
   - decoupleR
   - affy / gcrma (for GSE31243 RMA/GCRMA verification)
 CRAN packages:
-  - coloc
+  - survey (exact stratified Taylor-linearized svyglm for CDC NHANES)
+  - haven (NHANES SAS .XPT import)
+  - dplyr
+  - statmod
   - data.table
   - jsonlite

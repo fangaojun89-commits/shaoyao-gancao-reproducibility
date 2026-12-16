@@ -1,4 +1,3 @@
-import os
 #!/usr/bin/env python3
 r"""
 04_plate_l2_audit.py
@@ -15,6 +14,8 @@ Outputs:
   ./phase1a\outputs\plate_l2_audit_summary.tsv
 """
 from __future__ import annotations
+
+import os
 
 from pathlib import Path
 import numpy as np

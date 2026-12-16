@@ -1,4 +1,3 @@
-import os
 #!/usr/bin/env python3
 r"""
 02_hplc_nonadditivity.py
@@ -14,6 +13,8 @@ Formal 3-replicate HPLC chemical non-additivity analysis from Figshare 30962618.
       3) ./phase1a\data\processed\hplc_3rep_long.tsv
 """
 from __future__ import annotations
+
+import os
 
 from pathlib import Path
 import numpy as np

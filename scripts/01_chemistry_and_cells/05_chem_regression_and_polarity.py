@@ -1,4 +1,3 @@
-import os
 #!/usr/bin/env python3
 r"""
 05_chem_regression_and_polarity.py
@@ -14,6 +13,8 @@ r"""
    - ./phase1a\outputs\phase1a_gate_metrics.json
 """
 from __future__ import annotations
+
+import os
 
 from datetime import datetime, timezone
 import json

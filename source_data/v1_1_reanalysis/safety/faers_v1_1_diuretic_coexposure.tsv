@@ -1,0 +1,11 @@
+stratum	diuretic_definition	n_total	n_with_diuretic	diuretic_prevalence_pct	k_events_with_diuretic	rate_with_diuretic_pct	n_without_diuretic	k_events_without_diuretic	rate_without_diuretic_pct	fisher_or	exact_ci95_lo	exact_ci95_hi	woolf_ci95_lo	woolf_ci95_hi	fisher_p
+Japan_Primary_AllRoles	has_any_k_depl_diuretic	1057	248	23.46	16	6.45	809	23	2.84	2.357	1.142	4.744	1.225	4.536	0.011985773871970515
+Global_AllRoles	has_any_k_depl_diuretic	1209	285	23.57	27	9.47	924	28	3.03	3.349	1.86	6.005	1.939	5.784	2.5819145495159772e-05
+Japan_FingerprintDedup_AllRoles	has_any_k_depl_diuretic	1056	248	23.48	16	6.45	808	22	2.72	2.464	1.187	4.999	1.273	4.769	0.01006079000043588
+Global_FingerprintDedup_AllRoles	has_any_k_depl_diuretic	1208	285	23.59	27	9.47	923	27	2.93	3.473	1.92	6.265	2.001	6.026	2.0027534982835643e-05
+Japan_SKT_Suspect_1	has_any_k_depl_diuretic	78	25	32.05	6	24.0	53	13	24.53	0.972	0.261	3.286	0.32	2.951	1.0
+Global_SKT_Suspect_1	has_any_k_depl_diuretic	104	38	36.54	16	42.11	66	18	27.27	1.939	0.765	4.878	0.836	4.499	0.13399437595030447
+Japan_SKT_Concomitant_2	has_any_k_depl_diuretic	976	221	22.64	9	4.07	755	10	1.32	3.163	1.12	8.773	1.269	7.884	0.021640438413823612
+Global_SKT_Concomitant_2	has_any_k_depl_diuretic	1102	245	22.23	10	4.08	857	10	1.17	3.604	1.327	9.761	1.483	8.763	0.005428620617519115
+Japan_Primary_MonoDiureticOnly	has_mono_k_depl_diuretic	1057	233	22.04	15	6.44	824	24	2.91	2.294	1.097	4.641	1.183	4.448	0.017206951501823838
+Global_MonoDiureticOnly	has_mono_k_depl_diuretic	1209	262	21.67	19	7.25	947	36	3.8	1.979	1.052	3.613	1.115	3.511	0.027796241305909478

@@ -1,4 +1,3 @@
-import os
 #!/usr/bin/env python3
 """
 08_adult_sci_muscle_gse21497.py
@@ -15,6 +14,8 @@ Outputs:
 """
 from __future__ import annotations
 
+import os
+
 import argparse
 import gzip
 import json
@@ -27,7 +28,7 @@ import requests
 BASE_DIR = Path(str(Path(os.environ.get("SHAOYAO_DATA_ROOT", ".")) / "phase2_probes"))
 DATA_DIR = BASE_DIR / "data" / "adult_sci_muscle"
 OUT_DIR = BASE_DIR / "outputs"
-RSCRIPT = r"C:\R\R-4.6.1\bin\x64\Rscript.EXE"
+RSCRIPT = os.environ.get("RSCRIPT_BIN", "Rscript")
 H = {"User-Agent": "Mozilla/5.0"}
 
 AXES = {
