@@ -257,13 +257,13 @@ def build_tables() -> None:
             "Domain": "Cell cultures (429 exposed)",
             "Contrast / Endpoint": "Plate-column p53 dip & batch/CRSE redox axes",
             "Primary Estimate (95% CI)": "p53 mid-dip 47/48; CRSE C2C12 NQO1 +1.18, TGF-β -0.51, NRF2 regulon +0.29; HepG2 OSGIN1 +0.42",
-            "Multiplicity-Adjusted P / FDR": "Prep-clustered CRSE q = 5.5e-10 (NQO1), 5.8e-7 (TGF-β), 1.6e-4 (NRF2); p53 L3 same-col q ≥ 0.21",
-            "Interpretation Boundary": "p53 confounded by fixed columns; NRF2 regulon & redox targets survive same-column L3; NFE2L2 mRNA null",
+            "Multiplicity-Adjusted P / FDR": "Prep-clustered CRSE q = 5.5e-10 (NQO1), 5.8e-7 (TGF-β), 1.6e-4 (NRF2); p53 high-conc. same-col. q ≥ 0.21",
+            "Interpretation Boundary": "p53 confounded by fixed columns; NRF2 regulon & redox targets survive same-column high-conc.; NFE2L2 mRNA null",
         },
         {
             "Domain": "Cell cultures (PC12 1:2 EtOH)",
-            "Contrast / Endpoint": "MAPK endpoint DiD (JGE08 − JGE04) & JGE04 genes",
-            "Primary Estimate (95% CI)": "MAPK DiD -0.440 (-0.631 to -0.250); PC12 KCNQ3 -1.15, KCNA3 -0.99, CHAC1 +0.60",
+            "Contrast / Endpoint": "MAPK endpoint contrast (JGE08 − JGE04) & JGE04 genes",
+            "Primary Estimate (95% CI)": "MAPK contrast -0.440 (-0.631 to -0.250); PC12 KCNQ3 -1.15, KCNA3 -0.99, CHAC1 +0.60",
             "Multiplicity-Adjusted P / FDR": "MAPK nominal P = 0.0030, BH q = 0.134 (55 contrasts); JGE04 genes q ≤ 0.033",
             "Interpretation Boundary": "Candidate readout for counterbalanced repeat; no functional electrophysiology or free-medium PK",
         },
@@ -523,13 +523,13 @@ def build_fig2() -> None:
     ax.set_yticklabels([x[0] for x in rows_c], fontsize=9.8)
     ax.tick_params(axis="x", labelsize=9.8)
     ax.invert_yaxis()
-    ax.set_xlim(-2.65, 3.15)
+    ax.set_xlim(-2.90, 3.15)
     ax.set_ylim(11.6, -0.65)
     ax.set_xlabel("Batch-adj. slope (CRSE by prep; chem VIF ≤ 1.80)", fontsize=10.4)
     ax.set_title("C  Batch-adjusted chemical-load axes", loc="left", pad=8)
     add_callout(
         ax, 0.02, 0.02,
-        "p53: column-confounded (L3 null)\nNFE2L2 mRNA: null (HepG2 q=0.31)\nHepG2 redox targets survive L3",
+        "p53: column-confounded (same-col. null)\nNFE2L2 mRNA: null (HepG2 q=0.31)\nHepG2 redox targets survive same-col.",
         ha="left", va="bottom", fontsize=9.5, linespacing=1.16,
     )
 
@@ -599,7 +599,7 @@ def build_fig3() -> None:
     ax1.set_xticks(range(len(arm_order)))
     ax1.set_xticklabels(arm_lbls, fontsize=9.4)
     ax1.set_xlim(-0.6, 8.6)
-    ax1.set_ylim(-2.65, 1.68)
+    ax1.set_ylim(-3.45, 1.68)
     ax1.set_ylabel(r"GA − SO $\mathit{Cebpb}$ ($\log_2$ CPM)")
     ax1.set_title(r"A  Paired $\mathbfit{Cebpb}$ across all 9 arms (n = 43)", loc="left", pad=8)
     h_pre  = ax1.scatter([], [], s=38, marker="o", facecolors=C_WATER, edgecolors=C_WATER, label="Pre-S4-4")
@@ -607,7 +607,7 @@ def build_fig3() -> None:
     h_out  = ax1.scatter([], [], s=40, marker="D", facecolors="white", edgecolors=C_BLACK, lw=1.3, label="QC outlier")
     ax1.legend(handles=[h_pre, h_post, h_out], frameon=False, labelcolor=C_BLACK, loc="upper left", fontsize=9.3, handletextpad=0.25, borderaxespad=0.2)
     add_callout(
-        ax1, 0.98, 0.03,
+        ax1, 0.98, 0.02,
         "G8 (1:2, 400) vs. G9 (Resv):\n381-gene r = 0.949 (380/381 sign)\n0/15,328 DEGs (Cebpb p = 0.996)",
         ha="right", va="bottom", fontsize=9.4, linespacing=1.18,
     )
@@ -661,7 +661,7 @@ def build_fig3() -> None:
     ax3.plot([18, 43], [rn7[post_m].mean(), rn7[post_m].mean()], color=C_ETOH, lw=2.0, zorder=3)
 
     ax3.set_xlim(0, 44.5)
-    ax3.set_ylim(-2.9, 11.45)
+    ax3.set_ylim(-4.6, 11.45)
     ax3.set_xlabel("Sequential mouse order (G1-1 = 1 to G9-5 = 43)")
     ax3.set_ylabel(r"Soleus expression ($\log_2$ CPM)")
     ax3.set_title("C  Soleus-only S4-4 technical batch step", loc="left", pad=8)
@@ -744,7 +744,7 @@ def build_fig4_and_s1() -> None:
     ax1.set_yticklabels([x[0] for x in m_items], fontsize=9.6)
     ax1.tick_params(axis="x", labelsize=9.6)
     ax1.invert_yaxis()
-    ax1.set_xlim(-1.75, 1.45)
+    ax1.set_xlim(-2.05, 1.45)
     ax1.set_ylim(7.35, -0.78)
     ax1.set_xlabel(r"Mean 19-gene $\log_2$ difference (95% CI)", fontsize=10.4)
     ax1.set_title("A  Mouse soleus ECM sensitivity (GSE227495)", loc="left", pad=8)
@@ -840,8 +840,8 @@ def build_fig5() -> None:
     ax1.bar(xa - off, k35, bw, color=C_ETOH, label=r"$\mathrm{K}^+$<3.5")
     ax1.bar(xa + off, k38, bw, color=C_WATER, label=r"$\mathrm{K}^+$<3.8 mmol/L")
     for i, (v35, v38) in enumerate(zip(k35, k38)):
-        ax1.text(i - off - 0.04, v35 + 1.4, f"{v35:.1f}%", ha="center", va="bottom", fontsize=9.8, color=C_BLACK)
-        ax1.text(i + off + 0.04, v38 + 1.4, f"{v38:.1f}%", ha="center", va="bottom", fontsize=9.8, color=C_BLACK)
+        ax1.text(i - off - 0.07, v35 + 1.1, f"{v35:.1f}%", ha="center", va="bottom", fontsize=9.8, color=C_BLACK)
+        ax1.text(i + off, v38 + 2.2, f"{v38:.1f}%", ha="center", va="bottom", fontsize=9.8, color=C_BLACK)
     ax1.set_xticks(xa)
     ax1.set_xticklabels(slbls, fontsize=9.8)
     ax1.tick_params(axis="y", labelsize=9.8)
@@ -880,7 +880,8 @@ def build_fig5() -> None:
     yb = np.arange(len(fsub))
     ax2.axvline(1.0, color=C_SLATE, ls="--", lw=0.9, zorder=1)
     for i, (_, r) in enumerate(fsub.iterrows()):
-        ror, lo, hi, ic025 = float(r["ror"]), float(r["ror_ci95_lo"]), float(r["ror_ci95_hi"]), float(r["ic025"])
+        ror = (int(r["a_drug_ae"]) * int(r["d_other_other"])) / (int(r["b_drug_other"]) * int(r["c_other_ae"]))
+        lo, hi, ic025 = float(r["ror_ci95_lo"]), float(r["ror_ci95_hi"]), float(r["ic025"])
         col = C_ETOH if ic025 > 0 else C_SLATE
         ax2.errorbar([ror], [i], xerr=[[ror - lo], [hi - ror]], fmt="o", color=col, ecolor=col, elinewidth=1.6, capsize=3.0, ms=5.6, zorder=4)
         s_ic = f"+{ic025:.2f}" if ic025 > 0 else f"−{abs(ic025):.2f}"

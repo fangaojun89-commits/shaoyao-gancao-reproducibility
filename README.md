@@ -1,14 +1,14 @@
 # Shaoyao-Gancao Extraction Non-Additivity, Preclinical Transcriptomic Confounding, and Clinical Electrolyte Safety Boundaries
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788498.svg)](https://doi.org/10.5281/zenodo.24788498)
-[![Release](https://img.shields.io/badge/release-v1.1.0-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.1.0)
+[![Release](https://img.shields.io/badge/release-v1.1.1-blue)](https://github.com/fangaojun89-commits/shaoyao-gancao-reproducibility/releases/tag/v1.1.1)
 
 
 Reproducible R and Python analysis code, derived verification tables, publication vector figures, and ConPhyMP/STROBE/READUS-PV reporting checklists accompanying the manuscript:
 
 > **Extraction non-additivity, preclinical transcriptomic confounding, and clinical electrolyte safety boundaries of Shaoyao–Gancao**  
 > Gaojun Fan, Yan Ma, and Xiaoyun Wang*  
-> *Wuhan No.1 Hospital, Wuhan 430300, China* (`*Correspondence: 527068584@qq.com`)
+> *Wuhan No.1 Hospital, Wuhan 430300, China* (`*Correspondence: docwang79@163.com`)
 
 ## Repository Structure
 
